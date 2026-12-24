@@ -59,3 +59,5 @@ Para crianças de 3 a 7 anos. Nada de palavrão, xingamento, violência, medo pe
 
 ## Dados da postagem
 Acrescente o episódio em `ser/posts_base.json` (titulo, resumo, legenda) e rode `python3 posts.py N`: gera `fin/post_N.json` com título, descrição com os minutos de cada lição, tags, legenda e os links do ramo `midia`.
+
+Fala enrolada: `python3 regrava.py N:LINHA` grava de novo mantendo a duração; depois apague `out/N_mix.wav` e refaça a etapa final.
