@@ -56,3 +56,6 @@ Olhe os quadros antes do vídeo inteiro: ninguém com a cabeça cortada, letreir
 
 ## Conteúdo
 Para crianças de 3 a 7 anos. Nada de palavrão, xingamento, violência, medo pesado, marca, dieta, corpo "feio" ou "gordo", nem pedido de dados, compra ou comentário. Fogo, faca, remédio, produto de limpeza, mar e rua: sempre com um adulto. Ninguém guarda segredo de adulto. Fatos de saúde e segurança têm que estar certos. Nunca repita tema, piada central ou música que já saiu (veja eps/ e estado.json).
+
+## Dados da postagem
+Acrescente o episódio em `ser/posts_base.json` (titulo, resumo, legenda) e rode `python3 posts.py N`: gera `fin/post_N.json` com título, descrição com os minutos de cada lição, tags, legenda e os links do ramo `midia`.

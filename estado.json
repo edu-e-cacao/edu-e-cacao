@@ -1,5 +1,83 @@
-{"ultimo":4,"horario":"19:00 America/Sao_Paulo","episodios":[
-{"n":1,"titulo":"O encontro na praia","temas":["dinheiro e três potes","esperar","cuidar da praia","contar a verdade"]},
-{"n":2,"titulo":"Operação Casa Limpa","temas":["escovar os dentes","fio dental","lavar as mãos","guardar brinquedos","arrumar a cama","roupa suja","ajudar na cozinha","separar o lixo","banho","ajudar em casa"],"musicas":["Escova, escova","Vapt! Vupt!"]},
-{"n":3,"titulo":"As Palavras Mágicas","temas":["bom dia","por favor","obrigado","desculpa","esperar a vez","dividir","falar o que sente","diferenças","ouvir","pedir antes de abraçar"],"musicas":["Por favor, obrigado","Amigo, vem brincar"]},
-{"n":4,"titulo":"O Supercorpo","temas":["água","frutas","prato colorido","doce às vezes","exercício","protetor solar","tempo de tela","dormir cedo","coragem","ajudar quem caiu"],"musicas":["Mexe, mexe","Eu consigo"]}]}
+{
+ "ultimo": 4,
+ "horario": "19:00 America/Sao_Paulo",
+ "episodios": [
+  {
+   "n": 1,
+   "titulo": "O encontro na praia",
+   "temas": [
+    "dinheiro e três potes",
+    "esperar",
+    "cuidar da praia",
+    "contar a verdade"
+   ]
+  },
+  {
+   "n": 2,
+   "titulo": "Operação Casa Limpa",
+   "temas": [
+    "escovar os dentes",
+    "fio dental",
+    "lavar as mãos",
+    "guardar brinquedos",
+    "arrumar a cama",
+    "roupa suja",
+    "ajudar na cozinha",
+    "separar o lixo",
+    "banho",
+    "ajudar em casa"
+   ],
+   "musicas": [
+    "Escova, escova",
+    "Vapt! Vupt!"
+   ]
+  },
+  {
+   "n": 3,
+   "titulo": "As Palavras Mágicas",
+   "temas": [
+    "bom dia",
+    "por favor",
+    "obrigado",
+    "desculpa",
+    "esperar a vez",
+    "dividir",
+    "falar o que sente",
+    "diferenças",
+    "ouvir",
+    "pedir antes de abraçar"
+   ],
+   "musicas": [
+    "Por favor, obrigado",
+    "Amigo, vem brincar"
+   ]
+  },
+  {
+   "n": 4,
+   "titulo": "O Supercorpo",
+   "temas": [
+    "água",
+    "frutas",
+    "prato colorido",
+    "doce às vezes",
+    "exercício",
+    "protetor solar",
+    "tempo de tela",
+    "dormir cedo",
+    "coragem",
+    "ajudar quem caiu"
+   ],
+   "musicas": [
+    "Mexe, mexe",
+    "Eu consigo"
+   ]
+  }
+ ],
+ "fila_para_agendar": [
+  2,
+  3,
+  4
+ ],
+ "agendados": [],
+ "obs": "Agende primeiro os da fila (dados em prontos/post_N.json), um por dia, em ordem. So produza episodio novo quando a fila tiver menos de 2."
+}
