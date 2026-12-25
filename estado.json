@@ -73,11 +73,23 @@
    ]
   }
  ],
- "fila_para_agendar": [
-  2,
-  3,
-  4
+ "fila_para_agendar": [],
+ "agendados": [
+  {
+   "n": 2,
+   "data": "2026-12-25",
+   "hora": "18:15"
+  },
+  {
+   "n": 3,
+   "data": "2026-12-25",
+   "hora": "18:20"
+  },
+  {
+   "n": 4,
+   "data": "2026-12-25",
+   "hora": "18:25"
+  }
  ],
- "agendados": [],
  "obs": "Agende primeiro os da fila (dados em prontos/post_N.json), um por dia, em ordem. So produza episodio novo quando a fila tiver menos de 2."
 }
