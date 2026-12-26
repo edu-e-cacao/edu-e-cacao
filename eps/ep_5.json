@@ -1,0 +1,1120 @@
+{
+ "n": 5,
+ "titulo": [
+  "Detetive",
+  "Edu!"
+ ],
+ "gancho": "SUMIU!",
+ "dez": "pistas!",
+ "cenas": [
+  [
+   "beach",
+   "E",
+   "Socorro! Socorro! Sumiram! Sumiram os meus óculos!",
+   "e wow"
+  ],
+  [
+   "beach",
+   "C",
+   "Os seus óculos, Edu? Mas eles estão na sua...",
+   "two"
+  ],
+  [
+   "beach",
+   "E",
+   "Na minha mochila? Não estão! Já olhei!",
+   "e"
+  ],
+  [
+   "beach",
+   "C",
+   "Não, rapaz! Eles estão bem aí na sua...",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Na minha geladeira? Também não! Só achei um queijo!",
+   "e think"
+  ],
+  [
+   "beach",
+   "C",
+   "Ai, ai, ai... Criançada, vocês estão vendo os óculos do Edu?",
+   "c listen"
+  ],
+  [
+   "beach",
+   "E",
+   "Eles também não sabem! Que mistério! Eu preciso de um detetive!",
+   "e sad"
+  ],
+  [
+   "beach",
+   "C",
+   "Então tá bom, marujo. Vamos investigar! Um bom detetive usa o corpo todo!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Detetive Edu, ao seu dispor! Vem com a gente, criançada!",
+   "title"
+  ],
+  [
+   "coveA",
+   "C",
+   "Primeira pista: os olhos! Detetive olha tudo com atenção!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Deixa comigo! Eu tô vendo uma coisa vermelha, com duas pinças!",
+   "e point"
+  ],
+  [
+   "coveA",
+   "C",
+   "O que será, criançada?",
+   "c listen"
+  ],
+  [
+   "coveA",
+   "E",
+   "É o caranguejo! Bom dia, colega!",
+   "crab"
+  ],
+  [
+   "coveA",
+   "C",
+   "E o que você vê de amarelo?",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Uma banana! Quem deixou uma banana aqui na praia?",
+   "item banana2 Amarelo!"
+  ],
+  [
+   "coveA",
+   "C",
+   "Foi o meu lanche. E de verde?",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Um brócolis! Cação, você faz piquenique esquisito!",
+   "item brocolis Verde!"
+  ],
+  [
+   "coveA",
+   "C",
+   "Só uma regra: a gente nunca olha direto pro sol, que machuca os olhos!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Combinado! E olha só como eu enxergo bem sem os meus óculos!",
+   "e happy"
+  ],
+  [
+   "coveA",
+   "C",
+   "Por que será, né, Edu?",
+   "two"
+  ],
+  [
+   "coveA",
+   "*",
+   "Olhar com atenção",
+   "card 1"
+  ],
+  [
+   "coveB",
+   "C",
+   "Segunda pista: os ouvidos! Fica bem quietinho... O que você escuta?",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Eu escuto o mar! Chuá... chuá...",
+   "ears"
+  ],
+  [
+   "coveB",
+   "C",
+   "E esse aqui? Có, có, có, cocoricó!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "É uma galinha! Uma galinha no fundo do mar!",
+   "e wow"
+  ],
+  [
+   "coveB",
+   "C",
+   "Fui eu, Edu! Agora é a vez da criançada: como é que faz o gatinho?",
+   "c listen"
+  ],
+  [
+   "coveB",
+   "E",
+   "Miau! E o cachorro? Au, au! E o tubarão?",
+   "e happy"
+  ],
+  [
+   "coveB",
+   "C",
+   "O tubarão fala bom dia, com muita educação.",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Detetive também sabe: som muito alto machuca o ouvido. Abaixa o volume!",
+   "e point"
+  ],
+  [
+   "coveB",
+   "*",
+   "Escutar os sons",
+   "card 2"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Terceira pista: o nariz! Tubarão sente cheiro de longe, sabia?",
+   "two"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Então me empresta esse narigão! Snif, snif...",
+   "e"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Fecha os olhos! Que cheirinho é esse?",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "É doce... É fresquinho... É abacaxi!",
+   "item abacaxi Abacaxi!"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Acertou! E esse outro aqui, quentinho?",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Pão de queijo! Esse eu descubro até dormindo!",
+   "item pao Pão de queijo!"
+  ],
+  [
+   "cozinha",
+   "C",
+   "E se o cheiro for estranho, de queimado ou de gás, o que a gente faz?",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Sai de perto, e chama um adulto na mesma hora!",
+   "steps3 Sai de perto|Chama um adulto"
+  ],
+  [
+   "cozinha",
+   "*",
+   "Sentir os cheiros",
+   "card 3"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Que nariz de campeão! Esse detetive merece uma música!",
+   "two happy"
+  ],
+  [
+   "m1",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "sala",
+   "C",
+   "Quarta pista: as mãos! Eu trouxe uma caixa misteriosa!",
+   "item box O que tem aqui?"
+  ],
+  [
+   "sala",
+   "E",
+   "Ui! Eu tenho que colocar a mão aí dentro? E se tiver um dinossauro?",
+   "e wow"
+  ],
+  [
+   "sala",
+   "C",
+   "Não cabe um dinossauro na caixa, Edu! Vai, sente devagarinho!",
+   "c"
+  ],
+  [
+   "sala",
+   "E",
+   "Hum... É macio... É fofinho... É uma nuvem!",
+   "e think"
+  ],
+  [
+   "sala",
+   "C",
+   "Quase! É uma meia!",
+   "item sock Macio!"
+  ],
+  [
+   "sala",
+   "E",
+   "E esse aqui é duro, e tem pontinhas... É um bloquinho!",
+   "item brick Duro!"
+  ],
+  [
+   "sala",
+   "C",
+   "E esse é liso, e escorrega da mão! O que será?",
+   "c"
+  ],
+  [
+   "sala",
+   "E",
+   "Peguei! Fugiu! Peguei! Fugiu! É o sabonete!",
+   "item soap Liso!"
+  ],
+  [
+   "sala",
+   "C",
+   "Coisa quente, coisa que corta, e tomada, a gente não toca, combinado?",
+   "c"
+  ],
+  [
+   "sala",
+   "E",
+   "Combinado! Mão de detetive é mão cuidadosa!",
+   "e happy"
+  ],
+  [
+   "sala",
+   "*",
+   "Descobrir com as mãos",
+   "card 4"
+  ],
+  [
+   "cozinha2",
+   "C",
+   "Quinta pista: a língua! Vamos brincar de adivinhar os sabores!",
+   "c"
+  ],
+  [
+   "cozinha2",
+   "E",
+   "Essa é a melhor pista de todas! Pode mandar!",
+   "e happy"
+  ],
+  [
+   "cozinha2",
+   "C",
+   "Abre a boca, e prova essa aqui!",
+   "two"
+  ],
+  [
+   "cozinha2",
+   "E",
+   "Hum! É doce, e faz croc! É uma maçã!",
+   "item maca Doce!"
+  ],
+  [
+   "cozinha2",
+   "C",
+   "Agora, um pinguinho de limão!",
+   "c"
+  ],
+  [
+   "cozinha2",
+   "E",
+   "Uuui! Azedo! Azedo! A minha boca virou um biquinho!",
+   "e wow"
+  ],
+  [
+   "cozinha2",
+   "C",
+   "Rá, rá, rá! Tem doce, salgado, azedo, e amargo! A língua conhece todos!",
+   "list Doce|Salgado|Azedo|Amargo"
+  ],
+  [
+   "cozinha2",
+   "E",
+   "E se eu achar uma coisa que eu não conheço? Posso provar?",
+   "e think"
+  ],
+  [
+   "cozinha2",
+   "C",
+   "Não pode! Primeiro, a gente pergunta pra um adulto. Sempre!",
+   "c"
+  ],
+  [
+   "cozinha2",
+   "*",
+   "Conhecer os sabores",
+   "card 5"
+  ],
+  [
+   "coveC",
+   "E",
+   "Cação! Achei pegadas! Pegadas de ladrão de óculos!",
+   "e wow"
+  ],
+  [
+   "coveC",
+   "C",
+   "São as pegadas do caranguejo, Edu. Vamos contar?",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "Vamos! Eu conto uma por uma, sem pular nenhuma!",
+   "e"
+  ],
+  [
+   "coveC",
+   "C",
+   "Todo mundo com as mãozinhas pra cima! Conta nos dedos: um, dois, três, quatro, cinco!",
+   "count"
+  ],
+  [
+   "coveC",
+   "C",
+   "Acabou uma mão, começa a outra! Seis, sete, oito, nove, dez!",
+   "count 6"
+  ],
+  [
+   "coveC",
+   "E",
+   "Dez pegadas, e nenhuma é de ladrão! Caranguejo, você está liberado!",
+   "crab"
+  ],
+  [
+   "coveC",
+   "C",
+   "E quantos óculos você está procurando?",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "Um só! Bem bonito, igualzinho a mim!",
+   "e happy"
+  ],
+  [
+   "coveC",
+   "*",
+   "Contar até dez",
+   "card 6"
+  ],
+  [
+   "coveD",
+   "E",
+   "Já sei! Vou desenhar os meus óculos na areia! São dois círculos e um risquinho!",
+   "e"
+  ],
+  [
+   "coveD",
+   "C",
+   "Muito bem! O mundo é cheio de formas. A bola é redonda, igual ao círculo!",
+   "item ball Círculo!"
+  ],
+  [
+   "coveD",
+   "E",
+   "E a caixa tem quatro lados, e é compridinha! É um retângulo!",
+   "item box Retângulo!"
+  ],
+  [
+   "coveD",
+   "C",
+   "E a pontinha do telhado tem três lados. Que forma é essa, criançada?",
+   "c listen"
+  ],
+  [
+   "coveD",
+   "E",
+   "Triângulo! Igual a sua barbatana, Cação!",
+   "e point"
+  ],
+  [
+   "coveD",
+   "C",
+   "Epa! É mesmo! Eu ando com um triângulo nas costas!",
+   "two happy"
+  ],
+  [
+   "coveD",
+   "E",
+   "E a minha cabeça? É um círculo bem lustrado!",
+   "e happy"
+  ],
+  [
+   "coveD",
+   "*",
+   "Descobrir as formas",
+   "card 7"
+  ],
+  [
+   "coveE",
+   "C",
+   "Agora, vamos comparar! O baiacu está pequeno...",
+   "c"
+  ],
+  [
+   "coveE",
+   "C",
+   "E agora, ele ficou grandão! Olha só o tamanho dele!",
+   "item puffer Grandão!"
+  ],
+  [
+   "coveE",
+   "E",
+   "Pequeno! Grande! Pequeno! Grande! Ele é um elevador de barriga!",
+   "e happy"
+  ],
+  [
+   "coveE",
+   "C",
+   "A concha é leve. E a baleia?",
+   "item shell Levinha!"
+  ],
+  [
+   "coveE",
+   "E",
+   "A baleia é pesada! Não cabe nem na minha banheira!",
+   "e wow"
+  ],
+  [
+   "coveE",
+   "C",
+   "E a tartaruga anda devagar. E o golfinho?",
+   "item tartaruga Devagar!"
+  ],
+  [
+   "coveE",
+   "E",
+   "Rápido! Ele passou aqui agora, e eu nem vi!",
+   "e"
+  ],
+  [
+   "coveE",
+   "C",
+   "Porque você está sem os óculos, né, Edu?",
+   "c"
+  ],
+  [
+   "coveE",
+   "E",
+   "Exatamente! Finalmente, alguém me entende!",
+   "e sad"
+  ],
+  [
+   "coveE",
+   "*",
+   "Comparar as coisas",
+   "card 8"
+  ],
+  [
+   "quarto",
+   "E",
+   "Vou procurar no meu quarto! Em cima da cama? Não!",
+   "two bed"
+  ],
+  [
+   "quarto",
+   "C",
+   "E embaixo da cama?",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "Não! Só achei um pão de queijo de estimação!",
+   "e wow"
+  ],
+  [
+   "quarto",
+   "C",
+   "E dentro do cesto?",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "Dentro, não! Fora, não! Na frente, não! Atrás, também não!",
+   "list Dentro|Fora|Na frente|Atrás"
+  ],
+  [
+   "quarto",
+   "C",
+   "E em cima do seu nariz, marujo?",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "Em cima do nariz? Que ideia maluca, Cação!",
+   "e laugh"
+  ],
+  [
+   "quarto",
+   "C",
+   "Criançada, brinca também! Mão em cima da cabeça! Mão embaixo do queixo!",
+   "two happy"
+  ],
+  [
+   "quarto",
+   "*",
+   "Em cima, embaixo, dentro e fora",
+   "card 9"
+  ],
+  [
+   "beach2",
+   "E",
+   "Eu desisto, Cação. Procurei no mundo inteiro. Eu sou um detetive sem pista.",
+   "e sad"
+  ],
+  [
+   "beach2",
+   "C",
+   "Falta a pista mais importante! Quando está difícil, a gente pede ajuda!",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "Pedir ajuda? Mas detetive não tem que descobrir tudo sozinho?",
+   "e think"
+  ],
+  [
+   "beach2",
+   "C",
+   "Que nada! Todo mundo precisa de ajuda. Até tubarão! Pergunta, e espera a resposta.",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "Pedrinho, você me ajuda? Você viu os meus óculos por aí?",
+   "edped happy"
+  ],
+  [
+   "beach2",
+   "K",
+   "Vi, sim! Edu, eles estão na sua cara!",
+   "ped happy"
+  ],
+  [
+   "beach2",
+   "E",
+   "Na minha cara? Na minha... Aaaah! Eles estavam aqui o tempo todo!",
+   "e wow"
+  ],
+  [
+   "beach2",
+   "C",
+   "Eu tentei te contar umas dez vezes, marujo!",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "E vocês aí de casa também sabiam? Seus detetives espertinhos!",
+   "e point"
+  ],
+  [
+   "beach2",
+   "*",
+   "Pedir ajuda",
+   "card 10"
+  ],
+  [
+   "beach2",
+   "C",
+   "Mistério resolvido! Medalha pra todos os detetives!",
+   "item medalha Caso resolvido!"
+  ],
+  [
+   "beach2",
+   "E",
+   "Então bora cantar, que a resposta estava na cara!",
+   "two happy"
+  ],
+  [
+   "m2",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "beach2",
+   "K",
+   "Tchau, detetives! Foi muito divertido!",
+   "ped happy"
+  ],
+  [
+   "beach2",
+   "E",
+   "E você aí de casa, procura uma coisa vermelha, uma redonda, e uma bem macia!",
+   "e point"
+  ],
+  [
+   "beach2",
+   "C",
+   "E mostra pra quem está aí do seu lado! Até a próxima aventura, marujos!",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "Cação, só mais uma coisinha... Você viu o meu chapéu?",
+   "e think"
+  ],
+  [
+   "beach2",
+   "C",
+   "Edu, você nem usa chapéu! Esse aqui é meu!",
+   "two happy"
+  ],
+  [
+   "beach2",
+   "E",
+   "Ufa! Então não perdi! Tchau, galerinha!",
+   "e happy"
+  ]
+ ],
+ "reels": [
+  [
+   "beach",
+   "E",
+   "Sumiram! Sumiram os meus óculos!",
+   "e wow"
+  ],
+  [
+   "cove",
+   "C",
+   "Edu, eles estão na sua...",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Na minha geladeira? Já olhei!",
+   "e"
+  ],
+  [
+   "cove",
+   "C",
+   "Ai, ai, ai, rapaz!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Foi ele! Foi o caranguejo!",
+   "crab Suspeito!"
+  ],
+  [
+   "cove",
+   "C",
+   "Criançada, vocês já acharam os óculos?",
+   "c"
+  ],
+  [
+   "palco",
+   "C",
+   "Tem música pra cantar, e dez pistas pra virar detetive!",
+   "dance"
+  ],
+  [
+   "beach",
+   "E",
+   "Detetive Edu! Episódio novo de As Aventuras de Edu e Cação, no YouTube!",
+   "end"
+  ],
+  [
+   "beach",
+   "C",
+   "Será que ele acha? Vem ver!",
+   "end2"
+  ]
+ ],
+ "musicas": {
+  "A": {
+   "nome": "Olha, escuta!",
+   "enfeites": [
+    "orelha",
+    "maca",
+    "abacaxi"
+   ],
+   "bpm": 126,
+   "ch": [
+    "C",
+    "Am",
+    "F",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "r": [
+    "Am",
+    "F",
+    "C",
+    "G"
+   ],
+   "p": [
+    "F",
+    "G",
+    "Am",
+    "G"
+   ],
+   "H": [
+    [
+     "O-lha, o-lha, o-lha!",
+     [
+      76,
+      79,
+      76,
+      79,
+      76,
+      72
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1,
+      1
+     ],
+     "Tô vendo!"
+    ],
+    [
+     "Es-cu-ta, es-cu-ta!",
+     [
+      72,
+      77,
+      77,
+      72,
+      77,
+      74
+     ],
+     [
+      0.5,
+      1,
+      0.5,
+      0.5,
+      1,
+      0.5
+     ],
+     "Tô ouvindo!"
+    ],
+    [
+     "Chei-ra, to-ca, pro-va_o pão, que de-lí-cia sen-tir!",
+     [
+      76,
+      76,
+      74,
+      74,
+      72,
+      74,
+      76,
+      76,
+      77,
+      77,
+      76,
+      74,
+      77
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     0
+    ],
+    [
+     "Cin-co sen-ti-dos pra mim!",
+     [
+      74,
+      74,
+      79,
+      77,
+      74,
+      74,
+      76
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      0.5,
+      1,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Perdi os meus óculos, fui investigar!"
+    ],
+    [
+     "E",
+     "Olhei pra todo lado, até no fundo do mar!"
+    ],
+    [
+     "C",
+     "Um barulho, um cheirinho, uma pista no ar!"
+    ],
+    [
+     "C",
+     "Com os cinco sentidos, a gente vai achar!"
+    ]
+   ],
+   "P": [
+    [
+     "Cadê o olho?",
+     "Tá aqui!"
+    ],
+    [
+     "Cadê a orelha?",
+     "Tá aqui!"
+    ],
+    [
+     "Cadê o nariz?",
+     "Tá aqui!"
+    ],
+    [
+     "Agora, vem!",
+     0
+    ]
+   ],
+   "pw": "C"
+  },
+  "B": {
+   "nome": "Tá na cara!",
+   "enfeites": [
+    "hat",
+    "medalha",
+    "shell"
+   ],
+   "bpm": 122,
+   "ch": [
+    "Am",
+    "F",
+    "C",
+    "G",
+    "F",
+    "G",
+    "C",
+    "C"
+   ],
+   "r": [
+    "F",
+    "C",
+    "G",
+    "Am"
+   ],
+   "p": [
+    "F",
+    "G",
+    "Am",
+    "E"
+   ],
+   "H": [
+    [
+     "De-te-ti-ve do mar!",
+     [
+      72,
+      74,
+      76,
+      76,
+      74,
+      77
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      1,
+      1,
+      1.5
+     ],
+     "Vem, vem!"
+    ],
+    [
+     "Pro-cu-ran-do, vai a-char!",
+     [
+      72,
+      76,
+      79,
+      76,
+      76,
+      77,
+      79
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      1,
+      0.5,
+      0.5,
+      1.5
+     ],
+     "Achou!"
+    ],
+    [
+     "Um, dois, três, qua-tro pis-tas, e_a gen-te não de-sis-te!",
+     [
+      77,
+      77,
+      77,
+      76,
+      74,
+      72,
+      74,
+      74,
+      76,
+      77,
+      79,
+      77,
+      76,
+      74
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1
+     ],
+     0
+    ],
+    [
+     "Tá na ca-ra! Lá, lá, lá!",
+     [
+      72,
+      74,
+      79,
+      76,
+      79,
+      76,
+      72
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Procurei na cama, procurei no sofá!"
+    ],
+    [
+     "E",
+     "Procurei na caixa, e não tava lá!"
+    ],
+    [
+     "C",
+     "Pergunta pro amigo, ele pode ajudar!"
+    ],
+    [
+     "C",
+     "Quem pede ajuda consegue encontrar!"
+    ]
+   ],
+   "P": [
+    [
+     "Em cima da cama?",
+     "Não, não!"
+    ],
+    [
+     "Embaixo da mesa?",
+     "Não, não!"
+    ],
+    [
+     "Dentro da caixa?",
+     "Não, não!"
+    ],
+    [
+     "Tá na cara!",
+     0
+    ]
+   ],
+   "pw": "E"
+  }
+ },
+ "thumb": {
+  "cenario": "beach",
+  "linha1": "CADÊ OS",
+  "linha2": "ÓCULOS?!",
+  "objetos": [
+   [
+    "crab",
+    960,
+    770,
+    420
+   ]
+  ]
+ }
+}

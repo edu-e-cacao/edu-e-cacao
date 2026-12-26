@@ -72,7 +72,7 @@ def new(F,e,t,n,k,u,du,p,i,w,va,vb,v,af,room):
     lab(F,560,140,'Olha a fila!',120,v-.4,*COL[0][:2],-2,10,COL[0][2])
   elif n=='count':
     duo(F,t,e,ck=dict(aL=12+8*sin(t*8),aR=8+8*sin(t*8)),ek=dict(hL=(-320,-1330),hR=(330,-1330),gL='o',gR='o'));fr=[.50,.59,.68,.78,.89];m_=sum(f_>=q for q in fr)
-    if m_>0:GL(F,960,540,11);draw(F,ep.STAR,T(960,540)@Ro(6*sin(t*3))@Sc(2.4)@T(-128,-132));lab(F,960,560,str(m_),330,v-fr[m_-1]*(vb-va),'#ffe9c0','#a3441c',0,14,'#6e2a10')
+    if m_>0:GL(F,960,540,11);draw(F,ep.STAR,T(960,540)@Ro(6*sin(t*3))@Sc(2.4)@T(-128,-132));lab(F,960,560,str(m_+(int(k[1])-1 if len(k)>1 else 0)),330,v-fr[m_-1]*(vb-va),'#ffe9c0','#a3441c',0,14,'#6e2a10')
     else:lab(F,960,540,'Conta comigo!',120,v-.2,*COL[1][:2],-2,10,COL[1][2])
   elif n=='share':
     ROOM[0]=room;ep.plate('beach');bg(F,cam(0,2.2,1),room,t,1);GL(F,960,540,16);nm=['Pedrinho','Cação','Caranguejo','Edu']
@@ -102,7 +102,7 @@ def new(F,e,t,n,k,u,du,p,i,w,va,vb,v,af,room):
   elif n=='ears':
     M=s.ce(t,p,1.0);ep.bg(F,M,t,3);q=float(ob((v-(vb-va)*.55)/.4));X,Y=(M@np.array([s.EX,s.EY-.5*1470,1]))[:2]
     if q>.02:P(F,'orelha',X+235*q,Y+10,430*q,8+6*sin(t*7));P(F,'orelha',X-235*q,Y+10,430*q,-8-6*sin(t*7),fx=-1)
-    s.E_(F,M,t,hd=0,**gE);lab(F,1530,250,'Sou todo\\nouvidos!'.replace('\\\\n','\\n'),110,v-(vb-va)*.6,*COL[1][:2],4,10,COL[1][2]) if q>.02 else None
+    s.E_(F,M,t,hd=0,**gE);(lab(F,1530,230,'Sou todo',110,v-(vb-va)*.6,*COL[1][:2],4,10,COL[1][2]),lab(F,1530,370,'ouvidos!',110,v-(vb-va)*.6,*COL[1][:2],4,10,COL[1][2])) if q>.02 else None
   elif a=='c listen':
     old(F,e,t);lab(F,440,250,'Fala aí!',150,t-vb-.1,*COL[0][:2],-5,12,COL[0][2])
     for q in range(3):

@@ -1,5 +1,5 @@
 {
- "ultimo": 4,
+ "ultimo": 5,
  "horario": "19:00 America/Sao_Paulo",
  "episodios": [
   {
@@ -71,6 +71,27 @@
     "Mexe, mexe",
     "Eu consigo"
    ]
+  },
+  {
+   "n": 5,
+   "titulo": "Detetive Edu",
+   "temas": [
+    "olhar com atenção e cores",
+    "escutar os sons",
+    "cheiros",
+    "tato",
+    "sabores",
+    "contar até dez",
+    "formas",
+    "comparar",
+    "posições (em cima, embaixo)",
+    "pedir ajuda"
+   ],
+   "musicas": [
+    "Olha, escuta!",
+    "Tá na cara!"
+   ],
+   "piada": "os óculos sumidos estavam na cara do Edu"
   }
  ],
  "fila_para_agendar": [],
@@ -89,6 +110,11 @@
    "n": 4,
    "data": "2026-12-25",
    "hora": "18:25"
+  },
+  {
+   "n": 5,
+   "data": "2026-12-26",
+   "hora": "19:00"
   }
  ],
  "obs": "Agende primeiro os da fila (dados em prontos/post_N.json), um por dia, em ordem. So produza episodio novo quando a fila tiver menos de 2."
