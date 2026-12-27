@@ -115,9 +115,7 @@
    "piada": "Edu planta um pão de queijo e o caranguejo come a 'árvore'; pé de meia"
   }
  ],
- "fila_para_agendar": [
-  6
- ],
+ "fila_para_agendar": [],
  "agendados": [
   {
    "n": 2,
@@ -137,6 +135,11 @@
   {
    "n": 5,
    "data": "2026-12-26",
+   "hora": "19:00"
+  },
+  {
+   "n": 6,
+   "data": "2026-12-27",
    "hora": "19:00"
   }
  ],
