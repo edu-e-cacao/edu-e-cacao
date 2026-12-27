@@ -1,0 +1,1124 @@
+{
+ "n": 6,
+ "titulo": [
+  "O Pé de",
+  "Pão de Queijo!"
+ ],
+ "gancho": "PLANTEI!",
+ "dez": "segredos!",
+ "cenas": [
+  [
+   "beach",
+   "E",
+   "Pronto! Plantei! Agora é só esperar a minha árvore crescer!",
+   "e happy"
+  ],
+  [
+   "beach",
+   "C",
+   "Que legal, Edu! E o que é que você plantou aí na areia?",
+   "two"
+  ],
+  [
+   "beach",
+   "E",
+   "Um pão de queijo!",
+   "item pao Minha semente!"
+  ],
+  [
+   "beach",
+   "C",
+   "Um pão de queijo? Rapaz, pão de queijo não nasce em árvore!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Ainda não! Mas a minha vai ser a primeira do mundo!",
+   "e proud"
+  ],
+  [
+   "beach",
+   "C",
+   "Criançada, vocês acham que vai nascer?",
+   "c listen"
+  ],
+  [
+   "beach",
+   "E",
+   "Shhh! Não assusta o pãozinho! Cresce, meu filho, cresce!",
+   "e"
+  ],
+  [
+   "beach",
+   "C",
+   "Ai, ai, marujo. Vem comigo, que eu te mostro como a natureza funciona!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "E eu vou ter um pé de pão de queijo! Vem com a gente, criançada!",
+   "title"
+  ],
+  [
+   "coveA",
+   "C",
+   "Segredo número um: a planta nasce de uma semente!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "E cadê a semente? Ela é grande assim?",
+   "e think"
+  ],
+  [
+   "coveA",
+   "C",
+   "Tem de todo tamanho! Esse feijão aqui é uma semente!",
+   "item feijao Semente!"
+  ],
+  [
+   "coveA",
+   "E",
+   "O feijão do meu almoço? Ele é um bebê de planta?",
+   "e wow"
+  ],
+  [
+   "coveA",
+   "C",
+   "Isso mesmo! E dentro da maçã, tem o quê?",
+   "item maca O que tem dentro?"
+  ],
+  [
+   "coveA",
+   "E",
+   "Tem sementinha! Eu já vi, bem no meio!",
+   "e happy"
+  ],
+  [
+   "coveA",
+   "C",
+   "E a melancia? Quem lembra, fala bem alto!",
+   "c listen"
+  ],
+  [
+   "coveA",
+   "E",
+   "Tem um montão de sementes pretinhas!",
+   "item melancia Quantas sementes!"
+  ],
+  [
+   "coveA",
+   "C",
+   "E agora, a pergunta mais difícil: pão de queijo tem semente?",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Tem recheio de queijo!",
+   "e think"
+  ],
+  [
+   "coveA",
+   "*",
+   "Conhecer as sementes",
+   "card 1"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Então de onde vem o pão de queijo, Cação? Da padaria?",
+   "two"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Antes da padaria, tem um caminho bem comprido! Segredo número dois!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "C",
+   "O leite vem da vaca, e vira queijo! O ovo vem da galinha!",
+   "list Leite|Queijo|Ovo"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Obrigado, dona vaca! Obrigado, dona galinha!",
+   "e happy"
+  ],
+  [
+   "cozinha",
+   "C",
+   "E a farinha vem da mandioca, que cresce escondida embaixo da terra!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Igual a cenoura! Ela também se esconde!",
+   "item cenoura Achei você!"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Depois, alguém colhe, alguém leva, e alguém cozinha com carinho!",
+   "list Alguém planta|Alguém colhe|Alguém cozinha"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Tanta gente trabalhou no meu lanche? Agora eu não vou desperdiçar nem um farelinho!",
+   "e wow"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Isso! Coloca no prato só um pouquinho. Se quiser mais, repete!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "*",
+   "Saber de onde vem a comida",
+   "card 2"
+  ],
+  [
+   "sala",
+   "C",
+   "Segredo número três: a terra! É nela que a planta bebe e come.",
+   "two"
+  ],
+  [
+   "sala",
+   "E",
+   "A planta come pelo pé? Eu queria comer pelo pé!",
+   "e laugh"
+  ],
+  [
+   "sala",
+   "C",
+   "O pé da planta se chama raiz! Ela segura tudo bem firme!",
+   "c"
+  ],
+  [
+   "sala",
+   "E",
+   "Já plantei o feijão no vaso! E plantei também uma meia!",
+   "item sock Outra semente!"
+  ],
+  [
+   "sala",
+   "C",
+   "Uma meia, Edu? Pra quê?",
+   "c"
+  ],
+  [
+   "sala",
+   "E",
+   "Pra nascer um pé de meia!",
+   "e proud"
+  ],
+  [
+   "sala",
+   "C",
+   "Rá, rá, rá! Tira essa meia daí! Na terra mora a minhoca, que deixa a terra bem fofinha!",
+   "c"
+  ],
+  [
+   "sala",
+   "E",
+   "Desculpa, dona minhoca! A meia tinha chulé!",
+   "e wow"
+  ],
+  [
+   "sala",
+   "C",
+   "E quem mexeu na terra, o que faz depois?",
+   "c"
+  ],
+  [
+   "sala",
+   "E",
+   "Lava as mãos! Com água e sabão!",
+   "item soap Mãos limpinhas!"
+  ],
+  [
+   "sala",
+   "*",
+   "Cuidar da terra",
+   "card 3"
+  ],
+  [
+   "sala",
+   "C",
+   "O feijão já está na caminha dele. Vamos cantar pra ele crescer?",
+   "two happy"
+  ],
+  [
+   "m1",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "sala2",
+   "C",
+   "Segredo número quatro: a planta tem sede, igual a gente!",
+   "c"
+  ],
+  [
+   "sala2",
+   "E",
+   "Deixa comigo! Eu trouxe o balde inteiro! Tchibum!",
+   "item bucket Tchibum!"
+  ],
+  [
+   "sala2",
+   "C",
+   "Calma, Edu! Assim a plantinha vai precisar de uma boia!",
+   "c"
+  ],
+  [
+   "sala2",
+   "E",
+   "Xi! Ela está fazendo natação!",
+   "e wow"
+  ],
+  [
+   "sala2",
+   "C",
+   "É só um pouquinho! Coloca o dedo na terra. Se estiver seca, a gente rega.",
+   "c"
+  ],
+  [
+   "sala2",
+   "E",
+   "Está molhadinha! Então hoje não precisa mais!",
+   "e happy"
+  ],
+  [
+   "sala2",
+   "C",
+   "Vamos contar as gotinhas? Um, dois, três, quatro, cinco!",
+   "count"
+  ],
+  [
+   "sala2",
+   "E",
+   "Prontinho! Ela até soltou um arroto! Ah, não, fui eu. Desculpa!",
+   "e laugh"
+  ],
+  [
+   "sala2",
+   "*",
+   "Regar na medida certa",
+   "card 4"
+  ],
+  [
+   "coveB",
+   "C",
+   "Segredo número cinco: a planta precisa da luz do sol!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Ela vai pegar uma cor? Então eu trouxe o protetor!",
+   "item protetor Pra planta?"
+  ],
+  [
+   "coveB",
+   "C",
+   "O protetor é pra você, marujo! A planta usa a luz pra fazer a comida dela!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Ela cozinha com o sol? Que chique! E o que ela faz pro jantar?",
+   "e wow"
+  ],
+  [
+   "coveB",
+   "C",
+   "Ela faz o próprio alimento, e ainda solta um ar bem limpinho pra gente respirar!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Então respira comigo, criançada! Puxa o ar... e solta!",
+   "e breathe"
+  ],
+  [
+   "coveB",
+   "C",
+   "Obrigado, plantinhas! Agora, vamos crescer igual a elas! Começa pequenininho...",
+   "along"
+  ],
+  [
+   "coveB",
+   "E",
+   "Eu sou um pé de Edu! Olha as minhas folhas!",
+   "e happy"
+  ],
+  [
+   "coveB",
+   "*",
+   "Dar luz pra plantinha",
+   "card 5"
+  ],
+  [
+   "banho",
+   "C",
+   "Segredo número seis: a água é um tesouro! Quem cuida da natureza não desperdiça!",
+   "two"
+  ],
+  [
+   "banho",
+   "E",
+   "Lá, lá, lá! Eu canto a música inteira no chuveiro! E repito três vezes!",
+   "shower"
+  ],
+  [
+   "banho",
+   "C",
+   "Edu, na hora de passar o sabão, fecha o chuveiro!",
+   "shower off"
+  ],
+  [
+   "banho",
+   "E",
+   "Pronto! E dá pra cantar sem água também!",
+   "e happy"
+  ],
+  [
+   "banho",
+   "C",
+   "E na hora de escovar os dentes, a torneira fica como?",
+   "c"
+  ],
+  [
+   "banho",
+   "E",
+   "Fechadinha! Eu só abro pra enxaguar!",
+   "e happy"
+  ],
+  [
+   "banho",
+   "C",
+   "E se ela ficar pingando, ping, ping, ping?",
+   "c"
+  ],
+  [
+   "banho",
+   "E",
+   "Eu aperto direitinho! E se não parar, eu chamo um adulto!",
+   "e point"
+  ],
+  [
+   "banho",
+   "*",
+   "Economizar água",
+   "card 6"
+  ],
+  [
+   "quarto",
+   "E",
+   "Boa noite, Cação! Vou dormir com todas as luzes acesas!",
+   "two bed"
+  ],
+  [
+   "quarto",
+   "C",
+   "Todas? Até a da cozinha? Quem está lá na cozinha?",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "Ninguém! Só o caranguejo, assaltando a geladeira!",
+   "e think"
+  ],
+  [
+   "quarto",
+   "C",
+   "Segredo número sete: saiu do quarto, apaga a luz!",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "E de dia, abre a janela, que o sol é de graça!",
+   "e happy"
+  ],
+  [
+   "quarto",
+   "C",
+   "E se tiver medo do escuro, pode usar uma luzinha bem fraquinha. Tudo bem!",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "A minha cabeça brilha no escuro. Eu já venho com luzinha!",
+   "e laugh"
+  ],
+  [
+   "quarto",
+   "C",
+   "Boa noite, abajur! Quer dizer... boa noite, Edu!",
+   "dorme"
+  ],
+  [
+   "quarto",
+   "*",
+   "Apagar a luz",
+   "card 7"
+  ],
+  [
+   "cozinha2",
+   "E",
+   "Vou jogar fora essa garrafa! Ela já acabou!",
+   "item bottle Acabou?"
+  ],
+  [
+   "cozinha2",
+   "C",
+   "Espera! Segredo número oito: antes de jogar fora, pensa se dá pra usar de novo!",
+   "c"
+  ],
+  [
+   "cozinha2",
+   "E",
+   "Hum... Ela pode virar um vaso pra minha plantinha!",
+   "e think"
+  ],
+  [
+   "cozinha2",
+   "C",
+   "Boa ideia! Um adulto corta, e você enche de terra!",
+   "c"
+  ],
+  [
+   "cozinha2",
+   "E",
+   "E essa caixa? Ela pode virar um foguete!",
+   "item box Foguete!"
+  ],
+  [
+   "cozinha2",
+   "C",
+   "E a meia sem par?",
+   "c"
+  ],
+  [
+   "cozinha2",
+   "E",
+   "Vira um fantoche! Oi, eu sou o Meião! Eu tenho chulé, mas sou legal!",
+   "item sock Oi, eu sou o Meião!"
+  ],
+  [
+   "cozinha2",
+   "C",
+   "Muito prazer, seu Meião! Pode ficar aí, bem longe do meu nariz!",
+   "two happy"
+  ],
+  [
+   "cozinha2",
+   "*",
+   "Usar de novo",
+   "card 8"
+  ],
+  [
+   "coveC",
+   "C",
+   "Segredo número nove: os bichos são nossos vizinhos! Olha quem vem lá!",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "Uma tartaruga! Vou levar pra casa! Ela dorme na banheira!",
+   "item tartaruga Oi, vizinha!"
+  ],
+  [
+   "coveC",
+   "C",
+   "Não pode, Edu! A casa dela é o mar. A gente olha de longe, com carinho.",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "Você está certo. Ela ia sentir saudade da família dela.",
+   "e sad"
+  ],
+  [
+   "coveC",
+   "C",
+   "E bicho da natureza a gente não pega, não assusta, e não dá comida!",
+   "steps3 Não pega|Não assusta|Não dá comida"
+  ],
+  [
+   "coveC",
+   "E",
+   "E a abelha? Ela é brava?",
+   "e think"
+  ],
+  [
+   "coveC",
+   "C",
+   "A abelha ajuda as flores a virarem frutas! Se ela chegar perto, fica calminho, e se afasta devagar.",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "Tchau, tartaruga! Manda um abraço pro polvo! Um não, oito!",
+   "e happy"
+  ],
+  [
+   "coveC",
+   "*",
+   "Respeitar os bichos",
+   "card 9"
+  ],
+  [
+   "beach2",
+   "K",
+   "Edu! Cação! Corre aqui! Nasceu uma coisa no seu vaso!",
+   "ped happy"
+  ],
+  [
+   "beach2",
+   "E",
+   "Nasceu? Nasceu o meu pé de pão de queijo?",
+   "e wow"
+  ],
+  [
+   "beach2",
+   "C",
+   "É o feijãozinho, marujo! Olha que folhinhas mais lindas!",
+   "item plant Nasceu!"
+  ],
+  [
+   "beach2",
+   "E",
+   "Oi, bebê! Eu sou o seu pai! Você tem mais cabelo do que eu!",
+   "e happy"
+  ],
+  [
+   "beach2",
+   "C",
+   "Segredo número dez: planta precisa de cuidado todo dia, um pouquinho de cada vez!",
+   "c"
+  ],
+  [
+   "beach2",
+   "K",
+   "Eu posso ajudar? Um dia rega o Edu, no outro dia rego eu!",
+   "ped"
+  ],
+  [
+   "beach2",
+   "E",
+   "Rega o Edu? Eu não sou planta, Pedrinho!",
+   "e laugh"
+  ],
+  [
+   "beach2",
+   "C",
+   "Cuidar junto é mais gostoso! E a natureza agradece!",
+   "two happy"
+  ],
+  [
+   "beach2",
+   "*",
+   "Cuidar todo dia",
+   "card 10"
+  ],
+  [
+   "beach2",
+   "C",
+   "E o pão de queijo? Olha, Edu! O buraquinho está vazio!",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "Caranguejo! Que barriga cheia é essa?",
+   "item crab Flagrante!"
+  ],
+  [
+   "beach2",
+   "E",
+   "Ei! Você comeu a minha árvore!",
+   "e angry"
+  ],
+  [
+   "beach2",
+   "C",
+   "Tudo bem, Edu! Eu fiz uma fornada quentinha, pra todo mundo!",
+   "item pao Tem pra todos!"
+  ],
+  [
+   "beach2",
+   "E",
+   "Então bora cantar, com a barriga feliz!",
+   "two happy"
+  ],
+  [
+   "m2",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "beach2",
+   "K",
+   "Tchau, gente! Eu vou plantar um feijãozinho também!",
+   "ped happy"
+  ],
+  [
+   "beach2",
+   "E",
+   "E você aí de casa, chama um adulto, e planta uma sementinha!",
+   "e point"
+  ],
+  [
+   "beach2",
+   "C",
+   "Conta pra ela um segredo bem bonito: eu vou cuidar de você!",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "Cação, tive uma ideia! Amanhã eu vou plantar um sorvete!",
+   "e think"
+  ],
+  [
+   "beach2",
+   "C",
+   "Edu! Vai derreter, rapaz!",
+   "two happy"
+  ],
+  [
+   "beach2",
+   "E",
+   "Então eu planto um sorvete com casaco! Tchau, galerinha!",
+   "e happy"
+  ]
+ ],
+ "reels": [
+  [
+   "beach",
+   "E",
+   "Eu plantei um pão de queijo!",
+   "e wow"
+  ],
+  [
+   "cove",
+   "C",
+   "Edu, pão de queijo não nasce em árvore!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Silêncio! Ele está crescendo!",
+   "e"
+  ],
+  [
+   "cove",
+   "C",
+   "Essa eu quero ver, marujo!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Sumiu! Quem comeu a minha árvore?",
+   "crab Fui eu!"
+  ],
+  [
+   "cove",
+   "C",
+   "Criançada, o que será que vai nascer?",
+   "c"
+  ],
+  [
+   "palco",
+   "C",
+   "Tem música pra cantar, e dez segredos da natureza!",
+   "dance"
+  ],
+  [
+   "beach",
+   "E",
+   "O Pé de Pão de Queijo! Episódio novo de As Aventuras de Edu e Cação, no YouTube!",
+   "end"
+  ],
+  [
+   "beach",
+   "C",
+   "Vem plantar com a gente!",
+   "end2"
+  ]
+ ],
+ "musicas": {
+  "A": {
+   "nome": "Cresce, cresce!",
+   "enfeites": [
+    "feijao",
+    "melancia",
+    "plant"
+   ],
+   "bpm": 125,
+   "ch": [
+    "C",
+    "F",
+    "Am",
+    "G",
+    "C",
+    "F",
+    "G",
+    "C"
+   ],
+   "r": [
+    "F",
+    "C",
+    "G",
+    "Am"
+   ],
+   "p": [
+    "F",
+    "G",
+    "Am",
+    "G"
+   ],
+   "H": [
+    [
+     "Cres-ce, cres-ce, cres-ce!",
+     [
+      72,
+      76,
+      74,
+      77,
+      76,
+      79
+     ],
+     [
+      0.5,
+      1,
+      0.5,
+      1,
+      0.5,
+      1
+     ],
+     "Cresce!"
+    ],
+    [
+     "Se-men-ti-nha, vem!",
+     [
+      79,
+      77,
+      76,
+      72,
+      74
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1.5
+     ],
+     "Vem, vem!"
+    ],
+    [
+     "U-ma go-ta pra be-ber, e_um sol pra_a-que-cer!",
+     [
+      72,
+      72,
+      74,
+      74,
+      76,
+      76,
+      77,
+      76,
+      79,
+      77,
+      74,
+      76
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     0
+    ],
+    [
+     "Bro-tou! Bro-tou! Lá, lá, lá!",
+     [
+      74,
+      79,
+      74,
+      79,
+      77,
+      76,
+      72
+     ],
+     [
+      0.5,
+      1,
+      0.5,
+      1,
+      0.5,
+      0.5,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Plantei um pão de queijo no meu quintal!"
+    ],
+    [
+     "E",
+     "Não nasceu nadinha, achei anormal!"
+    ],
+    [
+     "C",
+     "Planta um feijãozinho, com terra e calor!"
+    ],
+    [
+     "C",
+     "Cuida com carinho, e ele vira flor!"
+    ]
+   ],
+   "P": [
+    [
+     "A raiz vai pra onde?",
+     "Pra baixo!"
+    ],
+    [
+     "A folha vai pra onde?",
+     "Pra cima!"
+    ],
+    [
+     "E quem é que brilha?",
+     "O sol!"
+    ],
+    [
+     "Cresce, vai!",
+     0
+    ]
+   ],
+   "pw": "C"
+  },
+  "B": {
+   "nome": "Planeta azul",
+   "enfeites": [
+    "tartaruga",
+    "bottle",
+    "shell"
+   ],
+   "bpm": 123,
+   "ch": [
+    "F",
+    "G",
+    "C",
+    "Am",
+    "F",
+    "G",
+    "C",
+    "C"
+   ],
+   "r": [
+    "Am",
+    "F",
+    "C",
+    "G"
+   ],
+   "p": [
+    "F",
+    "G",
+    "Am",
+    "E"
+   ],
+   "H": [
+    [
+     "Pla-ne-ta_a-zul!",
+     [
+      72,
+      76,
+      77,
+      79
+     ],
+     [
+      1,
+      0.5,
+      1,
+      1.5
+     ],
+     "É meu, é seu!"
+    ],
+    [
+     "Cui-da de-le, cui-da!",
+     [
+      76,
+      76,
+      74,
+      72,
+      74,
+      77
+     ],
+     [
+      0.5,
+      1,
+      0.5,
+      0.5,
+      1,
+      1
+     ],
+     "Cuida!"
+    ],
+    [
+     "Fe-cha_a tor-nei-ra, a-pa-ga_a luz, e vem can-tar pra mim!",
+     [
+      74,
+      74,
+      76,
+      76,
+      74,
+      72,
+      74,
+      76,
+      77,
+      77,
+      76,
+      74,
+      76,
+      77,
+      79
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1
+     ],
+     0
+    ],
+    [
+     "Lá, lá, lá! Mun-do fe-liz!",
+     [
+      79,
+      76,
+      74,
+      77,
+      76,
+      74,
+      72
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      0.5,
+      1,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Pingo, pingo, pingo, a torneira pingou!"
+    ],
+    [
+     "E",
+     "Dei uma voltinha, e o pinguinho parou!"
+    ],
+    [
+     "C",
+     "Garrafa vira vaso, caixa vira avião!"
+    ],
+    [
+     "C",
+     "E a tartaruga mora no meu coração!"
+    ]
+   ],
+   "P": [
+    [
+     "Fecha a torneira!",
+     "Fechei!"
+    ],
+    [
+     "Apaga a luz!",
+     "Apaguei!"
+    ],
+    [
+     "Cuida dos bichos!",
+     "Cuidei!"
+    ],
+    [
+     "Então, bora!",
+     0
+    ]
+   ],
+   "pw": "E"
+  }
+ },
+ "thumb": {
+  "cenario": "beach",
+  "linha1": "NASCEU",
+  "linha2": "PÃO?!",
+  "objetos": [
+   [
+    "plant",
+    960,
+    830,
+    430
+   ],
+   [
+    "pao",
+    960,
+    640,
+    200
+   ]
+  ]
+ }
+}

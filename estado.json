@@ -1,5 +1,5 @@
 {
- "ultimo": 5,
+ "ultimo": 6,
  "horario": "19:00 America/Sao_Paulo",
  "episodios": [
   {
@@ -92,9 +92,32 @@
     "Tá na cara!"
    ],
    "piada": "os óculos sumidos estavam na cara do Edu"
+  },
+  {
+   "n": 6,
+   "titulo": "O Pé de Pão de Queijo",
+   "temas": [
+    "sementes",
+    "de onde vem a comida",
+    "terra e raiz",
+    "regar na medida",
+    "luz do sol pra planta",
+    "economizar água",
+    "apagar a luz",
+    "reaproveitar",
+    "respeitar os bichos",
+    "cuidar todo dia"
+   ],
+   "musicas": [
+    "Cresce, cresce!",
+    "Planeta azul"
+   ],
+   "piada": "Edu planta um pão de queijo e o caranguejo come a 'árvore'; pé de meia"
   }
  ],
- "fila_para_agendar": [],
+ "fila_para_agendar": [
+  6
+ ],
  "agendados": [
   {
    "n": 2,
