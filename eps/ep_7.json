@@ -1,0 +1,1164 @@
+{
+ "n": 7,
+ "titulo": [
+  "Cadê o",
+  "Ano Novo?"
+ ],
+ "gancho": "CHEGOU!",
+ "dez": "descobertas!",
+ "cenas": [
+  [
+   "beach",
+   "E",
+   "Caranguejo, varre aí! Cação, estica o tapete! Ele está chegando!",
+   "e happy"
+  ],
+  [
+   "beach",
+   "C",
+   "Quem está chegando, Edu? É a sua mamãe?",
+   "two"
+  ],
+  [
+   "beach",
+   "E",
+   "Não! É uma visita muito importante! É o Ano Novo!",
+   "e proud"
+  ],
+  [
+   "beach",
+   "C",
+   "O Ano Novo? Rapaz, mas o Ano Novo não é...",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Eu já arrumei a cama dele, e fiz até um bolo!",
+   "item bolo Pro Ano Novo!"
+  ],
+  [
+   "beach",
+   "C",
+   "Criançada, vocês acham que o Ano Novo é uma pessoa?",
+   "c listen"
+  ],
+  [
+   "beach",
+   "E",
+   "Será que ele vem de ônibus, ou de bicicleta?",
+   "item bike Será?"
+  ],
+  [
+   "beach",
+   "C",
+   "Ai, ai, marujo! O Ano Novo é feito de tempo! Vem, que eu te mostro!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Então vamos passear no tempo! Vem com a gente, criançada!",
+   "title"
+  ],
+  [
+   "coveA",
+   "C",
+   "Primeira descoberta: o dia tem três pedaços!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Três pedaços? Igual a uma pizza?",
+   "e think"
+  ],
+  [
+   "coveA",
+   "C",
+   "Quase! Tem a manhã, a tarde, e a noite!",
+   "list Manhã|Tarde|Noite"
+  ],
+  [
+   "coveA",
+   "E",
+   "De manhã, eu acordo, e tomo o meu café!",
+   "e happy"
+  ],
+  [
+   "coveA",
+   "C",
+   "E de tarde, o que é que você faz?",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Eu brinco! Olha a minha pipa lá no alto!",
+   "item kite Tarde de brincar!"
+  ],
+  [
+   "coveA",
+   "C",
+   "E quando aparecem a lua e as estrelas, que hora é essa?",
+   "c listen"
+  ],
+  [
+   "coveA",
+   "E",
+   "É a noite! Hora de pijama, e de historinha!",
+   "e happy"
+  ],
+  [
+   "coveA",
+   "C",
+   "E depois da noite, vem outra manhã, novinha em folha!",
+   "two happy"
+  ],
+  [
+   "coveA",
+   "*",
+   "Manhã, tarde e noite",
+   "card 1"
+  ],
+  [
+   "quarto",
+   "E",
+   "Cação, pra onde foi o dia de ontem? Já procurei embaixo da cama!",
+   "two bed"
+  ],
+  [
+   "quarto",
+   "C",
+   "O dia de ontem já passou, Edu! Ele mora na nossa memória.",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "Ontem eu comi melancia! Ainda estou lembrando do gostinho!",
+   "item melancia Ontem!"
+  ],
+  [
+   "quarto",
+   "C",
+   "E hoje é agora! É o dia que a gente está vivendo!",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "Oi, dia de hoje! Muito prazer, eu sou o Edu!",
+   "e happy"
+  ],
+  [
+   "quarto",
+   "C",
+   "E amanhã é o dia que ainda vai chegar.",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "E quando o amanhã chegar, ele vai se chamar como?",
+   "e think"
+  ],
+  [
+   "quarto",
+   "C",
+   "Aí ele vira hoje! E o hoje vira ontem!",
+   "list Ontem|Hoje|Amanhã"
+  ],
+  [
+   "quarto",
+   "E",
+   "Que confusão! O tempo troca de nome mais do que eu troco de meia!",
+   "e wow"
+  ],
+  [
+   "quarto",
+   "C",
+   "E olha que você devia trocar mais, marujo!",
+   "c"
+  ],
+  [
+   "quarto",
+   "*",
+   "Ontem, hoje e amanhã",
+   "card 2"
+  ],
+  [
+   "coveB",
+   "C",
+   "Terceira descoberta: sete dias, um atrás do outro, formam uma semana!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Eu sei o nome deles! Segunda, terça, quarta, quinta...",
+   "list Segunda|Terça|Quarta|Quinta"
+  ],
+  [
+   "coveB",
+   "C",
+   "Muito bem! E o que vem depois?",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Sexta, sábado, domingo... e brigadeiro!",
+   "list Sexta|Sábado|Domingo"
+  ],
+  [
+   "coveB",
+   "C",
+   "Brigadeiro não é dia da semana, Edu!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Mas devia ser! Todo mundo ia adorar esse dia!",
+   "item doce Dia do brigadeiro!"
+  ],
+  [
+   "coveB",
+   "C",
+   "E depois do domingo, vem qual, criançada?",
+   "c listen"
+  ],
+  [
+   "coveB",
+   "E",
+   "Segunda de novo! A semana dá uma voltinha!",
+   "e happy"
+  ],
+  [
+   "coveB",
+   "*",
+   "Os dias da semana",
+   "card 3"
+  ],
+  [
+   "coveB",
+   "C",
+   "A semana gira, igual a uma roda! Vamos girar com ela?",
+   "two happy"
+  ],
+  [
+   "m1",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Cação, achei um papel cheio de números! É o telefone do Ano Novo?",
+   "item calendario O que é isso?"
+  ],
+  [
+   "cozinha",
+   "C",
+   "É um calendário! Ele mostra os doze meses do ano!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Doze? Então fala devagar, que eu sou um só!",
+   "e wow"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Janeiro, fevereiro, março, abril!",
+   "list Janeiro|Fevereiro|Março|Abril"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Tem maio, junho, julho, e agosto!",
+   "list Maio|Junho|Julho|Agosto"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Setembro, outubro, novembro, dezembro!",
+   "list Setembro|Outubro|Novembro|Dezembro"
+  ],
+  [
+   "cozinha",
+   "E",
+   "E eu faço aniversário em todos eles?",
+   "e think"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Só uma vez por ano! Cada um tem o seu dia especial!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "E você aí de casa, em que mês faz aniversário?",
+   "e point"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Acabou dezembro, começa janeiro! É aí que chega o Ano Novo!",
+   "two happy"
+  ],
+  [
+   "cozinha",
+   "*",
+   "Os meses do ano",
+   "card 4"
+  ],
+  [
+   "coveC",
+   "C",
+   "Quinta descoberta: o ano muda de roupa quatro vezes! São as estações!",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "Estação de trem? Oba! Eu quero ser o maquinista!",
+   "e laugh"
+  ],
+  [
+   "coveC",
+   "C",
+   "Não, marujo! Estações do ano! No verão, faz calor, e a gente brinca na areia!",
+   "item bucket Verão!"
+  ],
+  [
+   "coveC",
+   "E",
+   "No outono, as folhas caem da árvore! Igual ao meu cabelo!",
+   "e sad"
+  ],
+  [
+   "coveC",
+   "C",
+   "No inverno, faz friozinho! Quem quer um abraço?",
+   "two hearts"
+  ],
+  [
+   "coveC",
+   "E",
+   "E na primavera, nascem as flores!",
+   "item plant Primavera!"
+  ],
+  [
+   "coveC",
+   "C",
+   "E tem lugar do Brasil que é quentinho quase o ano inteiro!",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "Então lá, o boneco de neve vira suco!",
+   "e wow"
+  ],
+  [
+   "coveC",
+   "C",
+   "Verão, outono, inverno, e primavera!",
+   "list Verão|Outono|Inverno|Primavera"
+  ],
+  [
+   "coveC",
+   "*",
+   "As quatro estações",
+   "card 5"
+  ],
+  [
+   "sala",
+   "E",
+   "A campainha! É ele! É o Ano Novo!",
+   "door"
+  ],
+  [
+   "sala",
+   "C",
+   "É só o caranguejo, Edu. Ele veio trazer um relógio!",
+   "c"
+  ],
+  [
+   "sala",
+   "E",
+   "Entra, colega! Que relógio mais bonito!",
+   "item relogio Que horas são?"
+  ],
+  [
+   "sala",
+   "C",
+   "O ponteiro pequeno mostra a hora. O ponteiro grande mostra os minutos!",
+   "c"
+  ],
+  [
+   "sala",
+   "E",
+   "Um pequeno e um grande? Igual a mim e você!",
+   "two"
+  ],
+  [
+   "sala",
+   "C",
+   "O grande está no doze, e o pequeno está no três. Que horas são?",
+   "item relogio Que horas são?"
+  ],
+  [
+   "sala",
+   "E",
+   "São três horas! Hora do lanche!",
+   "e happy"
+  ],
+  [
+   "sala",
+   "C",
+   "E quando os dois ficam juntinhos, lá em cima, no doze?",
+   "item relogio12 E agora?"
+  ],
+  [
+   "sala",
+   "E",
+   "É meio-dia! Ou então, é meia-noite!",
+   "e think"
+  ],
+  [
+   "sala",
+   "C",
+   "Isso! E é bem na meia-noite que o ano muda!",
+   "c"
+  ],
+  [
+   "sala",
+   "*",
+   "Conhecer o relógio",
+   "card 6"
+  ],
+  [
+   "coveD",
+   "E",
+   "Falta muito? E agora, falta muito? E agora?",
+   "e"
+  ],
+  [
+   "coveD",
+   "C",
+   "Calma! Vamos sentir o tamanho do tempo! Um segundo é bem rapidinho!",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "Já passou? Não deu nem pra coçar o nariz!",
+   "e wow"
+  ],
+  [
+   "coveD",
+   "C",
+   "Sessenta segundos, juntinhos, formam um minuto!",
+   "item hour Um minuto!"
+  ],
+  [
+   "coveD",
+   "E",
+   "E o que é que dá pra fazer em um minuto?",
+   "e think"
+  ],
+  [
+   "coveD",
+   "C",
+   "Dá pra pular! Todo mundo de pé! Pula, pula, pula!",
+   "jump"
+  ],
+  [
+   "coveD",
+   "E",
+   "Ufa! Que minuto comprido! A minha perna pediu férias!",
+   "e laugh"
+  ],
+  [
+   "coveD",
+   "C",
+   "Quando a gente brinca, o tempo voa! Quando a gente espera, ele parece uma tartaruga!",
+   "item tartaruga Devagarinho..."
+  ],
+  [
+   "coveD",
+   "E",
+   "Será que ela está trazendo o Ano Novo nas costas?",
+   "e happy"
+  ],
+  [
+   "coveD",
+   "*",
+   "O tamanho de um minuto",
+   "card 7"
+  ],
+  [
+   "beach2",
+   "K",
+   "Edu, olha só! Eu trouxe uma máquina de tirar foto!",
+   "ped happy"
+  ],
+  [
+   "beach2",
+   "E",
+   "Uma foto? Espera, que eu vou pentear a careca!",
+   "e proud"
+  ],
+  [
+   "beach2",
+   "C",
+   "A foto guarda uma lembrança! Todo mundo sorrindo!",
+   "item camera Sorria!"
+  ],
+  [
+   "beach2",
+   "E",
+   "Ai, não! Eu fechei os olhos!",
+   "e laugh"
+  ],
+  [
+   "beach2",
+   "C",
+   "Lembrança também dá pra guardar num desenho, ou numa história!",
+   "list Foto|Desenho|História"
+  ],
+  [
+   "beach2",
+   "K",
+   "Eu lembro do dia em que aprendi a andar de bicicleta!",
+   "ped"
+  ],
+  [
+   "beach2",
+   "E",
+   "E eu lembro do dia em que plantei um pão de queijo!",
+   "item pao Boas lembranças!"
+  ],
+  [
+   "beach2",
+   "C",
+   "Quando o ano acaba, a gente lembra das coisas boas, e agradece!",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "Obrigado, Ano Velho! Leva um pedaço de bolo pra viagem!",
+   "item fatia Pra viagem!"
+  ],
+  [
+   "beach2",
+   "*",
+   "Guardar as lembranças",
+   "card 8"
+  ],
+  [
+   "coveE",
+   "C",
+   "Ano novo é uma boa hora pra fazer um plano!",
+   "c"
+  ],
+  [
+   "coveE",
+   "E",
+   "Eu já tenho um plano! Vou aprender a voar!",
+   "e proud"
+  ],
+  [
+   "coveE",
+   "C",
+   "Rá, rá, rá! Que tal começar com um plano menorzinho?",
+   "c"
+  ],
+  [
+   "coveE",
+   "E",
+   "Então eu quero aprender a assobiar! Por enquanto, só sai vento!",
+   "e think"
+  ],
+  [
+   "coveE",
+   "C",
+   "Muito bom! E a gente consegue assim, um passinho de cada vez!",
+   "steps3 Escolher|Treinar|Tentar de novo"
+  ],
+  [
+   "coveE",
+   "E",
+   "E se eu não conseguir de primeira?",
+   "e sad"
+  ],
+  [
+   "coveE",
+   "C",
+   "Tudo bem! Errar faz parte. A gente treina mais um pouquinho!",
+   "c"
+  ],
+  [
+   "coveE",
+   "E",
+   "E você aí de casa, o que quer aprender no ano que vem?",
+   "e point"
+  ],
+  [
+   "coveE",
+   "C",
+   "Fala bem alto, que eu quero escutar!",
+   "c listen"
+  ],
+  [
+   "coveE",
+   "E",
+   "Nossa! Quanta ideia boa!",
+   "e happy"
+  ],
+  [
+   "coveE",
+   "*",
+   "Fazer um plano",
+   "card 9"
+  ],
+  [
+   "beach3",
+   "C",
+   "Última descoberta: pra receber o ano novo, a gente conta de trás pra frente!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "De trás pra frente? Então eu vou ficar de costas!",
+   "e laugh"
+  ],
+  [
+   "beach3",
+   "C",
+   "Quem anda pra trás são os números, marujo! Vamos ensaiar?",
+   "two"
+  ],
+  [
+   "beach3",
+   "C",
+   "Dez, nove, oito, sete, seis, cinco, quatro, três, dois, um!",
+   "list 10, 9, 8|7, 6, 5|4, 3, 2|1!"
+  ],
+  [
+   "beach3",
+   "E",
+   "Feliz Ano Novo! Cadê ele? Cadê ele?",
+   "e wow"
+  ],
+  [
+   "beach3",
+   "K",
+   "Edu, era só o ensaio!",
+   "ped happy"
+  ],
+  [
+   "beach3",
+   "C",
+   "E os fogos? Criança só olha de longe, bem pertinho de um adulto!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "E sem barulhão, que assusta o cachorrinho, e o neném também!",
+   "e"
+  ],
+  [
+   "beach3",
+   "*",
+   "Contar de trás pra frente",
+   "card 10"
+  ],
+  [
+   "beach3",
+   "E",
+   "Agora eu entendi! O Ano Novo não vem de ônibus!",
+   "e think"
+  ],
+  [
+   "beach3",
+   "C",
+   "Isso! Ele é um montão de dias novinhos, pra gente brincar e aprender!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "Mas então, quem vai comer o bolo que eu fiz?",
+   "item bolo E agora?"
+  ],
+  [
+   "beach3",
+   "K",
+   "Eu! Eu posso te ajudar com isso!",
+   "ped happy"
+  ],
+  [
+   "beach3",
+   "C",
+   "Bolo pra todo mundo, e música pra dançar!",
+   "two happy"
+  ],
+  [
+   "m2",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "beach3",
+   "K",
+   "Tchau, gente! Feliz Ano Novo!",
+   "ped happy"
+  ],
+  [
+   "beach3",
+   "E",
+   "E você aí de casa, conta pra alguém a melhor lembrança do seu ano!",
+   "e point"
+  ],
+  [
+   "beach3",
+   "C",
+   "E aproveita bem o dia de hoje! Ele é novinho em folha!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "Cação, amanhã eu vou chamar outra visita! O Carnaval!",
+   "e think"
+  ],
+  [
+   "beach3",
+   "C",
+   "Edu! Esse aí vai trazer a bateria inteira, rapaz!",
+   "two happy"
+  ],
+  [
+   "beach3",
+   "E",
+   "Então eu vou fazer mais bolo! Tchau, galerinha!",
+   "e happy"
+  ]
+ ],
+ "reels": [
+  [
+   "beach",
+   "E",
+   "Corre! O Ano Novo está chegando!",
+   "e wow"
+  ],
+  [
+   "cove",
+   "C",
+   "Edu, o Ano Novo não é uma pessoa!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Não? Mas eu já fiz a cama dele!",
+   "e"
+  ],
+  [
+   "cove",
+   "C",
+   "Ai, ai, ai, marujo!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Olha! Acho que é ele!",
+   "crab Sou eu!"
+  ],
+  [
+   "cove",
+   "C",
+   "Criançada, como é que o Ano Novo chega?",
+   "c"
+  ],
+  [
+   "palco",
+   "C",
+   "Tem música pra cantar, e dez descobertas sobre o tempo!",
+   "dance"
+  ],
+  [
+   "beach",
+   "E",
+   "Cadê o Ano Novo? Episódio novo de As Aventuras de Edu e Cação, no YouTube!",
+   "end"
+  ],
+  [
+   "beach",
+   "C",
+   "Vem contar com a gente!",
+   "end2"
+  ]
+ ],
+ "musicas": {
+  "A": {
+   "nome": "Gira, semana!",
+   "enfeites": [
+    "ball",
+    "doce",
+    "kite"
+   ],
+   "bpm": 124,
+   "ch": [
+    "C",
+    "Am",
+    "F",
+    "G",
+    "C",
+    "Am",
+    "G",
+    "C"
+   ],
+   "r": [
+    "F",
+    "C",
+    "G",
+    "Am"
+   ],
+   "p": [
+    "F",
+    "G",
+    "Am",
+    "G"
+   ],
+   "H": [
+    [
+     "Gi-ra, gi-ra, gi-ra!",
+     [
+      76,
+      74,
+      76,
+      77,
+      76,
+      79
+     ],
+     [
+      0.5,
+      1,
+      0.5,
+      1,
+      0.5,
+      1
+     ],
+     "Gira!"
+    ],
+    [
+     "A se-ma-na ro-dou!",
+     [
+      72,
+      74,
+      76,
+      79,
+      77,
+      76
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      0.5,
+      1.5
+     ],
+     "Rodou!"
+    ],
+    [
+     "Se-gun-da, ter-ça, quar-ta, quin-ta, sex-ta che-gou!",
+     [
+      72,
+      74,
+      76,
+      76,
+      77,
+      77,
+      76,
+      74,
+      76,
+      77,
+      79,
+      77,
+      76
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     0
+    ],
+    [
+     "Sá-ba-do! Do-min-go! Lá, lá, lá!",
+     [
+      79,
+      77,
+      76,
+      77,
+      76,
+      74,
+      76,
+      74,
+      72
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      0.5,
+      0.5,
+      1,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Segunda eu acordei com o pé na panela!"
+    ],
+    [
+     "E",
+     "Na terça eu procurei a minha outra chinela!"
+    ],
+    [
+     "C",
+     "Na quarta tem história, na quinta tem canção!"
+    ],
+    [
+     "C",
+     "Na sexta a gente dança até cair no chão!"
+    ]
+   ],
+   "P": [
+    [
+     "Quantos dias ela tem?",
+     "Sete!"
+    ],
+    [
+     "E depois do sábado?",
+     "Domingo!"
+    ],
+    [
+     "E quem quer girar?",
+     "Eu, eu!"
+    ],
+    [
+     "Gira, vai!",
+     0
+    ]
+   ],
+   "pw": "C"
+  },
+  "B": {
+   "nome": "Tic, tac, já!",
+   "enfeites": [
+    "relogio12",
+    "balao",
+    "bolo"
+   ],
+   "bpm": 122,
+   "ch": [
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C",
+    "C"
+   ],
+   "r": [
+    "Am",
+    "F",
+    "C",
+    "G"
+   ],
+   "p": [
+    "F",
+    "G",
+    "Am",
+    "G"
+   ],
+   "H": [
+    [
+     "Tic, tac, tic, tac!",
+     [
+      72,
+      79,
+      72,
+      79
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     "Tic, tac!"
+    ],
+    [
+     "O tem-po vai pas-sar!",
+     [
+      76,
+      77,
+      79,
+      77,
+      76,
+      74
+     ],
+     [
+      0.5,
+      1,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     "Já!"
+    ],
+    [
+     "On-tem foi bom, ho-je_é me-lhor, e_a-ma-nhã vai bri-lhar!",
+     [
+      72,
+      74,
+      76,
+      76,
+      77,
+      76,
+      74,
+      72,
+      74,
+      76,
+      77,
+      76,
+      77,
+      79
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     0
+    ],
+    [
+     "Três, dois, um! Va-mos lá!",
+     [
+      79,
+      77,
+      76,
+      74,
+      76,
+      72
+     ],
+     [
+      1,
+      1,
+      1,
+      0.5,
+      0.5,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Arrumei a cama, estiquei o tapete!"
+    ],
+    [
+     "E",
+     "Até o caranguejo colocou um colete!"
+    ],
+    [
+     "C",
+     "Guarda uma lembrança no seu coração!"
+    ],
+    [
+     "C",
+     "Que todo dia novo é uma invenção!"
+    ]
+   ],
+   "P": [
+    [
+     "E o dia de ontem?",
+     "Passou!"
+    ],
+    [
+     "E o dia de hoje?",
+     "Chegou!"
+    ],
+    [
+     "E o dia de amanhã?",
+     "Vem aí!"
+    ],
+    [
+     "Então, já!",
+     0
+    ]
+   ],
+   "pw": "E"
+  }
+ },
+ "thumb": {
+  "cenario": "beach",
+  "linha1": "TOC! TOC!",
+  "linha2": "QUEM É?!",
+  "objetos": [
+   [
+    "relogio12",
+    960,
+    775,
+    430
+   ]
+  ]
+ }
+}

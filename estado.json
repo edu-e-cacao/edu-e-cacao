@@ -1,5 +1,5 @@
 {
- "ultimo": 6,
+ "ultimo": 7,
  "horario": "19:00 America/Sao_Paulo",
  "episodios": [
   {
@@ -113,9 +113,32 @@
     "Planeta azul"
    ],
    "piada": "Edu planta um pão de queijo e o caranguejo come a 'árvore'; pé de meia"
+  },
+  {
+   "n": 7,
+   "titulo": "Cadê o Ano Novo?",
+   "temas": [
+    "manhã, tarde e noite",
+    "ontem, hoje e amanhã",
+    "dias da semana",
+    "meses do ano",
+    "estações do ano",
+    "relógio e horas",
+    "um minuto",
+    "lembranças",
+    "fazer um plano",
+    "contar de trás pra frente"
+   ],
+   "musicas": [
+    "Gira, semana!",
+    "Tic, tac, já!"
+   ],
+   "piada": "Edu acha que o Ano Novo é uma visita, arruma a cama e faz bolo pra ele; dia do brigadeiro"
   }
  ],
- "fila_para_agendar": [],
+ "fila_para_agendar": [
+  7
+ ],
  "agendados": [
   {
    "n": 2,

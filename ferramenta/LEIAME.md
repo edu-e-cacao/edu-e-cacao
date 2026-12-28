@@ -25,7 +25,7 @@ beach (pôr do sol), coveA até coveF (praia azul), sala, banho, quarto, cozinha
 
 ### Ações
 - Falas: `e` (Edu de perto; variações `e happy|sad|wow|think|angry|point|laugh|proud|breathe`), `c` (Cação; `c listen` espera a criança responder, `c breathe`), `two` (os dois; `two happy|hearts`).
-- Objeto no centro: `item NOME Texto curto!`. Nomes: brush, paste, soap, ball, car, brick, box, sock, broom, plant, pao, pot, dish, spoon, napkin, balao, balao2, balao3, bolo, fatia, copo, maca, banana2, melancia, abacaxi, brocolis, cenoura, tomate, feijao, prato0, prato1, doce, protetor, medalha, raiva, triste, medo, alegre, orelha, tartaruga, ovo, chegada, crab, puffer, fish0, bucket, kite, hat, glasses, bottle, camera, shell, coin, bike, castle.
+- Objeto no centro: `item NOME Texto curto!`. Nomes: brush, paste, soap, ball, car, brick, box, sock, broom, plant, pao, pot, dish, spoon, napkin, balao, balao2, balao3, bolo, fatia, copo, maca, banana2, melancia, abacaxi, brocolis, cenoura, tomate, feijao, prato0, prato1, doce, protetor, medalha, raiva, triste, medo, alegre, orelha, tartaruga, ovo, chegada, crab, puffer, fish0, bucket, kite, hat, glasses, bottle, camera, shell, coin, bike, castle, hour (ampulheta), relogio (3 horas), relogio12 (meio-dia/meia-noite), calendario (dezembro).
 - Listas: `list a|b|c|d`, `steps3 a|b|c`.
 - Pedrinho (só beach): `ped`, `ped happy`, `ped sad`, `edped happy|sorry|castle`.
 - Gags de praia: `crab`, `five` (toca aqui com splash), `under`, `under puffer`, `puffer big`, `balloon away|back|many|fly`, `count` (conta de 1 a 5), `share`, `fila`, `barba`, `ears`, `feel` (as 4 emoções), `along`, `jump`, `heart`, `race go|mid|fall|help|end`.
