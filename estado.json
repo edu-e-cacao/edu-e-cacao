@@ -136,9 +136,7 @@
    "piada": "Edu acha que o Ano Novo é uma visita, arruma a cama e faz bolo pra ele; dia do brigadeiro"
   }
  ],
- "fila_para_agendar": [
-  7
- ],
+ "fila_para_agendar": [],
  "agendados": [
   {
    "n": 2,
@@ -163,6 +161,11 @@
   {
    "n": 6,
    "data": "2026-12-27",
+   "hora": "19:00"
+  },
+  {
+   "n": 7,
+   "data": "2026-12-28",
    "hora": "19:00"
   }
  ],
