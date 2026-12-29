@@ -21,7 +21,7 @@ def bed(n):
   return cache[n]
 for q,(sc,a,b,m) in enumerate(runs):
   if m:continue
-  n=2 if sc=='boca' else 0 if sc[:3]=='sal' else {'banho':1,'quarto':3,'cozinha':0,'cozinha2':1,'cred':3,'beach':1,'beach2':3,'beach3':0,'coveA':0,'coveB':3,'coveC':1,'coveD':0,'coveE':2,'coveF':3}[sc];y=bed(n).astype(np.float32);N=int((b-a)*SR);z=np.tile(y,(N//len(y)+1,1))[:N].copy()
+  n=2 if sc=='boca' else 0 if sc[:3]=='sal' else {'banho':1,'quarto':3,'cozinha':0,'cozinha2':1,'cred':3,'beach':1,'beach2':3,'beach3':0,'coveA':0,'coveB':3,'coveC':1,'coveD':0,'coveE':2,'coveF':3}.get(sc,sum(map(ord,sc))%4);y=bed(n).astype(np.float32);N=int((b-a)*SR);z=np.tile(y,(N//len(y)+1,1))[:N].copy()
   f1=int(.25*SR);z[:f1]*=np.linspace(0,1,f1)[:,None];z[-f1:]*=np.linspace(1,0,f1)[:,None];r=np.sqrt((z**2).mean());i=int(a*SR);mu[i:i+N]+=z*(.105/r)
 i_wow=lambda e:e['i']%2==0
 prev=None

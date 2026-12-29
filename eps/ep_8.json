@@ -1,0 +1,1184 @@
+{
+ "n": 8,
+ "titulo": [
+  "A Viagem",
+  "na Caixa!"
+ ],
+ "gancho": "PARTIU!",
+ "dez": "dicas!",
+ "cenas": [
+  [
+   "beach",
+   "E",
+   "Vrum, vrum! Bibi! Sai da frente, que lá vou eu!",
+   "e happy caixa"
+  ],
+  [
+   "beach",
+   "C",
+   "Edu, o que é que você está fazendo dentro dessa caixa?",
+   "two"
+  ],
+  [
+   "beach",
+   "E",
+   "Caixa? Isso aqui é o meu carro novo! Ele é de papelão!",
+   "item caixa Meu carro novo!"
+  ],
+  [
+   "beach",
+   "C",
+   "E cadê o volante, marujo?",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "O volante é um prato! E a buzina é o caranguejo! Bibi!",
+   "crab"
+  ],
+  [
+   "beach",
+   "C",
+   "Rá, rá, rá! E pra onde vai esse carrão?",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Vou dar a volta ao mundo! Só volto na hora do jantar!",
+   "e proud caixa"
+  ],
+  [
+   "beach",
+   "C",
+   "Então eu vou junto! Mas quem viaja bem, viaja com cuidado!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Apertem os cintos, criançada! A viagem vai começar!",
+   "title"
+  ],
+  [
+   "quarto",
+   "C",
+   "Primeira dica de viagem: arrumar a mochila!",
+   "two"
+  ],
+  [
+   "quarto",
+   "E",
+   "A minha já está pronta! Olha só o tamanho dela!",
+   "item mochila Minha mochila!"
+  ],
+  [
+   "quarto",
+   "C",
+   "Que mochila pesada! O que é que tem aqui dentro?",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "A geladeira, o sofá, e uma melancia, pra dar sorte!",
+   "item melancia Pra dar sorte!"
+  ],
+  [
+   "quarto",
+   "C",
+   "Edu! A gente só leva o que vai usar!",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "Mas e se eu precisar sentar no sofá?",
+   "e think"
+  ],
+  [
+   "quarto",
+   "C",
+   "Leva roupa, água, um lanchinho, e um brinquedo!",
+   "list Roupa|Água|Lanchinho|Brinquedo"
+  ],
+  [
+   "quarto",
+   "E",
+   "Tchau, geladeira! Cuida bem do meu queijo!",
+   "e sad"
+  ],
+  [
+   "quarto",
+   "C",
+   "Agora sim! Ficou levinha!",
+   "two happy"
+  ],
+  [
+   "quarto",
+   "*",
+   "Arrumar a mochila",
+   "card 1"
+  ],
+  [
+   "coveA",
+   "C",
+   "Segunda dica: entrou no carro, coloca o cinto!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "O meu cinto está aqui, segurando a minha calça!",
+   "e proud"
+  ],
+  [
+   "coveA",
+   "C",
+   "Não é esse, Edu! É o cinto de segurança! Ele abraça a gente!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Oba! Eu adoro abraço! Clique!",
+   "e happy"
+  ],
+  [
+   "coveA",
+   "C",
+   "E criança viaja onde, marujada?",
+   "c listen"
+  ],
+  [
+   "coveA",
+   "E",
+   "No banco de trás, na cadeirinha, bem presinha!",
+   "e point"
+  ],
+  [
+   "coveA",
+   "C",
+   "Isso! Todas as vezes, até quando é pertinho!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "E a melancia? Ela também precisa de cinto?",
+   "item melancia Clique!"
+  ],
+  [
+   "coveA",
+   "C",
+   "Essa aí você já comeu metade, rapaz!",
+   "two happy"
+  ],
+  [
+   "coveA",
+   "*",
+   "Colocar o cinto",
+   "card 2"
+  ],
+  [
+   "coveB",
+   "E",
+   "Vrum, vrum! Opa! Tem uma luz vermelha ali na frente!",
+   "e wow caixa"
+  ],
+  [
+   "coveB",
+   "C",
+   "É o semáforo! Ele fala com a gente pelas cores!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Igual a um tomate! Vermelho quer dizer o quê?",
+   "item tomate Vermelho!"
+  ],
+  [
+   "coveB",
+   "C",
+   "Vermelho é pra parar!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "E o amarelo, igual a banana?",
+   "item banana2 Amarelo!"
+  ],
+  [
+   "coveB",
+   "C",
+   "Amarelo quer dizer: atenção! Já vai fechar!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "E o verde, igual ao brócolis?",
+   "item brocolis Verde!"
+  ],
+  [
+   "coveB",
+   "C",
+   "Verde quer dizer que o carro pode seguir!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Tomate para, banana espera, brócolis vai! Fiquei com fome!",
+   "e laugh"
+  ],
+  [
+   "coveB",
+   "C",
+   "Vamos brincar? Quando eu falar verde, todo mundo pula! Verde!",
+   "jump"
+  ],
+  [
+   "coveB",
+   "E",
+   "Vermelho! Virei uma estátua! Ninguém se mexe!",
+   "e"
+  ],
+  [
+   "coveB",
+   "*",
+   "As cores do semáforo",
+   "card 3"
+  ],
+  [
+   "coveC",
+   "C",
+   "Quarta dica: pra atravessar a rua, a gente para na calçada!",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "E eu posso sair correndo, igual a um foguete?",
+   "e think"
+  ],
+  [
+   "coveC",
+   "C",
+   "Nunca! Rua não é lugar de correr! Criança só atravessa com um adulto!",
+   "c"
+  ],
+  [
+   "coveC",
+   "C",
+   "A gente para, dá a mão, e olha para os dois lados!",
+   "steps3 Parar|Dar a mão|Olhar os dois lados"
+  ],
+  [
+   "coveC",
+   "E",
+   "Olhei pra cá! Olhei pra lá! Fiquei tontinho!",
+   "e wow"
+  ],
+  [
+   "coveC",
+   "C",
+   "E a gente passa em cima da faixa de pedestre!",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "A faixa parece uma zebra deitada! Com licença, dona zebra!",
+   "e happy"
+  ],
+  [
+   "coveC",
+   "C",
+   "E se a bola fugir pra rua, criançada?",
+   "item ball E agora?"
+  ],
+  [
+   "coveC",
+   "E",
+   "Deixa ela ir! E chama um adulto pra pegar!",
+   "e point"
+  ],
+  [
+   "coveC",
+   "*",
+   "Atravessar com um adulto",
+   "card 4"
+  ],
+  [
+   "coveC",
+   "C",
+   "O sinal ficou verde! Segura firme, que o carrinho vai dançar!",
+   "two happy"
+  ],
+  [
+   "m1",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "coveD",
+   "E",
+   "Cação, dá pra dar a volta ao mundo só de carro?",
+   "two"
+  ],
+  [
+   "coveD",
+   "C",
+   "Tem viagem por terra, por água, e pelo ar!",
+   "list Por terra|Por água|Pelo ar"
+  ],
+  [
+   "coveD",
+   "E",
+   "Por terra, tem carro, ônibus, e bicicleta!",
+   "item bike Por terra!"
+  ],
+  [
+   "coveD",
+   "C",
+   "E quem anda de bicicleta, coloca o quê na cabeça?",
+   "c listen"
+  ],
+  [
+   "coveD",
+   "E",
+   "Capacete! Pra proteger a minha careca preciosa!",
+   "e proud"
+  ],
+  [
+   "coveD",
+   "C",
+   "Por água, tem barco, canoa, e navio!",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "E pelo ar, tem avião! Ou então, um montão de balões!",
+   "balloon fly"
+  ],
+  [
+   "coveD",
+   "C",
+   "Desce daí, marujo! Você esqueceu a mochila!",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "E submarino, vai por onde? Por baixo do almoço dos peixes!",
+   "e laugh"
+  ],
+  [
+   "coveD",
+   "*",
+   "Por terra, água e ar",
+   "card 5"
+  ],
+  [
+   "beach2",
+   "E",
+   "Chegamos numa praia nova! Vou pular na água agora mesmo!",
+   "e happy"
+  ],
+  [
+   "beach2",
+   "C",
+   "Epa! Sexta dica: na água, só com um adulto bem pertinho!",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "Mas a água está no meu joelho!",
+   "e"
+  ],
+  [
+   "beach2",
+   "C",
+   "Até no rasinho, Edu! O adulto fica do lado, de olho em você!",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "E no barco, todo mundo usa colete salva-vidas!",
+   "e point"
+  ],
+  [
+   "beach2",
+   "C",
+   "E bandeira vermelha na praia quer dizer perigo! Ninguém entra!",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "Entendi! Vermelho é pare, até na praia!",
+   "e wow"
+  ],
+  [
+   "beach2",
+   "C",
+   "Adulto pertinho, colete no barco, e olho na bandeira!",
+   "steps3 Adulto pertinho|Colete no barco|Olho na bandeira"
+  ],
+  [
+   "beach2",
+   "E",
+   "Então vou encher o meu balde, e molhar só o dedão!",
+   "item bucket Só o dedão!"
+  ],
+  [
+   "beach2",
+   "*",
+   "Na água, com um adulto",
+   "card 6"
+  ],
+  [
+   "coveE",
+   "E",
+   "Cação? Cação? Cadê você? Eu me perdi!",
+   "e sad"
+  ],
+  [
+   "coveE",
+   "C",
+   "Eu estou atrás de você, Edu.",
+   "two"
+  ],
+  [
+   "coveE",
+   "E",
+   "Ufa! Fiquei perdido um tempão! Uns três segundos!",
+   "e laugh"
+  ],
+  [
+   "coveE",
+   "C",
+   "Isso pode acontecer num passeio. Vamos aprender o que fazer?",
+   "c"
+  ],
+  [
+   "coveE",
+   "C",
+   "Fica paradinho no lugar, e chama bem alto por quem está com você!",
+   "steps3 Ficar parado|Chamar bem alto|Pedir ajuda"
+  ],
+  [
+   "coveE",
+   "E",
+   "E pra quem é que eu peço ajuda?",
+   "e think"
+  ],
+  [
+   "coveE",
+   "C",
+   "Pra quem trabalha ali, como o guarda, ou o salva-vidas!",
+   "c"
+  ],
+  [
+   "coveE",
+   "E",
+   "E eu não saio dali com quem eu não conheço!",
+   "e point"
+  ],
+  [
+   "coveE",
+   "C",
+   "Muito bem! E aprende em casa o nome completo da mamãe, ou de quem cuida de você!",
+   "c"
+  ],
+  [
+   "coveE",
+   "E",
+   "O nome da minha mãe é Mamãe! Mamãe da Silva!",
+   "e proud"
+  ],
+  [
+   "coveE",
+   "C",
+   "Ih, marujo! Vamos treinar mais um pouquinho!",
+   "two happy"
+  ],
+  [
+   "coveE",
+   "*",
+   "Se eu me perder",
+   "card 7"
+  ],
+  [
+   "beach3",
+   "E",
+   "Olha! Achei um mapa! Aqui diz que tem um tesouro!",
+   "e wow"
+  ],
+  [
+   "beach3",
+   "C",
+   "Que beleza! Oitava dica: esquerda e direita!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "Eu sei! Uma é essa, e a outra é a outra!",
+   "e happy"
+  ],
+  [
+   "beach3",
+   "C",
+   "Olha para as suas mãos! Cada uma mora de um lado do corpo!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "Eu desenho com a mão direita! E você aí de casa?",
+   "e point"
+  ],
+  [
+   "beach3",
+   "C",
+   "Tem gente que usa a esquerda, e tem gente que usa a direita! As duas são ótimas!",
+   "list Esquerda|Direita"
+  ],
+  [
+   "beach3",
+   "E",
+   "Três passos pra esquerda! Dois pulos pra direita! Achei!",
+   "item chest O tesouro!"
+  ],
+  [
+   "beach3",
+   "C",
+   "Abre, Edu! O que será que tem aí dentro?",
+   "c listen"
+  ],
+  [
+   "beach3",
+   "E",
+   "É a minha outra meia! Então era aqui que ela se escondeu!",
+   "item sock Que tesouro!"
+  ],
+  [
+   "beach3",
+   "C",
+   "Que cheirinho de tesouro antigo, rapaz!",
+   "c"
+  ],
+  [
+   "beach3",
+   "*",
+   "Esquerda e direita",
+   "card 8"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Chegamos em outro país! Será que alguém aqui me entende?",
+   "two"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Nona dica: cada lugar tem um jeito de falar oi!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Então ensina pra gente, professor tubarão!",
+   "e happy"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Na Argentina, o oi é assim: ôla!",
+   "item balao Hola!"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Ôla! Eu já sei falar com a Argentina inteira!",
+   "e proud"
+  ],
+  [
+   "cozinha",
+   "C",
+   "E na Itália, eles falam: tchau!",
+   "item balao2 Ciao!"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Mas ele nem chegou, e já está indo embora?",
+   "e wow"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Lá, tchau serve pra chegar, e também pra sair!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "E a comida também muda! Eu quero provar o mundo inteiro!",
+   "item prato1 Hum!"
+  ],
+  [
+   "cozinha",
+   "C",
+   "E tem um oi que todo mundo entende: um sorriso, e a mãozinha abanando!",
+   "two happy"
+  ],
+  [
+   "cozinha",
+   "*",
+   "Oi em todo lugar",
+   "card 9"
+  ],
+  [
+   "beach4",
+   "E",
+   "Cação, estou com uma coisinha apertada aqui no peito.",
+   "heart"
+  ],
+  [
+   "beach4",
+   "C",
+   "Isso é saudade, Edu! É o amor lembrando de quem está longe.",
+   "c"
+  ],
+  [
+   "beach4",
+   "E",
+   "Saudade da minha cama, da mamãe, e do meu queijo!",
+   "e sad"
+  ],
+  [
+   "beach4",
+   "C",
+   "Dá pra ligar, fazer um desenho, ou pedir um abraço!",
+   "list Ligar|Desenhar|Abraçar"
+  ],
+  [
+   "beach4",
+   "E",
+   "Eu quero voltar pra casa! Mas a gente está tão longe!",
+   "e sad"
+  ],
+  [
+   "beach4",
+   "K",
+   "Oi, Edu! Vocês ainda estão brincando nessa caixa?",
+   "ped happy"
+  ],
+  [
+   "beach4",
+   "E",
+   "Pedrinho! Você também veio até o outro lado do mundo?",
+   "e wow"
+  ],
+  [
+   "beach4",
+   "K",
+   "Que outro lado? Vocês não saíram da praia o dia todo!",
+   "ped"
+  ],
+  [
+   "beach4",
+   "E",
+   "Não saímos? Mas eu dirigi tanto! Até cansei o pé!",
+   "e think"
+  ],
+  [
+   "beach4",
+   "C",
+   "A caixa não tem roda, marujo! Quem viajou foi a imaginação!",
+   "two hearts"
+  ],
+  [
+   "beach4",
+   "*",
+   "Sentir saudade",
+   "card 10"
+  ],
+  [
+   "beach4",
+   "E",
+   "Então a minha casa está logo ali? Que viagem rápida!",
+   "e happy"
+  ],
+  [
+   "beach4",
+   "C",
+   "A melhor parte da viagem é ter pra onde voltar!",
+   "c"
+  ],
+  [
+   "beach4",
+   "K",
+   "Agora é a minha vez! Eu quero ir até a Lua!",
+   "ped happy"
+  ],
+  [
+   "beach4",
+   "C",
+   "Todo mundo na caixa! Mas primeiro, uma música!",
+   "two happy"
+  ],
+  [
+   "m2",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "beach4",
+   "K",
+   "Tchau, gente! Boa viagem!",
+   "ped happy"
+  ],
+  [
+   "beach4",
+   "E",
+   "E você aí de casa, pra onde vai viajar na sua imaginação?",
+   "e point"
+  ],
+  [
+   "beach4",
+   "C",
+   "Se tiver uma caixa bem grande, chama um adulto, e brinca também!",
+   "c"
+  ],
+  [
+   "beach4",
+   "E",
+   "Cação, a minha caixa quebrou! Vou levar no mecânico!",
+   "item caixa Quebrou!"
+  ],
+  [
+   "beach4",
+   "C",
+   "Edu! Leva na papelaria, rapaz!",
+   "two happy"
+  ],
+  [
+   "beach4",
+   "E",
+   "Então eu vou a pé! Bibi! Tchau, galerinha!",
+   "e happy caixa"
+  ]
+ ],
+ "reels": [
+  [
+   "beach",
+   "E",
+   "Olha o meu carro novo! Vrum, vrum!",
+   "e wow caixa"
+  ],
+  [
+   "cove",
+   "C",
+   "Edu, isso é uma caixa de papelão!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "E a buzina? Bibi!",
+   "crab Bibi!"
+  ],
+  [
+   "cove",
+   "C",
+   "E cadê o volante, marujo?",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Vou dar a volta ao mundo!",
+   "e caixa"
+  ],
+  [
+   "cove",
+   "C",
+   "Criançada, até onde será que ele chega?",
+   "c"
+  ],
+  [
+   "palco",
+   "C",
+   "Tem música pra cantar, e dez dicas de viagem!",
+   "dance"
+  ],
+  [
+   "beach",
+   "E",
+   "A Viagem na Caixa! Episódio novo de As Aventuras de Edu e Cação, no YouTube!",
+   "end"
+  ],
+  [
+   "beach",
+   "C",
+   "Vem viajar com a gente!",
+   "end2"
+  ]
+ ],
+ "musicas": {
+  "A": {
+   "nome": "Vrum, vrum, vem!",
+   "enfeites": [
+    "car",
+    "caixa",
+    "mochila"
+   ],
+   "bpm": 126,
+   "ch": [
+    "C",
+    "G",
+    "Am",
+    "F",
+    "C",
+    "G",
+    "F",
+    "C"
+   ],
+   "r": [
+    "Am",
+    "F",
+    "C",
+    "G"
+   ],
+   "p": [
+    "F",
+    "G",
+    "Am",
+    "G"
+   ],
+   "H": [
+    [
+     "Vrum, vrum, vrum, lá vou eu!",
+     [
+      72,
+      76,
+      79,
+      77,
+      76,
+      74
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      0.5,
+      1
+     ],
+     "Vrum!"
+    ],
+    [
+     "Põe o cin-to_e vem!",
+     [
+      72,
+      74,
+      76,
+      74,
+      77
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1.5
+     ],
+     "Clique!"
+    ],
+    [
+     "Na cai-xa de pa-pe-lão, eu vou a-té o mar!",
+     [
+      72,
+      72,
+      76,
+      76,
+      79,
+      77,
+      76,
+      72,
+      74,
+      76,
+      77,
+      76,
+      74
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     0
+    ],
+    [
+     "Que vi-a-gem! Lá, lá, lá!",
+     [
+      72,
+      77,
+      77,
+      76,
+      79,
+      76,
+      72
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      2,
+      1,
+      1,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Botei a geladeira dentro da mala!"
+    ],
+    [
+     "E",
+     "Levei até o sofá e o tapete da sala!"
+    ],
+    [
+     "C",
+     "O sinal ficou vermelho, eu vou parar!"
+    ],
+    [
+     "C",
+     "Ele ficou verdinho, já pode passar!"
+    ]
+   ],
+   "P": [
+    [
+     "Sinal vermelho?",
+     "Parou!"
+    ],
+    [
+     "Sinal amarelo?",
+     "Atenção!"
+    ],
+    [
+     "Sinal verde?",
+     "Andou!"
+    ],
+    [
+     "Vrum, vrum, vem!",
+     0
+    ]
+   ],
+   "pw": "C"
+  },
+  "B": {
+   "nome": "Oi, mundo!",
+   "enfeites": [
+    "balao",
+    "mochila",
+    "balao3"
+   ],
+   "bpm": 122,
+   "ch": [
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C",
+    "C"
+   ],
+   "r": [
+    "F",
+    "C",
+    "G",
+    "Am"
+   ],
+   "p": [
+    "F",
+    "G",
+    "Am",
+    "G"
+   ],
+   "H": [
+    [
+     "Oi, oi, oi, mun-do!",
+     [
+      77,
+      76,
+      77,
+      79,
+      76
+     ],
+     [
+      1,
+      0.5,
+      0.5,
+      1,
+      1
+     ],
+     "Oi, oi!"
+    ],
+    [
+     "Que-ro te_a-bra-çar!",
+     [
+      74,
+      76,
+      79,
+      77,
+      76
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1.5
+     ],
+     "Vem cá!"
+    ],
+    [
+     "Tem a-mi-go do la-do de cá, do la-do de lá!",
+     [
+      72,
+      72,
+      77,
+      76,
+      77,
+      76,
+      74,
+      72,
+      74,
+      74,
+      76,
+      77,
+      76,
+      74
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     0
+    ],
+    [
+     "Vi-a-jar, lá, lá, lá, lá!",
+     [
+      72,
+      74,
+      76,
+      79,
+      77,
+      76,
+      72
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      0.5,
+      1,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Eu fui até a Lua sem sair do lugar!"
+    ],
+    [
+     "E",
+     "Levei uma bolacha pra poder lanchar!"
+    ],
+    [
+     "C",
+     "Se der uma saudade, é só respirar!"
+    ],
+    [
+     "C",
+     "A nossa casinha vai te esperar!"
+    ]
+   ],
+   "P": [
+    [
+     "Vamos por terra?",
+     "Vamos!"
+    ],
+    [
+     "Vamos por água?",
+     "Vamos!"
+    ],
+    [
+     "Vamos pelo ar?",
+     "Vamos!"
+    ],
+    [
+     "Então, partiu!",
+     0
+    ]
+   ],
+   "pw": "E"
+  }
+ },
+ "thumb": {
+  "cenario": "beach",
+  "linha1": "CADÊ O",
+  "linha2": "VOLANTE?!",
+  "objetos": [
+   [
+    "caixa",
+    960,
+    790,
+    470
+   ]
+  ]
+ }
+}

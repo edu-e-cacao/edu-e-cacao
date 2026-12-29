@@ -2,7 +2,7 @@ import sys,os,subprocess;sys.path.insert(0,'/home/claude/ep1');sys.path.insert(0
 import numpy as np,soundfile as sf
 from casting import act;from nv import say;from pk import score
 from roteiro import EPS,RLS
-VO=dict(E=(5,3.5,1.10,1.35,1.06,'equalizer=f=3200:t=q:w=1:g=2'),C=(6,0,.88,1.6,1.0,'equalizer=f=180:t=q:w=1:g=3,equalizer=f=3000:t=q:w=1:g=3'),G=(3,7,1.22,1.5,1.05,'equalizer=f=3000:t=q:w=1:g=2'))
+VO=dict(K=(4,4.5,1.24,1.4,1.02,'equalizer=f=3200:t=q:w=1:g=1'),E=(5,3.5,1.10,1.35,1.06,'equalizer=f=3200:t=q:w=1:g=2'),C=(6,0,.88,1.6,1.0,'equalizer=f=180:t=q:w=1:g=3,equalizer=f=3000:t=q:w=1:g=3'),G=(3,7,1.22,1.5,1.05,'equalizer=f=3000:t=q:w=1:g=2'))
 for a in sys.argv[1:]:
   n,i=a.split(':');n=int(n);w,t=next((q[1],q[2]) for q in EPS[n] if str(q[4])==i) if i[0]!='r' else RLS[n][int(i[1:])][1:3]
   p=f'/home/claude/ser/a{n}/{i}.wav';o,sr=sf.read(p);sid,sm,fo,rg,sp,fx=VO[w];b=None

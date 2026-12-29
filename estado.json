@@ -1,5 +1,5 @@
 {
- "ultimo": 7,
+ "ultimo": 8,
  "horario": "19:00 America/Sao_Paulo",
  "episodios": [
   {
@@ -134,9 +134,32 @@
     "Tic, tac, já!"
    ],
    "piada": "Edu acha que o Ano Novo é uma visita, arruma a cama e faz bolo pra ele; dia do brigadeiro"
+  },
+  {
+   "n": 8,
+   "titulo": "A Viagem na Caixa",
+   "temas": [
+    "arrumar a mochila",
+    "cinto e cadeirinha",
+    "cores do semáforo",
+    "atravessar a rua com um adulto",
+    "meios de transporte e capacete",
+    "segurança na água",
+    "o que fazer se me perder",
+    "esquerda e direita",
+    "oi em outros países",
+    "saudade"
+   ],
+   "musicas": [
+    "Vrum, vrum, vem!",
+    "Oi, mundo!"
+   ],
+   "piada": "Edu dá a volta ao mundo numa caixa de papelão e nunca saiu da praia; semáforo de tomate, banana e brócolis"
   }
  ],
- "fila_para_agendar": [],
+ "fila_para_agendar": [
+  8
+ ],
  "agendados": [
   {
    "n": 2,

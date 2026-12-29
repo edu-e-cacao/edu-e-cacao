@@ -431,8 +431,11 @@ END=0
 NEW=None
 from planos import make
 new=make(globals())
+def caixa(F,e,t):   # acao 'e ... caixa': o Edu dentro da caixa de papelao
+  k=e['act'].split()
+  if k[0]=='e' and 'caixa' in k:put(F,I3,'caixa',865,905+7*sin(t*22),440,1.6*sin(t*17),1,.5)
 def frame(t,raw=False):
-  F=np.zeros((H,W,3),np.uint8);j=next((q for q,e in enumerate(EV) if e['s']<=t<e['e']),len(EV)-1);e=EV[j];shot(F,e,t);F=cv2.multiply(F,s.VIG,scale=1/255.) if e['act']!='credits' else F
+  F=np.zeros((H,W,3),np.uint8);j=next((q for q,e in enumerate(EV) if e['s']<=t<e['e']),len(EV)-1);e=EV[j];shot(F,e,t);caixa(F,e,t);F=cv2.multiply(F,s.VIG,scale=1/255.) if e['act']!='credits' else F
   if raw:return F
   d_=sum(1 for q in EV[:j] if q['act'].startswith('card'))
   if e['act'].split()[0] not in('song','credits','title','card') and j>11:draw(F,ep.STAR,T(92,86)@Sc(.42)@T(-128,-132));s.tdraw(F,s.text(f'{d_}/10',54,'#ffffff','#ffffff','#5a2410',.22),190,90)

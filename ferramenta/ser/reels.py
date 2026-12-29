@@ -81,6 +81,7 @@ def fr(t):
     Eb(F,t,x=285,y=2230-24*abs(sw),k=.86,hd=0,hL=(-330,-1500+40*sw),hR=(200,-850),gL='o',**(dict(bl='happy') if la else {}));Cb(F,t,790,1450-24*abs(sin(t*7+1)),.86,(-14,6+16*sw),**(dict(bl='happy',m=4) if la else {}))
     lab(F,540,215,'As Aventuras de Edu e Cação',66,u7-.1,'#ffffff','#1d3a6e',0,8);a_,b_=TIT[EP];lab(F,540,345,a_,130,u7-.25,'#ffffff','#1d3a6e',-2,14,'#142a52');lab(F,540,500,b_,165,u7-.45,'#ffc23d','#c2451f',-2,18,'#7a2412');lab(F,540,660,f'Episódio {EP} no YouTube!',74,u7-1.1,'#ffffff','#c81e1e',1,8,'#7a0f0f')
     if n=='end2':lab(F,540,1600,'Já tá no canal!',104,v-.2,'#ffd23d','#1479b8',-2,12,'#0c4f7d');confetti(F,v,80,6)
+  if n=='e' and 'caixa' in k:germ(F,'caixa',540,1660+8*sin(t*22),520,1.6*sin(t*17))
   F=cv2.multiply(F,s.VIG,scale=1/255.);s.caption(F,t);return F
 JB={2:126,3:124,4:130}.get(EP) or JS_[EP]['musicas']['A']['bpm']
 if __name__=='__main__':
