@@ -157,9 +157,7 @@
    "piada": "Edu dá a volta ao mundo numa caixa de papelão e nunca saiu da praia; semáforo de tomate, banana e brócolis"
   }
  ],
- "fila_para_agendar": [
-  8
- ],
+ "fila_para_agendar": [],
  "agendados": [
   {
    "n": 2,
@@ -189,6 +187,11 @@
   {
    "n": 7,
    "data": "2026-12-28",
+   "hora": "19:00"
+  },
+  {
+   "n": 8,
+   "data": "2026-12-29",
    "hora": "19:00"
   }
  ],
