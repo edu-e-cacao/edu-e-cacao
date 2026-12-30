@@ -7,6 +7,7 @@ def loadr():
   V.clear();D.clear();TX.clear();t=0.;RE.clear();ks=[]
   for i,(sc,w,x,a) in enumerate(RL_):
     k=f'r{i}';d=sf.info(AD+k+'.wav').duration if os.path.exists(AD+k+'.wav') else MISS.append(k) or len(x)/13+.4;n=a.split()[0];pre={'breath':.2,'balloon':.35,'end':.4,'dance':.3,'barba':.1}.get(n,.12);post={'end2':2.6,'breath':.7,'barba':.5,'dino':.3,'tomate':.3,'germs':.3}.get(n,.14)
+    if 'ronco' in a:post=1.5
     V[k]=t+pre;D[k]=d;TX[k]=(w,x);ks.append(k);e=round((t+pre+d+post)*FPS)/FPS;RE.append(dict(i=i,sc=sc,w=w,act=a,s=t,e=e,a=t+pre,b=t+pre+d));t=e
   s.CAP=[c for k in ks for c in s.chunks(k,22)];V['c2b']=-99.;D['c2b']=1.;TX['c2b']=('x','x');return t
 def bgv(F,room,t,cx=0.,z=1.,blur=1,cz=2.2):
@@ -30,7 +31,7 @@ def fr(t):
     if 'wow' in k:kw=dict(SC,hL=(-300,-1330+16*sin(t*15)),hR=(310,-1330-16*sin(t*15)));hd=3
     if 'sad' in k or 'angry' in k:hd=5
     Eb(F,t,k=.92*z,hd=hd,**kw)
-    if e['i']==0:lab(F,540,300,({2:'10 MINUTOS!',3:'EI!',4:'UFA!'}.get(EP) or JS_[EP]['gancho']),165,v-.3,'#ffd23d','#c2451f',-4,16,'#7a2412')
+    if e['i']==0 and not('ronco' in k and t>vb+.1):lab(F,540,300,({2:'10 MINUTOS!',3:'EI!',4:'UFA!'}.get(EP) or JS_[EP]['gancho']),165,v-.3,'#ffd23d','#c2451f',-4,16,'#7a2412')
   elif n=='c':
     if isb(room):M=s.cam(s.CX,1240,1.4*z);ep.plate('cove' if room.startswith('cove') else 'beach');s.bg(F,M,t,2.4);s.C_(F,M,t,**ep.cg(t,va,vb,e['i']))
     else:bgv(F,room,t,.4,z);Cb(F,t,540,1180,1.0*z,(0,34))
@@ -82,6 +83,7 @@ def fr(t):
     lab(F,540,215,'As Aventuras de Edu e Cação',66,u7-.1,'#ffffff','#1d3a6e',0,8);a_,b_=TIT[EP];lab(F,540,345,a_,130,u7-.25,'#ffffff','#1d3a6e',-2,14,'#142a52');lab(F,540,500,b_,165,u7-.45,'#ffc23d','#c2451f',-2,18,'#7a2412');lab(F,540,660,f'Episódio {EP} no YouTube!',74,u7-1.1,'#ffffff','#c81e1e',1,8,'#7a0f0f')
     if n=='end2':lab(F,540,1600,'Já tá no canal!',104,v-.2,'#ffd23d','#1479b8',-2,12,'#0c4f7d');confetti(F,v,80,6)
   if n=='e' and 'caixa' in k:germ(F,'caixa',540,1660+8*sin(t*22),520,1.6*sin(t*17))
+  if n=='e' and 'ronco' in k and t>vb+.1:lab(F,540+8*sin(t*34),300,'ROOONC!',190,t-vb-.1,'#ffd23d','#5b2aa8',4+2*sin(t*20),15,'#35156e')
   F=cv2.multiply(F,s.VIG,scale=1/255.);s.caption(F,t);return F
 JB={2:126,3:124,4:130}.get(EP) or JS_[EP]['musicas']['A']['bpm']
 if __name__=='__main__':

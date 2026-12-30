@@ -34,7 +34,7 @@ def new(F,e,t,n,k,u,du,p,i,w,va,vb,v,af,room):
     if n=='crab':old(F,e,t);return True
   if n=='item' and k[1]=='brush' and 0:return
   if n=='item':
-    duo(F,t,e,ck=dict(gC,**(dict(bl='happy') if w!='C' else {})),ek=gE);z=float(ob((u-.1)/.4));GL(F,960,560,9*z);hh={'brush':170,'shell':330,'bolo':520,'copo':520,'bottle':520,'protetor':560,'medalha':580,'doce':430}.get(k[1],440)
+    duo(F,t,e,ck=dict(gC,**(dict(bl='happy') if w!='C' else {})),ek=gE);z=float(ob((u-.1)/.4));GL(F,960,560,9*z);hh={'brush':170,'shell':330,'bolo':520,'copo':520,'bottle':520,'protetor':560,'medalha':580,'doce':430,'violao':600,'chocalho':560,'flauta':250,'dorminhoco':470}.get(k[1],440)
     P(F,k[1],960,570+10*sin(t*2.4),hh*z+1,5*sin(t*2.6));lab(F,960,165,' '.join(k[2:]),118,u-.5,COL[i%4][0],COL[i%4][1],-2,11,COL[i%4][2]);ep_sp(F,t,u)
   elif n in('steps3','list'):
     duo(F,t,e,ck=gC,ek=gE);it=a[len(n)+1:].split('|');m_=len(it)

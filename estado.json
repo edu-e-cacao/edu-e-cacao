@@ -1,5 +1,5 @@
 {
- "ultimo": 8,
+ "ultimo": 9,
  "horario": "19:00 America/Sao_Paulo",
  "episodios": [
   {
@@ -155,9 +155,32 @@
     "Oi, mundo!"
    ],
    "piada": "Edu dá a volta ao mundo numa caixa de papelão e nunca saiu da praia; semáforo de tomate, banana e brócolis"
+  },
+  {
+   "n": 9,
+   "titulo": "A Banda da Praia",
+   "temas": [
+    "sentir o ritmo",
+    "fazer instrumentos em casa",
+    "som forte e fraco",
+    "rápido e devagar",
+    "grave e agudo",
+    "corda, sopro e batida",
+    "a hora do silêncio",
+    "cuidar dos ouvidos",
+    "treinar um pouquinho",
+    "tocar todo mundo junto"
+   ],
+   "musicas": [
+    "Tum, tum, pá!",
+    "Ronca, baiacu!"
+   ],
+   "piada": "um ronco misterioso atrapalha o show; o Edu acha que é um urso de óculos escuros, e era o baiacu dormindo no balde"
   }
  ],
- "fila_para_agendar": [],
+ "fila_para_agendar": [
+  9
+ ],
  "agendados": [
   {
    "n": 2,

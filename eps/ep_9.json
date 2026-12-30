@@ -1,0 +1,1140 @@
+{
+ "n": 9,
+ "titulo": [
+  "A Banda",
+  "da Praia!"
+ ],
+ "gancho": "SILÊNCIO!",
+ "dez": "segredos!",
+ "cenas": [
+  [
+   "beach",
+   "E",
+   "Atenção, orquestra! Um, dois, três, e já!",
+   "e proud"
+  ],
+  [
+   "beach",
+   "C",
+   "Edu, cadê a orquestra?",
+   "two"
+  ],
+  [
+   "beach",
+   "E",
+   "Sou eu, uma panela, e um caranguejo muito talentoso!",
+   "crab"
+  ],
+  [
+   "beach",
+   "C",
+   "Rá, rá, rá! E pra que tudo isso, marujo?",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Hoje tem show na praia! A banda do Edu vai estrear!",
+   "e happy"
+  ],
+  [
+   "beach",
+   "C",
+   "Que beleza! Então toca uma música pra gente!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Silêncio, por favor! O show vai começar!",
+   "e proud ronco"
+  ],
+  [
+   "beach",
+   "C",
+   "Edu! Que barulhão foi esse?",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Não fui eu! Eu ronco muito mais bonito!",
+   "e think"
+  ],
+  [
+   "beach",
+   "C",
+   "Tem um mistério nessa banda! Criançada, ajuda a gente a descobrir!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "A Banda da Praia vai começar! Vem tocar com a gente!",
+   "title"
+  ],
+  [
+   "coveA",
+   "C",
+   "Toda música tem um ritmo! Sabe onde ele mora?",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Na geladeira, do lado do queijo?",
+   "e think"
+  ],
+  [
+   "coveA",
+   "C",
+   "Não, Edu! Mora no seu peito! Escuta o coração!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Tum, tum! Tum, tum! Tem um tambor aqui dentro!",
+   "heart"
+  ],
+  [
+   "coveA",
+   "C",
+   "Isso! Ele bate, bate, e bate de novo! Isso é o ritmo!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Então bate palma comigo! Um, dois! Um, dois!",
+   "e point palmas"
+  ],
+  [
+   "coveA",
+   "C",
+   "Agora, pula no ritmo! Um, dois! Um, dois!",
+   "jump"
+  ],
+  [
+   "coveA",
+   "E",
+   "O meu pé direito dança, e o esquerdo foi comprar pão!",
+   "e laugh"
+  ],
+  [
+   "coveA",
+   "C",
+   "Então chama ele de volta, que a banda precisa dos dois!",
+   "two happy"
+  ],
+  [
+   "coveA",
+   "*",
+   "Sentir o ritmo",
+   "card 1"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Achei a minha bateria! Uma panela e uma colher!",
+   "item pot Minha bateria!"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Edu! Essa panela ainda está com o almoço dentro!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Ah! Por isso o tambor respingou nos meus óculos!",
+   "e wow"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Dá pra fazer música com coisas de casa! Um pote vazio, por exemplo!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "A gente batuca com a mão, e ele vira um tambor!",
+   "item tambor Tum tum!"
+  ],
+  [
+   "cozinha",
+   "C",
+   "E o chocalho? É uma garrafinha com feijão dentro!",
+   "item chocalho Chic chic!"
+  ],
+  [
+   "cozinha",
+   "E",
+   "E quem é que coloca o feijão, e fecha bem a tampa?",
+   "e think"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Um adulto! Feijão é pequenininho, e não vai na boca, nem no nariz!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Já pensou? Eu ia espirrar uma feijoada!",
+   "e laugh"
+  ],
+  [
+   "cozinha",
+   "*",
+   "Fazer instrumentos",
+   "card 2"
+  ],
+  [
+   "coveB",
+   "C",
+   "Terceiro segredo: o som pode ser forte, ou pode ser fraquinho!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Forte, igual a um trovão! Bum!",
+   "item tambor Bum!"
+  ],
+  [
+   "coveB",
+   "C",
+   "E fraquinho, igual a um gatinho andando de meia!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Então é aqui que está a minha meia! Foi o gatinho!",
+   "item sock Miau!"
+  ],
+  [
+   "coveB",
+   "C",
+   "Vamos brincar? Fala bem forte aí de casa: oba!",
+   "c listen"
+  ],
+  [
+   "coveB",
+   "E",
+   "Oba! O coqueiro até balançou!",
+   "e laugh"
+  ],
+  [
+   "coveB",
+   "C",
+   "Agora, fala bem fraquinho: oba.",
+   "c listen"
+  ],
+  [
+   "coveB",
+   "E",
+   "Que fofo! Esse coube no meu bolso!",
+   "e happy"
+  ],
+  [
+   "coveB",
+   "C",
+   "Muito bem! Cada música pede um tamanho de som!",
+   "two happy"
+  ],
+  [
+   "coveB",
+   "*",
+   "Som forte e som fraco",
+   "card 3"
+  ],
+  [
+   "coveC",
+   "E",
+   "Cação, a minha música saiu correndo! Não consigo alcançar!",
+   "e wow"
+  ],
+  [
+   "coveC",
+   "C",
+   "Calma! A música pode ser rápida, ou bem devagar!",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "Devagar, igual a uma tartaruga de chinelo!",
+   "item tartaruga Devagar!"
+  ],
+  [
+   "coveC",
+   "C",
+   "E rápida, igual a um caranguejo atrasado!",
+   "item crab Rápido!"
+  ],
+  [
+   "coveC",
+   "E",
+   "E como é a música que a mamãe canta pra eu dormir?",
+   "e think"
+  ],
+  [
+   "coveC",
+   "C",
+   "É devagarinho! E a música de festa é bem animada!",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "Mão lá em cima, devagar! Mão no pé, rapidinho!",
+   "along"
+  ],
+  [
+   "coveC",
+   "C",
+   "Olha só! A tartaruga ganhou o prêmio de dança!",
+   "item medalha Parabéns!"
+  ],
+  [
+   "coveC",
+   "*",
+   "Rápido e devagar",
+   "card 4"
+  ],
+  [
+   "coveC",
+   "C",
+   "Agora sim, a banda vai tocar! Bate palma, galerinha!",
+   "two happy"
+  ],
+  [
+   "m1",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "coveD",
+   "E",
+   "Que show lindo! Agora, silêncio pra tirar a foto!",
+   "e proud ronco"
+  ],
+  [
+   "coveD",
+   "C",
+   "Olha o ronco de novo! E esse foi bem grosso!",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "Já sei! Foi um urso de óculos escuros!",
+   "e think"
+  ],
+  [
+   "coveD",
+   "C",
+   "Na praia, Edu? Vamos pensar! Tem som grosso, e tem som fininho!",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "O navio faz um som bem grosso!",
+   "e point"
+  ],
+  [
+   "coveD",
+   "C",
+   "O som grosso se chama grave! E o fininho se chama agudo!",
+   "list Grave: grosso|Agudo: fininho"
+  ],
+  [
+   "coveD",
+   "E",
+   "Piu, piu! Eu sou um passarinho agudo!",
+   "e laugh"
+  ],
+  [
+   "coveD",
+   "C",
+   "Agora, faz a voz grossa do navio, criançada!",
+   "c listen"
+  ],
+  [
+   "coveD",
+   "E",
+   "Nossa! Passou um navio na sua sala!",
+   "e wow"
+  ],
+  [
+   "coveD",
+   "*",
+   "Som grave e som agudo",
+   "card 5"
+  ],
+  [
+   "beach2",
+   "E",
+   "Olha, um violão! Ele tem um umbigo enorme!",
+   "item violao Que umbigo!"
+  ],
+  [
+   "beach2",
+   "C",
+   "Esse é de corda! A gente puxa, e a corda treme!",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "Igual a mim, quando a água está gelada!",
+   "e laugh"
+  ],
+  [
+   "beach2",
+   "C",
+   "E tem o de sopro! A gente assopra, e o som sai!",
+   "item flauta Fiu fiu!"
+  ],
+  [
+   "beach2",
+   "E",
+   "Eu assoprei a flauta, e saiu um peixinho!",
+   "item fish0 Oi, Edu!"
+  ],
+  [
+   "beach2",
+   "C",
+   "E aquele de bater? Quem lembra, marujada?",
+   "c listen"
+  ],
+  [
+   "beach2",
+   "E",
+   "O tambor! Esse eu aprendi na hora do almoço!",
+   "item tambor Tum tum!"
+  ],
+  [
+   "beach2",
+   "C",
+   "Corda, sopro, e batida! Cada um tem o seu jeitinho!",
+   "steps3 Corda|Sopro|Batida"
+  ],
+  [
+   "beach2",
+   "*",
+   "Corda, sopro e batida",
+   "card 6"
+  ],
+  [
+   "quarto",
+   "C",
+   "Sétimo segredo: o silêncio também faz parte da música!",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "O silêncio? Mas ele não faz nada!",
+   "two"
+  ],
+  [
+   "quarto",
+   "C",
+   "Faz sim! É a paradinha pra música respirar!",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "Então, vou tocar a música do silêncio! Pronto! Gostou?",
+   "e proud"
+  ],
+  [
+   "quarto",
+   "C",
+   "Que coisa linda! Eu adorei!",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "Vamos ficar quietinhos? Dedinho na boca, e já!",
+   "e point"
+  ],
+  [
+   "quarto",
+   "C",
+   "Que marujada quietinha! Muito bem!",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "Eu quase consegui! A minha risada fugiu!",
+   "e laugh"
+  ],
+  [
+   "quarto",
+   "C",
+   "E quando alguém está dormindo, a gente também faz silêncio!",
+   "dorme"
+  ],
+  [
+   "quarto",
+   "E",
+   "Eu não estava dormindo! Eu ensaiei de olho fechado!",
+   "e wow"
+  ],
+  [
+   "quarto",
+   "*",
+   "A hora do silêncio",
+   "card 7"
+  ],
+  [
+   "coveE",
+   "E",
+   "Vou ligar o som bem alto! Vai tremer até o mar!",
+   "e happy"
+  ],
+  [
+   "coveE",
+   "C",
+   "Epa! Som alto demais machuca o ouvido!",
+   "c"
+  ],
+  [
+   "coveE",
+   "E",
+   "Coitadas das minhas orelhas! Elas trabalham o dia inteiro!",
+   "ears"
+  ],
+  [
+   "coveE",
+   "C",
+   "Então a gente deixa o volume baixinho, e faz uma pausa!",
+   "c"
+  ],
+  [
+   "coveE",
+   "E",
+   "E se der coceira? Posso usar um lápis?",
+   "e think"
+  ],
+  [
+   "coveE",
+   "C",
+   "Nunca, Edu! Nada entra no ouvido! Nem lápis, nem feijão!",
+   "c"
+  ],
+  [
+   "coveE",
+   "E",
+   "E se o meu ouvido doer?",
+   "e sad"
+  ],
+  [
+   "coveE",
+   "C",
+   "Aí a gente conta logo pra um adulto!",
+   "c"
+  ],
+  [
+   "coveE",
+   "C",
+   "Volume baixinho, pausa pra descansar, e nada no ouvido!",
+   "steps3 Volume baixinho|Pausa pra descansar|Nada no ouvido"
+  ],
+  [
+   "coveE",
+   "E",
+   "Obrigado, orelhas! Hoje vocês ganham folga!",
+   "e happy"
+  ],
+  [
+   "coveE",
+   "*",
+   "Cuidar dos ouvidos",
+   "card 8"
+  ],
+  [
+   "beach3",
+   "K",
+   "Edu, eu queria tocar na banda, mas eu erro toda hora!",
+   "ped sad"
+  ],
+  [
+   "beach3",
+   "E",
+   "Eu também erro! Ontem eu toquei a flauta com o nariz!",
+   "e laugh"
+  ],
+  [
+   "beach3",
+   "C",
+   "Errar faz parte, Pedrinho! É treinando que a gente aprende!",
+   "c"
+  ],
+  [
+   "beach3",
+   "K",
+   "E eu preciso treinar muito?",
+   "ped"
+  ],
+  [
+   "beach3",
+   "C",
+   "Um pouquinho por dia! Errou? Tenta de novo, com calma!",
+   "steps3 Tentar|Errar|Tentar de novo"
+  ],
+  [
+   "beach3",
+   "E",
+   "Presta atenção no professor Edu! Plim, plim!",
+   "item violao Plim plim!"
+  ],
+  [
+   "beach3",
+   "K",
+   "Eu consegui! Eu toquei a música inteira!",
+   "ped happy"
+  ],
+  [
+   "beach3",
+   "E",
+   "Viva! Toca aqui, todo mundo!",
+   "five"
+  ],
+  [
+   "beach3",
+   "*",
+   "Treinar um pouquinho",
+   "card 9"
+  ],
+  [
+   "beach4",
+   "E",
+   "A banda está completa! Silêncio, que agora vai!",
+   "e proud ronco"
+  ],
+  [
+   "beach4",
+   "C",
+   "Esse ronco está vindo lá daquele balde!",
+   "item bucket Vem daqui!"
+  ],
+  [
+   "beach4",
+   "E",
+   "Cuidado, gente! Pode ser o urso!",
+   "e wow"
+  ],
+  [
+   "beach4",
+   "K",
+   "Olha! É o baiacu! Ele está dormindo!",
+   "item dorminhoco Zzz..."
+  ],
+  [
+   "beach4",
+   "G",
+   "Oi, gente! Já é de manhã? Eu sonhei com uma banda!",
+   "item puffer Bom dia!"
+  ],
+  [
+   "beach4",
+   "E",
+   "Então era você? Você roncou no meu show inteiro!",
+   "e"
+  ],
+  [
+   "beach4",
+   "C",
+   "Espera, Edu! Escuta bem! O ronco dele tem ritmo!",
+   "c"
+  ],
+  [
+   "beach4",
+   "E",
+   "É mesmo! É o som mais grave da praia! Está contratado!",
+   "e wow"
+  ],
+  [
+   "beach4",
+   "G",
+   "Eu? Na banda? Que alegria!",
+   "item puffer Oba!"
+  ],
+  [
+   "beach4",
+   "C",
+   "Na banda, cada um faz um som diferente, e um escuta o outro!",
+   "two hearts"
+  ],
+  [
+   "beach4",
+   "*",
+   "Tocar todo mundo junto",
+   "card 10"
+  ],
+  [
+   "beach4",
+   "E",
+   "Caranguejo na batida, Pedrinho no violão, e baiacu no ronco!",
+   "list Batida: caranguejo|Violão: Pedrinho|Ronco: baiacu"
+  ],
+  [
+   "beach4",
+   "C",
+   "E você aí de casa, nas palmas! Um, dois, três, e já!",
+   "c"
+  ],
+  [
+   "m2",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "beach4",
+   "K",
+   "Esse foi o show mais legal do mundo!",
+   "ped happy"
+  ],
+  [
+   "beach4",
+   "E",
+   "Obrigado, meu público! Obrigado, mamãe!",
+   "e proud"
+  ],
+  [
+   "beach4",
+   "C",
+   "E você, marujada? Qual foi o som que você mais gostou?",
+   "c listen"
+  ],
+  [
+   "beach4",
+   "E",
+   "Ué! Cadê o baiacu? Ele ia dar tchau com a gente!",
+   "e think"
+  ],
+  [
+   "beach4",
+   "C",
+   "Olha lá, Edu! Ele dormiu de novo!",
+   "item dorminhoco Zzz..."
+  ],
+  [
+   "beach4",
+   "E",
+   "Então, tchau, galerinha! Bem baixinho, pra ele não acordar!",
+   "e happy ronco"
+  ]
+ ],
+ "reels": [
+  [
+   "beach",
+   "E",
+   "Silêncio! O show vai começar!",
+   "e wow ronco"
+  ],
+  [
+   "cove",
+   "C",
+   "Edu, quem foi que roncou?",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Não fui eu! Foi ele!",
+   "crab Eu não!"
+  ],
+  [
+   "cove",
+   "C",
+   "O caranguejo está acordado, marujo!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Então foi um urso de óculos escuros!",
+   "e"
+  ],
+  [
+   "cove",
+   "C",
+   "Criançada, quem será que roncou?",
+   "c"
+  ],
+  [
+   "palco",
+   "C",
+   "Tem música pra cantar, e dez segredos da música!",
+   "dance"
+  ],
+  [
+   "beach",
+   "E",
+   "A Banda da Praia! Episódio novo de As Aventuras de Edu e Cação, no YouTube!",
+   "end"
+  ],
+  [
+   "beach",
+   "C",
+   "Vem tocar com a gente!",
+   "end2"
+  ]
+ ],
+ "musicas": {
+  "A": {
+   "nome": "Tum, tum, pá!",
+   "enfeites": [
+    "tambor",
+    "chocalho",
+    "violao"
+   ],
+   "bpm": 128,
+   "ch": [
+    "C",
+    "F",
+    "G",
+    "Am",
+    "F",
+    "C",
+    "G",
+    "C"
+   ],
+   "r": [
+    "Am",
+    "F",
+    "C",
+    "G"
+   ],
+   "p": [
+    "F",
+    "G",
+    "Am",
+    "G"
+   ],
+   "H": [
+    [
+     "Tum, tum, pá! Tum, tum, pá!",
+     [
+      72,
+      72,
+      79,
+      74,
+      74,
+      77
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      0.5,
+      1
+     ],
+     "Tum, pá!"
+    ],
+    [
+     "Ba-te_o pé no chão!",
+     [
+      74,
+      77,
+      79,
+      77,
+      74
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1.5
+     ],
+     "No chão!"
+    ],
+    [
+     "Faz a pal-ma, faz o som, que_a ban-da che-gou!",
+     [
+      77,
+      77,
+      76,
+      74,
+      76,
+      76,
+      79,
+      76,
+      74,
+      72,
+      76,
+      74
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     0
+    ],
+    [
+     "To-ca_a-í! Lá, lá, lá!",
+     [
+      74,
+      76,
+      79,
+      77,
+      74,
+      72
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      1,
+      1,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Fiz uma bateria com panela e colher!"
+    ],
+    [
+     "E",
+     "Chamei a tartaruga, e ela bateu o pé!"
+    ],
+    [
+     "C",
+     "Tem som que é bem forte, tem som de mansinho!"
+    ],
+    [
+     "C",
+     "Tem música ligeira, e devagarinho!"
+    ]
+   ],
+   "P": [
+    [
+     "Toca o tambor!",
+     "Tum, tum!"
+    ],
+    [
+     "Toca o chocalho!",
+     "Chic, chic!"
+    ],
+    [
+     "Bate a palma!",
+     "Pá, pá!"
+    ],
+    [
+     "A banda chegou!",
+     0
+    ]
+   ],
+   "pw": "C"
+  },
+  "B": {
+   "nome": "Ronca, baiacu!",
+   "enfeites": [
+    "puffer",
+    "tambor",
+    "violao"
+   ],
+   "bpm": 123,
+   "ch": [
+    "Am",
+    "G",
+    "F",
+    "C",
+    "Am",
+    "G",
+    "F",
+    "C"
+   ],
+   "r": [
+    "F",
+    "C",
+    "G",
+    "Am"
+   ],
+   "p": [
+    "F",
+    "G",
+    "Am",
+    "E"
+   ],
+   "H": [
+    [
+     "Ron-ca, ron-ca, ba-ia-cu!",
+     [
+      76,
+      72,
+      76,
+      72,
+      74,
+      76,
+      79
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1
+     ],
+     "Ronca!"
+    ],
+    [
+     "Can-ta jun-to_a-qui!",
+     [
+      77,
+      76,
+      77,
+      79,
+      76
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1.5
+     ],
+     "Aqui!"
+    ],
+    [
+     "Ca-da_um tem um som, e jun-to fi-ca bem me-lhor!",
+     [
+      76,
+      76,
+      79,
+      76,
+      74,
+      74,
+      77,
+      74,
+      72,
+      74,
+      76,
+      77,
+      76
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     0
+    ],
+    [
+     "É a ban-da! Lá, lá, lá!",
+     [
+      72,
+      74,
+      77,
+      76,
+      77,
+      74,
+      72
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Eu procurei um urso na beira do mar!"
+    ],
+    [
+     "E",
+     "Era um peixinho com sono, querendo sonhar!"
+    ],
+    [
+     "C",
+     "Se você errou a nota, tenta outra vez!"
+    ],
+    [
+     "C",
+     "Um pouquinho por dia, no um, dois, três!"
+    ]
+   ],
+   "P": [
+    [
+     "Cadê a corda?",
+     "Plim, plim!"
+    ],
+    [
+     "Cadê o sopro?",
+     "Fiu, fiu!"
+    ],
+    [
+     "Cadê a batida?",
+     "Tum, tum!"
+    ],
+    [
+     "Agora, juntinhos!",
+     0
+    ]
+   ],
+   "pw": "E"
+  }
+ },
+ "thumb": {
+  "cenario": "beach",
+  "linha1": "QUEM",
+  "linha2": "RONCOU?!",
+  "objetos": [
+   [
+    "tambor",
+    960,
+    790,
+    430
+   ]
+  ]
+ }
+}

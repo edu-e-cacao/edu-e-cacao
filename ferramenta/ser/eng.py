@@ -42,6 +42,7 @@ def build(rec=True):
         k=str(i);dd=sf.info(AD+k+'.wav').duration if os.path.exists(AD+k+'.wav') else MISS.append(k) or len(x)/13+.5;pre=.12 if sc==prev else .7;post=gap+(.2 if x.endswith('?') else 0)
         for q in(a,tk[0]):
           if q in EXT:pre=max(pre,EXT[q][0]);post=max(post,EXT[q][1]+gap*.4);break
+        if 'ronco' in tk or 'dorminhoco' in tk:post=max(post,1.9)
         if tk[0]=='trash' and tk[1]!='0':post=.9
         if a=='e point' and x.endswith('!') and 'Oi!' in x:post=2.
         d=pre+dd+post;V[k]=t+pre;D[k]=dd;TX[k]=(w,x)
@@ -434,6 +435,9 @@ new=make(globals())
 def caixa(F,e,t):   # acao 'e ... caixa': o Edu dentro da caixa de papelao
   k=e['act'].split()
   if k[0]=='e' and 'caixa' in k:put(F,I3,'caixa',865,905+7*sin(t*22),440,1.6*sin(t*17),1,.5)
+  if k[0]=='e' and 'ronco' in k:   # acao 'e ... ronco': ronco misterioso depois da fala
+    u=t-e['b']-.2
+    if u>0:lab(F,1470+9*sin(t*34),300,'ROOONC!',150,u,'#ffd23d','#5b2aa8',5+2*sin(t*20),13,'#35156e')
 def frame(t,raw=False):
   F=np.zeros((H,W,3),np.uint8);j=next((q for q,e in enumerate(EV) if e['s']<=t<e['e']),len(EV)-1);e=EV[j];shot(F,e,t);caixa(F,e,t);F=cv2.multiply(F,s.VIG,scale=1/255.) if e['act']!='credits' else F
   if raw:return F

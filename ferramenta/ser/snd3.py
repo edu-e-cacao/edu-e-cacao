@@ -90,7 +90,12 @@ for j,e in enumerate(E):
   if a=='closet fall':
     X.crash(s0+.12);X.crash(s0+.5);X.crash(s0+.9);[X.pop(s0+.2+q*.05,rg.uniform(.5,1.2),.16) for q in range(30)];[X.boing(s0+.4+.3*q) for q in range(4)];dip(s0,e0,.12)
   if n in('beach','cove'):pass
-  if n=='item':X.pop(s0+.1,.8,.3);X.chime(s0+.5)
+  if n=='item':
+    X.pop(s0+.1,.8,.3)
+    if t[1] in('tambor','violao','flauta','chocalho'):toca(put,fx,t[1],ve+.02);dip(ve,e0,.25)
+    else:X.chime(s0+.5)
+  if n=='e' and 'ronco' in t or a.startswith('item dorminhoco'):put(fx,ronco(),ve+.2,.5);dip(ve,e0,.15)
+  if 'palmas' in t:[put(fx,clap(),AT(q),.45) for q in(.5,.63,.78,.92)]
   if n in('steps3','list'):
     m_=a.count('|')+1;[X.pop(AT(.12+.80*q/m_),1+.12*q,.25) for q in range(m_)]
   if n=='balloon':

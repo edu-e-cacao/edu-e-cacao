@@ -13,6 +13,7 @@ for e in RE:
   s0,va,ve=e['s'],e['a'],e['b'];t=e['act'].split();n=t[0];at=lambda q:va+(ve-va)*q
   if s0>0:X.whoosh(s0-.12,.3,.16)
   if e['i']==0:X.boing(s0+.05);X.pop(va+.3,.8,.3)
+  if 'ronco' in t:put(fx,ronco(),ve+.1,.5)
   if n=='mess':[X.pop(s0+.05*q,.7+.1*q,.2) for q in range(9)];X.crash(s0+.05)
   if n=='breath':X.grow(s0,1.2);X.whoosh(s0,1.3,.4)
   if n=='germs':X.fan(s0+.05);X.bub(s0,1.,10)

@@ -178,3 +178,11 @@ def reels():
   end=RE[8]['b']
   G=smooth(g)[:len(mu)];G=np.pad(G,(0,len(mu)-len(G)))[:,None];m=(vo+fx*.85+mu*G*.95+am)[:int(T*SR)];fo=int(.5*SR);m[-fo:]*=np.linspace(1,0,fo)[:,None];master(m,'aud/re_mix.wav');print('re',T,[round(r['s'],1) for r in RE])
 if __name__=='__main__':episode() if sys.argv[1]=='e' else reels()
+def ronco():
+  x=ts(1.5);e1=np.sin(np.pi*np.clip(x/.8,0,1))**.7;y=np.tanh(3*np.sin(2*np.pi*np.cumsum(72+26*x)/SR)*(.55+.45*np.sign(np.sin(2*np.pi*26*x))))*e1*.5+f(nz(1.5),150,900)*e1*.35
+  q=np.clip((x-.85)/.6,0,1);return y+np.sin(2*np.pi*np.cumsum(620+260*np.sin(np.pi*q))/SR)*np.sin(np.pi*q)*.16
+def toca(put,fx,n,t0):   # som dos instrumentos
+  if n=='tambor':[put(fx,sweep(170,70,.25)*np.exp(-ts(.25)*13),t0+q,.55) for q in(0,.22,.44)]
+  if n=='violao':[put(fx,(np.sin(2*np.pi*hz(m)*ts(1.1))+.5*np.sin(4*np.pi*hz(m)*ts(1.1))+.25*np.sin(6*np.pi*hz(m)*ts(1.1)))*np.exp(-ts(1.1)*4.5),t0+.09*i,.13) for i,m in enumerate((60,64,67,72))]
+  if n=='flauta':[put(fx,(np.sin(2*np.pi*hz(m)*ts(.24)+.12*np.sin(2*np.pi*5.5*ts(.24)))+.03*nz(.24))*np.sin(np.pi*ts(.24)/.24)**.5,t0+.2*i,.13) for i,m in enumerate((79,83,86,91))]
+  if n=='chocalho':[put(fx,f(nz(.1),4000,11000)*np.exp(-ts(.1)*30),t0+.15*i,.35) for i in range(6)]
