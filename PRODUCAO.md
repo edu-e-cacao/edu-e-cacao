@@ -11,6 +11,7 @@ Fale com o dono em português, de um jeito informal.
    - Confirme com getScheduledPosts e passe o número para `agendados`, com a data.
    - Se o limite de publicações do plano acabar, priorize o vídeo do YouTube e avise o dono.
 3. **Produza** um episódio novo só se a fila tiver menos de 2 (contando o que vai sair hoje, sobra pelo menos 1 para amanhã). Siga `ferramenta/LEIAME.md` do começo ao fim, com tema, história, piadas e músicas inéditos. `checa.py N` precisa dar APROVADO e os quadros precisam ser vistos antes do vídeo inteiro.
+   - **Capa sempre diferente** (pedido do dono em 30/12/2026): layout, cores e cenário não podem repetir os das últimas capas. Veja `thumb` em `ferramenta/LEIAME.md`.
 4. Envie `web_EpNN.mp4` (menos de 95 MB), o Reels e a thumbnail para o ramo `midia`, recriando o ramo do zero e mantendo só os episódios que ainda não foram ao ar e os 2 últimos. Atualize `eps/`, `prontos/` e `estado.json` no ramo `main`.
 5. Mande os arquivos para o dono e diga em poucas linhas o que foi agendado, com título e hora, e o que falhou, se algo falhou.
 

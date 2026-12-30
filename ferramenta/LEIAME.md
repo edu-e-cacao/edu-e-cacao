@@ -12,7 +12,11 @@ Escreva `/home/claude/ser/eps/ep_N.json`:
 - `cenas`: lista de `[cenario, quem, fala, acao]`. De 110 a 125 linhas, somando uns 5.200 caracteres de fala, para passar de 10 minutos.
 - `reels`: 9 linhas no mesmo formato, no máximo 35 segundos.
 - `musicas`: `A` e `B`, ver abaixo.
-- `thumb`: `{cenario, linha1, linha2, objetos:[[nome,x,y,altura]]}`. Texto curto e chamativo; objeto no centro (x 960, y 760).
+- `thumb`: `{cenario, linha1, linha2, objetos:["nome", ...], layout, paleta}`. Texto curto e chamativo, de 1 a 3 objetos. **O dono pediu em 30/12/2026 capas dinâmicas, que não se repitam.**
+  - `layout` (sempre escreva no json): `gigante` (objeto enorme no meio), `closeedu` (cara do Edu gigante), `duelo` (tela rachada, Edu x Cação), `espiando` (só as cabeças embaixo, texto enorme), `chuva` (objetos caindo, Edu no centro), `closecacao` (cara do Cação gigante), `lupa` (mistério na lupa), `fuga` (tudo torto, correndo). Escolha o que combina com a história e que não saiu nos últimos 5 episódios; o `thumb.py` recusa repetido.
+  - `paleta`: 0 a 6, diferente da do episódio anterior. `cenario`: varie também, nunca o mesmo da capa anterior (antes era sempre beach).
+  - Varie as frases: não comece sempre com "CADÊ" ou "QUEM".
+  - `python3 thumb.py N LAYOUT` gera uma prova em /tmp/capa_LAYOUT.jpg. Prove 2 ou 3, olhe ao lado das últimas capas (ramo `midia`) e fique com a mais chamativa: texto inteiro na tela e sem tampar rosto.
 
 ### Estrutura fixa
 Abertura com uma confusão engraçada, linha com ação `title`, 10 lições, e despedida. Cada lição tem de 8 a 11 linhas e acaba em `[cenario,"*","Nome da lição","card K"]`, com K de 1 a 10. Entram duas músicas: `["m1","M","","song"]` perto da lição 3 ou 4 e `["m2","M","","song"]` perto do fim. Depois da última fala os créditos entram sozinhos.
