@@ -178,9 +178,7 @@
    "piada": "um ronco misterioso atrapalha o show; o Edu acha que é um urso de óculos escuros, e era o baiacu dormindo no balde"
   }
  ],
- "fila_para_agendar": [
-  9
- ],
+ "fila_para_agendar": [],
  "agendados": [
   {
    "n": 2,
@@ -215,6 +213,11 @@
   {
    "n": 8,
    "data": "2026-12-29",
+   "hora": "19:00"
+  },
+  {
+   "n": 9,
+   "data": "2026-12-30",
    "hora": "19:00"
   }
  ],
