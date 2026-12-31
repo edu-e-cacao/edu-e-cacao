@@ -1,0 +1,1185 @@
+{
+ "n": 10,
+ "titulo": [
+  "O Ovo",
+  "Misterioso!"
+ ],
+ "gancho": "CREC!",
+ "dez": "pistas!",
+ "cenas": [
+  [
+   "beach",
+   "E",
+   "Pisa de mansinho, Cação! Tem um neném dormindo na areia!",
+   "e"
+  ],
+  [
+   "beach",
+   "C",
+   "Um neném? Cadê, Edu?",
+   "two"
+  ],
+  [
+   "beach",
+   "E",
+   "Aqui! Olha que ovo mais lindo! Ele vai se chamar Omelete!",
+   "item ovao Omelete!"
+  ],
+  [
+   "beach",
+   "C",
+   "Edu! Omelete não é nome de neném!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "E que bicho será que mora aí dentro? Já sei! Uma girafa!",
+   "e proud"
+  ],
+  [
+   "beach",
+   "C",
+   "Uma girafa? Nesse ovinho, marujo?",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Uma girafa bem dobradinha!",
+   "e think"
+  ],
+  [
+   "beach",
+   "C",
+   "Não mexe nele! A gente fica de longe, e descobre pelas pistas!",
+   "c"
+  ],
+  [
+   "beach",
+   "C",
+   "E você aí de casa? Que bicho será que está no ovo?",
+   "c listen"
+  ],
+  [
+   "beach",
+   "E",
+   "O Ovo Misterioso vai começar! Vem descobrir com a gente!",
+   "title"
+  ],
+  [
+   "coveA",
+   "C",
+   "Primeira pista: tem bicho que nasce do ovo, e tem bicho que nasce da barriga da mamãe!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "A galinha nasce do ovo! Essa eu sei!",
+   "e proud"
+  ],
+  [
+   "coveA",
+   "C",
+   "Isso! O passarinho, o jacaré, e a tartaruga também!",
+   "list Passarinho|Jacaré|Tartaruga"
+  ],
+  [
+   "coveA",
+   "E",
+   "E o cachorrinho, vem num ovo peludo?",
+   "e think"
+  ],
+  [
+   "coveA",
+   "C",
+   "Não, Edu! O cachorro cresce na barriga da mamãe dele!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "E a girafa?",
+   "e"
+  ],
+  [
+   "coveA",
+   "C",
+   "Também nasce da barriga! E já nasce mais alta do que você!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Então não tem girafa no ovo? E o cachecol que eu fiz pra ela?",
+   "e sad"
+  ],
+  [
+   "coveA",
+   "C",
+   "Guarda o cachecol, marujo! A pista ajudou a gente!",
+   "two happy"
+  ],
+  [
+   "coveA",
+   "*",
+   "Do ovo ou da barriga",
+   "card 1"
+  ],
+  [
+   "quarto",
+   "E",
+   "Cação, que roupa será que o meu neném vai usar?",
+   "two"
+  ],
+  [
+   "quarto",
+   "C",
+   "Bicho já nasce vestido, Edu! Cada um com o seu jeitinho!",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "De pijama?",
+   "e wow"
+  ],
+  [
+   "quarto",
+   "C",
+   "Rá, rá, rá! O gato tem pelo, a coruja tem pena, e o peixe tem escama!",
+   "list Pelo|Pena|Escama"
+  ],
+  [
+   "quarto",
+   "E",
+   "A coruja é bem fofinha! Parece uma almofada com olhos!",
+   "item coruja Pena fofinha!"
+  ],
+  [
+   "quarto",
+   "C",
+   "E a tartaruga? O que é que ela tem nas costas, criançada?",
+   "c listen"
+  ],
+  [
+   "quarto",
+   "E",
+   "O casco! Ela carrega um escudo pra todo lado!",
+   "item tartaruga Casco!"
+  ],
+  [
+   "quarto",
+   "C",
+   "A roupa do bicho protege do frio, do calor, e do perigo!",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "E eu? Eu nasci com barba e sem cabelo! Veio trocado!",
+   "e laugh"
+  ],
+  [
+   "quarto",
+   "*",
+   "Pelo, pena, escama e casco",
+   "card 2"
+  ],
+  [
+   "coveB",
+   "C",
+   "Terceira pista: cada bicho fala de um jeito!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Oi, ovo! Aqui é o Edu! Fala alguma coisa!",
+   "e happy"
+  ],
+  [
+   "coveB",
+   "C",
+   "Ele ainda não sabe falar! Vamos ensinar? Como é que o gato faz?",
+   "c listen"
+  ],
+  [
+   "coveB",
+   "E",
+   "O gatinho faz miau, e o cachorro late assim: au, au!",
+   "item cachorro Au, au!"
+  ],
+  [
+   "coveB",
+   "C",
+   "A vaca faz: muuu! E o galo faz: cocoricó!",
+   "list Vaca: muuu!|Galo: cocoricó!"
+  ],
+  [
+   "coveB",
+   "E",
+   "E o tubarão? Como é que o tubarão faz?",
+   "e think"
+  ],
+  [
+   "coveB",
+   "C",
+   "O tubarão de verdade é bem quietinho. Eu é que sou tagarela!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "E a girafa? Eu nunca escutei uma girafa!",
+   "e wow"
+  ],
+  [
+   "coveB",
+   "C",
+   "Ela faz um som tão baixinho, que quase ninguém escuta!",
+   "c"
+  ],
+  [
+   "coveB",
+   "*",
+   "A voz dos bichos",
+   "card 3"
+  ],
+  [
+   "coveB",
+   "C",
+   "Agora, todo mundo vira bicho! Solta a voz, criançada!",
+   "two happy"
+  ],
+  [
+   "m1",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "sala",
+   "E",
+   "Preparei a casa do neném! Tem sofá, tapete, e até um aquário!",
+   "e proud"
+  ],
+  [
+   "sala",
+   "C",
+   "Edu, cada bicho já tem a casa certa pra ele!",
+   "c"
+  ],
+  [
+   "sala",
+   "E",
+   "Igual ao caranguejo, que mora num buraquinho na areia?",
+   "e think"
+  ],
+  [
+   "sala",
+   "C",
+   "Isso! O passarinho faz ninho. O peixe mora na água. E a abelha mora na colmeia!",
+   "list Ninho|Água|Colmeia"
+  ],
+  [
+   "sala",
+   "E",
+   "E o urso mora na caverna! Será que tem elevador?",
+   "e laugh"
+  ],
+  [
+   "sala",
+   "C",
+   "Tem bicho da floresta, tem bicho da fazenda, e tem bicho do mar!",
+   "c"
+  ],
+  [
+   "sala",
+   "E",
+   "E tem bicho que mora com a gente, igual ao cachorro e ao gato!",
+   "item cachorro Mora em casa!"
+  ],
+  [
+   "sala",
+   "C",
+   "E o ovo está na areia da praia. Que pista boa, hein?",
+   "two"
+  ],
+  [
+   "sala",
+   "E",
+   "Então o neném gosta de praia! Puxou ao papai Edu!",
+   "e happy"
+  ],
+  [
+   "sala",
+   "*",
+   "A casa de cada um",
+   "card 4"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Fiz uma sopa pro Omelete! Será que ele gosta de macarrão?",
+   "item pot Sopa do neném!"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Calma! Quinta pista: cada bicho come uma coisa diferente!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "O coelho come folha! Olha o brócolis, que delícia!",
+   "item brocolis Hora da folha!"
+  ],
+  [
+   "cozinha",
+   "C",
+   "O leão come carne, e o passarinho come semente, fruta, e bichinho!",
+   "list Folha|Carne|Semente"
+  ],
+  [
+   "cozinha",
+   "E",
+   "E tem bicho que come de tudo?",
+   "e think"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Tem! O porquinho come planta, e come bicho também!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Então eu sou igual! Ontem eu comi até a etiqueta da maçã!",
+   "item maca Ops!"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Edu! A etiqueta não se come, rapaz!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "C",
+   "E a comida da gente não serve pro bicho! Pode fazer mal pra ele!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Pode deixar! Essa sopa aqui, quem vai tomar sou eu!",
+   "e happy"
+  ],
+  [
+   "cozinha",
+   "*",
+   "O que cada um come",
+   "card 5"
+  ],
+  [
+   "coveC",
+   "C",
+   "Sexta pista: como será que ele vai se mexer?",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "Pulando, igual a um sapo! Todo mundo pulando comigo!",
+   "jump"
+  ],
+  [
+   "coveC",
+   "C",
+   "O sapo pula, o peixe nada, e a borboleta voa!",
+   "item borboleta Voando!"
+  ],
+  [
+   "coveC",
+   "E",
+   "E a cobra? Ela não tem perna, coitada!",
+   "e sad"
+  ],
+  [
+   "coveC",
+   "C",
+   "Ela não precisa! A cobra anda de barriga no chão. Isso é rastejar!",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "Eu também rastejo! Toda segunda, quando toca o despertador!",
+   "e laugh"
+  ],
+  [
+   "coveC",
+   "C",
+   "E você aí de casa? Bate as asas, igual a um passarinho!",
+   "c listen"
+  ],
+  [
+   "coveC",
+   "E",
+   "Olha o vento! Quase levou o chapéu do Cação!",
+   "item hat Segura!"
+  ],
+  [
+   "coveC",
+   "C",
+   "Pular, nadar, voar, e rastejar! Cada um vai do seu jeito!",
+   "list Pular|Nadar|Voar|Rastejar"
+  ],
+  [
+   "coveC",
+   "*",
+   "Pular, nadar, voar",
+   "card 6"
+  ],
+  [
+   "quarto2",
+   "E",
+   "Já está de noite! O ovo está com sono, e eu também!",
+   "dorme"
+  ],
+  [
+   "quarto2",
+   "C",
+   "Acorda, Edu! Tem bicho que só acorda agora!",
+   "c"
+  ],
+  [
+   "quarto2",
+   "E",
+   "De noite? E ninguém manda ele ir pra cama?",
+   "e wow"
+  ],
+  [
+   "quarto2",
+   "C",
+   "A coruja dorme de dia, e passeia de noite! Ela enxerga muito bem no escurinho!",
+   "item coruja Boa noite!"
+  ],
+  [
+   "quarto2",
+   "E",
+   "O café da manhã dela é na hora da minha janta!",
+   "e laugh"
+  ],
+  [
+   "quarto2",
+   "C",
+   "O morcego também sai de noite. E o vaga-lume acende uma luzinha!",
+   "c"
+  ],
+  [
+   "quarto2",
+   "E",
+   "Uma lanterna no bumbum? Que ideia brilhante!",
+   "e happy"
+  ],
+  [
+   "quarto2",
+   "C",
+   "E criança é bicho do dia, ou bicho da noite?",
+   "c listen"
+  ],
+  [
+   "quarto2",
+   "E",
+   "Do dia! De noite, a gente dorme, pra crescer forte!",
+   "e point"
+  ],
+  [
+   "quarto2",
+   "*",
+   "Os bichos da noite",
+   "card 7"
+  ],
+  [
+   "coveD",
+   "E",
+   "Cação, quando o neném crescer, ele vai ter barba igual a mim?",
+   "two"
+  ],
+  [
+   "coveD",
+   "C",
+   "Rá, rá, rá! Os filhotes crescem, e alguns mudam muito!",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "O filhote da galinha é o pintinho! E o da vaca?",
+   "e think"
+  ],
+  [
+   "coveD",
+   "C",
+   "É o bezerro! E o do cavalo é o potrinho!",
+   "list Galinha: pintinho|Vaca: bezerro|Cavalo: potrinho"
+  ],
+  [
+   "coveD",
+   "E",
+   "E a lagarta? O filhote dela é o lagartinho?",
+   "e"
+  ],
+  [
+   "coveD",
+   "C",
+   "Não! A lagarta é que é a filhote! Ela cresce, se fecha no casulo, e vira...",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "Uma borboleta! Que transformação mais linda!",
+   "item borboleta Surpresa!"
+  ],
+  [
+   "coveD",
+   "C",
+   "E o sapo, quando é neném, parece um peixinho! Ele se chama girino!",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "E eu, quando era neném, era assim mesmo! Careca!",
+   "e proud"
+  ],
+  [
+   "coveD",
+   "*",
+   "Os filhotes crescem",
+   "card 8"
+  ],
+  [
+   "beach2",
+   "K",
+   "Edu, olha! O meu vizinho veio passear com o cachorro dele!",
+   "ped happy"
+  ],
+  [
+   "beach2",
+   "E",
+   "Que fofura! Vou abraçar agora mesmo!",
+   "item cachorro Au, au!"
+  ],
+  [
+   "beach2",
+   "C",
+   "Espera, Edu! Primeiro, a gente pergunta pro dono: posso fazer carinho?",
+   "c"
+  ],
+  [
+   "beach2",
+   "K",
+   "Ele deixou! Mas é pra ir devagarinho!",
+   "ped"
+  ],
+  [
+   "beach2",
+   "C",
+   "Deixa o cachorro cheirar a sua mão, e faz carinho de leve!",
+   "steps3 Perguntar pro dono|Deixar cheirar|Carinho de leve"
+  ],
+  [
+   "beach2",
+   "E",
+   "Ele me cheirou, e espirrou! Será que é o meu perfume?",
+   "e laugh"
+  ],
+  [
+   "beach2",
+   "C",
+   "E se ele estiver comendo ou dormindo, a gente não mexe!",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "E cachorro sozinho na rua?",
+   "e think"
+  ],
+  [
+   "beach2",
+   "C",
+   "A gente não chega perto! E chama um adulto!",
+   "c"
+  ],
+  [
+   "beach2",
+   "*",
+   "Perguntar antes do carinho",
+   "card 9"
+  ],
+  [
+   "beach3",
+   "E",
+   "Cação! Corre aqui! O ovo está fazendo crec!",
+   "e wow"
+  ],
+  [
+   "beach3",
+   "C",
+   "Fica de longe, bem quietinho! E apaga a lanterna!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "Por que não pode acender a luz?",
+   "e"
+  ],
+  [
+   "beach3",
+   "C",
+   "Porque a luz confunde o neném! Ele segue o brilho do mar!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "Crec, crec! Tem um olhinho me olhando!",
+   "item ovinho Crec, crec!"
+  ],
+  [
+   "beach3",
+   "C",
+   "Vamos juntar as pistas? Nasce do ovo, tem casco, e vai pro mar!",
+   "steps3 Nasce do ovo|Tem casco|Vai pro mar"
+  ],
+  [
+   "beach3",
+   "C",
+   "Quem é, criançada?",
+   "c listen"
+  ],
+  [
+   "beach3",
+   "E",
+   "É uma tartaruguinha! Oi, Omelete! Eu sou o Edu!",
+   "item tartaruga Nasceu!"
+  ],
+  [
+   "beach3",
+   "K",
+   "Posso levar ela no colo até a água?",
+   "ped"
+  ],
+  [
+   "beach3",
+   "C",
+   "Não, Pedrinho! Ela precisa ir andando sozinha, pra ficar forte!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "Vai, Omelete! Um passinho! Outro passinho! Chegou!",
+   "e happy"
+  ],
+  [
+   "beach3",
+   "*",
+   "Caminho livre pro mar",
+   "card 10"
+  ],
+  [
+   "beach3",
+   "E",
+   "Tchau, minha filha! Escreve pra mim! Leva um casaquinho!",
+   "e sad"
+  ],
+  [
+   "beach3",
+   "C",
+   "Edu, olha pra trás! Uma tartaruga nunca põe um ovo só!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "Tem mais uma! E mais outra! São umas cem!",
+   "e wow"
+  ],
+  [
+   "beach3",
+   "K",
+   "E agora, Edu? Qual é o nome de todas elas?",
+   "ped happy"
+  ],
+  [
+   "beach3",
+   "E",
+   "Omelete um, Omelete dois, Omelete três...",
+   "list Omelete 1|Omelete 2|Omelete 3|Omelete 4..."
+  ],
+  [
+   "beach3",
+   "C",
+   "Isso vai demorar, marujo! Vamos cantar pra elas!",
+   "two happy"
+  ],
+  [
+   "m2",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "beach3",
+   "K",
+   "Boa viagem, tartaruguinhas!",
+   "ped happy"
+  ],
+  [
+   "beach3",
+   "E",
+   "E você aí de casa, qual é o bicho que você mais gosta?",
+   "e point"
+  ],
+  [
+   "beach3",
+   "C",
+   "Imita ele bem alto, pra gente adivinhar!",
+   "c listen"
+  ],
+  [
+   "beach3",
+   "E",
+   "Eu ouvi um leão, um gatinho, e uma chaleira!",
+   "e laugh"
+  ],
+  [
+   "beach3",
+   "C",
+   "E se achar um ninho, já sabe! Olha de longe, e chama um adulto!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "Cação, achei outro ovo! Esse aqui já veio pronto!",
+   "item ovo Já veio pronto!"
+  ],
+  [
+   "beach3",
+   "C",
+   "Edu! Esse aí é o seu almoço, rapaz!",
+   "two happy"
+  ],
+  [
+   "beach3",
+   "E",
+   "Então, bom apetite, e tchau, galerinha!",
+   "e happy"
+  ]
+ ],
+ "reels": [
+  [
+   "beach",
+   "E",
+   "Silêncio! Tem um neném nesse ovo!",
+   "e wow"
+  ],
+  [
+   "cove",
+   "C",
+   "E que bicho é esse, Edu?",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Uma girafa! Bem dobradinha!",
+   "e"
+  ],
+  [
+   "cove",
+   "C",
+   "Girafa não nasce do ovo, marujo!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Então é ele, disfarçado!",
+   "crab Eu não!"
+  ],
+  [
+   "cove",
+   "C",
+   "Criançada, quem será que mora no ovo?",
+   "c"
+  ],
+  [
+   "palco",
+   "C",
+   "Tem música pra cantar, e dez pistas sobre os bichos!",
+   "dance"
+  ],
+  [
+   "beach",
+   "E",
+   "O Ovo Misterioso! Episódio novo de As Aventuras de Edu e Cação, no YouTube!",
+   "end"
+  ],
+  [
+   "beach",
+   "C",
+   "Vem descobrir com a gente!",
+   "end2"
+  ]
+ ],
+ "musicas": {
+  "A": {
+   "nome": "Que bicho vem lá?",
+   "enfeites": [
+    "cachorro",
+    "coruja",
+    "borboleta"
+   ],
+   "bpm": 127,
+   "ch": [
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "Am",
+    "C"
+   ],
+   "r": [
+    "Am",
+    "F",
+    "C",
+    "G"
+   ],
+   "p": [
+    "F",
+    "G",
+    "Am",
+    "G"
+   ],
+   "H": [
+    [
+     "Mi-au, mi-au, au, au!",
+     [
+      76,
+      79,
+      74,
+      77,
+      72,
+      76
+     ],
+     [
+      0.5,
+      1,
+      0.5,
+      1,
+      0.5,
+      1
+     ],
+     "Au, au!"
+    ],
+    [
+     "Quem é que vem lá?",
+     [
+      72,
+      74,
+      76,
+      79,
+      77
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      1,
+      1.5
+     ],
+     "Sou eu!"
+    ],
+    [
+     "Tem pe-lo, pe-na, tem es-ca-ma, vem brin-car!",
+     [
+      72,
+      76,
+      76,
+      74,
+      74,
+      72,
+      77,
+      77,
+      76,
+      74,
+      77,
+      79
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     0
+    ],
+    [
+     "Can-ta_o bi-cho! Lá, lá, lá!",
+     [
+      74,
+      76,
+      79,
+      77,
+      79,
+      76,
+      72
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Perguntei pro gatinho: como vai você?"
+    ],
+    [
+     "E",
+     "Ele disse miau, e eu fiquei sem entender!"
+    ],
+    [
+     "C",
+     "O galo da fazenda perdeu o despertador!"
+    ],
+    [
+     "C",
+     "A coruja deu risada, e a vaca acordou!"
+    ]
+   ],
+   "P": [
+    [
+     "E o cachorro?",
+     "Au, au!"
+    ],
+    [
+     "E o gatinho?",
+     "Miau, miau!"
+    ],
+    [
+     "E a vaquinha?",
+     "Mu, mu!"
+    ],
+    [
+     "Canta, bicho!",
+     0
+    ]
+   ],
+   "pw": "C"
+  },
+  "B": {
+   "nome": "Crec, crec, nasceu!",
+   "enfeites": [
+    "tartaruga",
+    "ovinho",
+    "shell"
+   ],
+   "bpm": 122,
+   "ch": [
+    "C",
+    "Am",
+    "G",
+    "F",
+    "C",
+    "Am",
+    "G",
+    "C"
+   ],
+   "r": [
+    "F",
+    "G",
+    "Am",
+    "C"
+   ],
+   "p": [
+    "F",
+    "G",
+    "Am",
+    "E"
+   ],
+   "H": [
+    [
+     "Crec, crec, crec, nas-ceu!",
+     [
+      72,
+      72,
+      76,
+      77,
+      79
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      1,
+      1.5
+     ],
+     "Nasceu!"
+    ],
+    [
+     "Quem tá a-í den-tro?",
+     [
+      79,
+      77,
+      76,
+      74,
+      76,
+      74
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      1,
+      1,
+      0.5
+     ],
+     "Sou eu!"
+    ],
+    [
+     "De-va-gar, de-va-gar, ca-mi-nhan-do pro mar!",
+     [
+      72,
+      74,
+      76,
+      74,
+      76,
+      77,
+      76,
+      74,
+      72,
+      74,
+      76,
+      79
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     0
+    ],
+    [
+     "Va-mos lá, tar-ta-ru-gui-nha!",
+     [
+      74,
+      76,
+      79,
+      77,
+      76,
+      74,
+      74,
+      72
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      0.5,
+      1,
+      1,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Cantei pro meu ovinho, e ele me escutou!"
+    ],
+    [
+     "E",
+     "Esperei uma girafa, mas ela não chegou!"
+    ],
+    [
+     "C",
+     "Apaga a lanterna, deixa ela passar!"
+    ],
+    [
+     "C",
+     "Boa viagem, pequenina, pode ir nadar!"
+    ]
+   ],
+   "P": [
+    [
+     "Quem tem casco?",
+     "Ela, ela!"
+    ],
+    [
+     "Quem é careca?",
+     "O Edu!"
+    ],
+    [
+     "Quem vai pro mar?",
+     "Ela, ela!"
+    ],
+    [
+     "Então, nada!",
+     0
+    ]
+   ],
+   "pw": "E"
+  }
+ },
+ "thumb": {
+  "cenario": "coveA",
+  "linha1": "TEM GENTE",
+  "linha2": "AÍ?!",
+  "objetos": [
+   "ovinho"
+  ],
+  "layout": "gigante",
+  "paleta": 4
+ }
+}
