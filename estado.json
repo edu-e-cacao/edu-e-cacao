@@ -1,6 +1,6 @@
 {
  "ultimo": 11,
- "horario": "19:00 America/Sao_Paulo",
+ "horario": "19:00 America/Sao_Paulo, a cada 3 dias a partir de 02/01/2027",
  "episodios": [
   {
    "n": 1,
@@ -220,9 +220,7 @@
    "piada": "Edu vê o reflexo da Lua no balde e acha que ela caiu do céu; no fim acha uma estrela-do-mar"
   }
  ],
- "fila_para_agendar": [
-  11
- ],
+ "fila_para_agendar": [],
  "agendados": [
   {
    "n": 2,
@@ -269,7 +267,12 @@
    "n": 10,
    "data": "2027-01-02",
    "hora": "19:00"
+  },
+  {
+   "n": 11,
+   "data": "2027-01-05",
+   "hora": "19:00"
   }
  ],
- "obs": "Agende primeiro os da fila (dados em prontos/post_N.json), um por dia, em ordem. So produza episodio novo quando a fila tiver menos de 2. O plano gratis do Metricool deixa 20 posts por mes e cada episodio gasta 3 (o contador zerou em 01/01/2027): da uns 6 episodios por mes. Se o limite acabar, avise o dono. Todo dia, confira em getScheduledPosts se o episodio da vespera saiu como PUBLISHED; se deu ERROR, ele volta para a fila. O Short do ep 8 no YouTube falhou em 29/12 por cota do YouTube (o video, o Reels, o Story e o TikTok sairam)."
+ "obs": "Calendario espacado, pedido do dono em 01/01/2027: veja o passo 2 do PRODUCAO.md. Um episodio a cada 3 dias (05/01, 08/01, 11/01...), video do YouTube sempre, convite so quando cabe no limite de 20 posts por mes do Metricool, sem Story. So produza episodio novo quando a fila tiver menos de 2. Todo dia, confira em getScheduledPosts se o ultimo episodio saiu como PUBLISHED. O Short do ep 8 no YouTube falhou em 29/12 por cota do YouTube (o resto saiu)."
 }
