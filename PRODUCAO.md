@@ -10,7 +10,7 @@ Fale com o dono em português, de um jeito informal.
    - **19:00 YouTube tipo video (sempre):** com a thumbnail (videoThumbnailUrl), madeForKids true, category EDUCATION, public.
    - **19:05 convite (quando couber):** um agendamento só, com YouTube short, Instagram REEL e TikTok juntos (convite em Reels, com a legenda; o TikTok exige `title` em tiktokData). Conta 1 post.
    - **Não faça mais o Instagram STORY**, para economizar.
-   - **Janeiro de 2027:** convite só em 05, 11, 17, 23 e 29/01. Nos dias 08, 14, 20 e 26/01, só o vídeo.
+   - **Janeiro de 2027:** convite só em 05, 11, 17 e 23/01. Nos dias 08, 14, 20, 26 e 29/01, só o vídeo (o convite de 29/01 foi cortado para reenviar o vídeo do ep 9).
    - **De fevereiro em diante:** convite em todo episódio, desde que caiba. Antes de agendar um convite, conte no getScheduledPosts os posts do mês e guarde 1 para cada vídeo que ainda falta no mês. Se a soma passar de 20, fica só o vídeo.
    - Se um vídeo der ERROR, reagende só ele para o dia seguinte às 19:00 e corte um convite para compensar.
    - Confirme com getScheduledPosts e passe o número para `agendados`, com a data.

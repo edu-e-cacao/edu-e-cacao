@@ -259,9 +259,9 @@
   },
   {
    "n": 9,
-   "data": "2027-01-01",
-   "hora": "19:00",
-   "obs": "falhou em 30/12 pelo limite mensal do Metricool; reagendado"
+   "data": "2027-01-02",
+   "hora": "09:00",
+   "obs": "o video do YouTube falhou em 30/12 (limite do Metricool) e em 01/01 as 19:00 (cota diaria de envios do YouTube); reenviado so o video. Reels e Story sairam em 01/01; o Short falhou"
   },
   {
    "n": 10,
@@ -274,5 +274,5 @@
    "hora": "19:00"
   }
  ],
- "obs": "Calendario espacado, pedido do dono em 01/01/2027: veja o passo 2 do PRODUCAO.md. Um episodio a cada 3 dias (05/01, 08/01, 11/01...), video do YouTube sempre, convite so quando cabe no limite de 20 posts por mes do Metricool, sem Story. So produza episodio novo quando a fila tiver menos de 2. Todo dia, confira em getScheduledPosts se o ultimo episodio saiu como PUBLISHED. O Short do ep 8 no YouTube falhou em 29/12 por cota do YouTube (o resto saiu)."
+ "obs": "Calendario espacado, pedido do dono em 01/01/2027: veja o passo 2 do PRODUCAO.md. Um episodio a cada 3 dias (05/01, 08/01, 11/01...), video do YouTube sempre, convite so quando cabe no limite de 20 posts por mes do Metricool, sem Story. So produza episodio novo quando a fila tiver menos de 2. Todo dia, confira em getScheduledPosts se o ultimo episodio saiu como PUBLISHED. O Short do ep 8 no YouTube falhou em 29/12 por cota do YouTube (o resto saiu). Em 01/01/2027 o video do ep 9 falhou pelo mesmo erro 'Video Uploads per day'; foi reagendado para 02/01 as 09:00. O ep 10 sai em 02/01 as 19:00: confira os dois."
 }
