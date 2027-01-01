@@ -1,0 +1,1195 @@
+{
+ "n": 11,
+ "titulo": [
+  "A Lua",
+  "no Balde!"
+ ],
+ "gancho": "CAIU?!",
+ "dez": "segredos!",
+ "cenas": [
+  [
+   "beachnoite",
+   "E",
+   "Cação! Corre aqui! A Lua caiu do céu!",
+   "e wow"
+  ],
+  [
+   "beachnoite",
+   "C",
+   "Onde foi que ela caiu, marujo?",
+   "two"
+  ],
+  [
+   "beachnoite",
+   "E",
+   "Dentro do meu balde! Olha ela aqui!",
+   "item luabalde Caiu aqui!"
+  ],
+  [
+   "beachnoite",
+   "C",
+   "Rá, rá, rá! Você tem certeza, Edu?",
+   "c"
+  ],
+  [
+   "beachnoite",
+   "E",
+   "Tenho! Ela está toda molhada, coitadinha! Vou buscar uma toalha!",
+   "e sad"
+  ],
+  [
+   "beachnoite",
+   "C",
+   "E como é que a gente devolve a Lua pro céu?",
+   "c"
+  ],
+  [
+   "beachnoite",
+   "E",
+   "Com uma escada! Uma escada bem, bem comprida!",
+   "e think"
+  ],
+  [
+   "beachnoite",
+   "C",
+   "Calma! Primeiro, a gente precisa conhecer o céu! São dez segredos!",
+   "c"
+  ],
+  [
+   "beachnoite",
+   "C",
+   "E você aí de casa? Ajuda a gente nessa missão?",
+   "c listen"
+  ],
+  [
+   "beachnoite",
+   "E",
+   "A Lua no Balde vai começar! Vem olhar pro céu com a gente!",
+   "title"
+  ],
+  [
+   "covenoite",
+   "C",
+   "Primeiro segredo: a Lua é uma bola enorme, feita de pedra!",
+   "c"
+  ],
+  [
+   "covenoite",
+   "E",
+   "De pedra? Eu jurava que ela era de queijo!",
+   "e wow"
+  ],
+  [
+   "covenoite",
+   "C",
+   "Não, Edu! Ela só parece pequena porque está muito, muito longe!",
+   "c"
+  ],
+  [
+   "covenoite",
+   "E",
+   "Já sei! Ela encolheu na água! Igual ao meu casaco!",
+   "item luabalde Encolheu!"
+  ],
+  [
+   "covenoite",
+   "C",
+   "E tem outra surpresa: a Lua não tem luz própria!",
+   "c"
+  ],
+  [
+   "covenoite",
+   "E",
+   "Não tem? E quem é que acende ela de noite?",
+   "e think"
+  ],
+  [
+   "covenoite",
+   "C",
+   "É o Sol! A luz dele bate na Lua, e ela brilha pra gente!",
+   "item lua Que brilho!"
+  ],
+  [
+   "covenoite",
+   "E",
+   "Obrigado, Sol! Você é um amigão!",
+   "e happy"
+  ],
+  [
+   "covenoite",
+   "*",
+   "A Lua é de pedra",
+   "card 1"
+  ],
+  [
+   "coveA",
+   "E",
+   "Já é de dia! Bom dia, Sol! Que bolão mais quentinho!",
+   "item sol Bom dia!"
+  ],
+  [
+   "coveA",
+   "C",
+   "Sabia que o Sol é uma estrela? É a estrela mais perto da gente!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Uma estrela que trabalha de dia? Ela deve acordar bem cedinho!",
+   "e wow"
+  ],
+  [
+   "coveA",
+   "C",
+   "O Sol dá luz e calor pras plantas, pros bichos, e pra gente!",
+   "list Plantas|Bichos|Gente"
+  ],
+  [
+   "coveA",
+   "E",
+   "E pra minha careca! Olha só como ela brilha!",
+   "e proud"
+  ],
+  [
+   "coveA",
+   "C",
+   "Mas atenção, marujada! A gente nunca olha direto pro Sol!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Nem com os meus óculos?",
+   "item glasses Nem assim!"
+  ],
+  [
+   "coveA",
+   "C",
+   "Nem assim! A luz dele é muito forte, e machuca os olhos!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Combinado! Eu olho pro mar, que ele também é lindo!",
+   "e happy"
+  ],
+  [
+   "coveA",
+   "*",
+   "O Sol é uma estrela",
+   "card 2"
+  ],
+  [
+   "coveB",
+   "E",
+   "Cação, não olha agora! Tem alguém me seguindo, coladinho no meu pé!",
+   "e wow"
+  ],
+  [
+   "coveB",
+   "C",
+   "Rá, rá, rá! É a sua sombra, Edu!",
+   "two"
+  ],
+  [
+   "coveB",
+   "E",
+   "Sombra? E o que é que ela quer comigo?",
+   "e think"
+  ],
+  [
+   "coveB",
+   "C",
+   "Ela aparece quando o seu corpo fica na frente da luz!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Eu me mexo, e ela mexe também! Que sombra copiona!",
+   "along"
+  ],
+  [
+   "coveB",
+   "C",
+   "Com as mãos, dá pra fazer sombra de bicho na parede!",
+   "list Passarinho|Cachorro|Borboleta"
+  ],
+  [
+   "coveB",
+   "E",
+   "Eu fiz um caranguejo! Ih, não! Esse aqui é de verdade!",
+   "item crab Sou eu!"
+  ],
+  [
+   "coveB",
+   "C",
+   "De manhã cedinho, a sombra é comprida! No meio do dia, ela fica curtinha!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Então, na hora do almoço, a minha sombra vira um bebê!",
+   "e laugh"
+  ],
+  [
+   "coveB",
+   "*",
+   "Brincar com a sombra",
+   "card 3"
+  ],
+  [
+   "coveB",
+   "C",
+   "Levanta daí, criançada! Vamos dançar com a nossa sombra!",
+   "two happy"
+  ],
+  [
+   "m1",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "sala",
+   "E",
+   "Cação, pra onde é que o Sol vai, quando fica de noite?",
+   "two"
+  ],
+  [
+   "sala",
+   "C",
+   "Pra lugar nenhum! Quem gira é a Terra, a nossa casa redonda!",
+   "item terra Gira, gira!"
+  ],
+  [
+   "sala",
+   "E",
+   "A gente mora numa bola que gira? E ninguém cai?",
+   "e wow"
+  ],
+  [
+   "sala",
+   "C",
+   "Ninguém cai! Ela segura a gente, e dá uma volta inteira por dia!",
+   "c"
+  ],
+  [
+   "sala",
+   "C",
+   "Quando o nosso lado olha pro Sol, é dia! Quando ele vira de costas, é noite!",
+   "list Olhou pro Sol: dia|Virou de costas: noite"
+  ],
+  [
+   "sala",
+   "E",
+   "Então, quando eu estou jantando, tem criança acordando lá do outro lado?",
+   "e think"
+  ],
+  [
+   "sala",
+   "C",
+   "Isso mesmo! Do outro lado do mundo, já é de manhã!",
+   "c"
+  ],
+  [
+   "sala",
+   "E",
+   "Bom dia, turma do outro lado! Guarda um pãozinho pra mim!",
+   "item pao Pra mim!"
+  ],
+  [
+   "sala",
+   "C",
+   "Agora, dá uma voltinha bem devagar, igual à Terra!",
+   "c listen"
+  ],
+  [
+   "sala",
+   "E",
+   "Eu girei! E agora, a sala é que está girando!",
+   "e laugh"
+  ],
+  [
+   "sala",
+   "*",
+   "A Terra gira",
+   "card 4"
+  ],
+  [
+   "quartonoite",
+   "E",
+   "Cação! Eu olhei pela janela! Alguém mordeu a Lua!",
+   "e wow"
+  ],
+  [
+   "quartonoite",
+   "C",
+   "Ninguém mordeu, Edu! A Lua continua inteirinha!",
+   "c"
+  ],
+  [
+   "quartonoite",
+   "E",
+   "Então cadê o pedaço que sumiu?",
+   "e think"
+  ],
+  [
+   "quartonoite",
+   "C",
+   "Está lá, só que no escuro! A gente só enxerga o lado que o Sol ilumina!",
+   "item fases As fases da Lua!"
+  ],
+  [
+   "quartonoite",
+   "C",
+   "Tem a Lua nova, a crescente, a cheia, e a minguante!",
+   "list Nova|Crescente|Cheia|Minguante"
+  ],
+  [
+   "quartonoite",
+   "E",
+   "Eu também tenho fases! Depois do almoço, eu fico cheio!",
+   "e laugh"
+  ],
+  [
+   "quartonoite",
+   "C",
+   "E na Lua nova, ela fica escondidinha! Parece que foi embora, mas não foi!",
+   "c"
+  ],
+  [
+   "quartonoite",
+   "E",
+   "Ela está brincando de esconde-esconde! Achei você, dona Lua!",
+   "e point"
+  ],
+  [
+   "quartonoite",
+   "C",
+   "E quem é que vai dormir, pra ela poder brilhar?",
+   "c"
+  ],
+  [
+   "quartonoite",
+   "E",
+   "Só mais um minutinho! Eu estou de olho nela!",
+   "dorme"
+  ],
+  [
+   "quartonoite",
+   "*",
+   "As fases da Lua",
+   "card 5"
+  ],
+  [
+   "coveC",
+   "E",
+   "Opa! Caiu uma gota na minha careca! O céu está chorando?",
+   "item nuvem Ping! Ping!"
+  ],
+  [
+   "coveC",
+   "C",
+   "Não, Edu! É a chuva! E sabe de onde ela vem? Do mar!",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "Do mar? Então por que é que ela não é salgada?",
+   "e think"
+  ],
+  [
+   "coveC",
+   "C",
+   "O Sol esquenta a água, e ela sobe, bem levinha! O sal fica no mar!",
+   "c"
+  ],
+  [
+   "coveC",
+   "C",
+   "Lá no alto, ela vira nuvem! E quando a nuvem fica pesada, chove!",
+   "steps3 A água sobe|Vira nuvem|Vira chuva"
+  ],
+  [
+   "coveC",
+   "E",
+   "Então essa gotinha já nadou, já voou, e agora voltou?",
+   "e wow"
+  ],
+  [
+   "coveC",
+   "C",
+   "Isso! A água viaja, e volta, sem parar!",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "Ela viaja mais do que eu! E nem leva mala!",
+   "e laugh"
+  ],
+  [
+   "coveC",
+   "C",
+   "Faz a chuvinha com os dedos, criançada! Batucando na perna!",
+   "c listen"
+  ],
+  [
+   "coveC",
+   "E",
+   "Que chuvinha boa! Eu quase abri o guarda-chuva!",
+   "e happy"
+  ],
+  [
+   "coveC",
+   "*",
+   "De onde vem a chuva",
+   "card 6"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Que barulhão foi esse? Foi a minha barriga?",
+   "e wow"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Foi um trovão, Edu! O raio é a luz, e o trovão é o som!",
+   "list Raio: a luz|Trovão: o som"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Eu fiquei com um pouquinho de medo.",
+   "e sad"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Tudo bem ter medo! Dá a mão pra mim, e respira bem fundo!",
+   "c breathe"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Passou! Mas e se eu estiver lá no mar?",
+   "e think"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Sai da água na mesma hora, chama um adulto, e vai pra dentro!",
+   "steps3 Sair da água|Chamar um adulto|Ir pra dentro"
+  ],
+  [
+   "cozinha",
+   "E",
+   "E embaixo da árvore? Lá não molha!",
+   "e"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Não pode, Edu! Com raio, o lugar seguro é dentro de casa!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "E a gente espera a chuva passar, comendo um bolinho!",
+   "item bolo Que espera boa!"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Eu sabia que tinha bolo nessa história!",
+   "two happy"
+  ],
+  [
+   "cozinha",
+   "*",
+   "Trovão? Pra dentro!",
+   "card 7"
+  ],
+  [
+   "beach2",
+   "K",
+   "Edu! Cação! Olha lá no céu! Que coisa colorida!",
+   "ped happy"
+  ],
+  [
+   "beach2",
+   "E",
+   "É um escorregador gigante! Eu vou primeiro!",
+   "item arcoiris Que lindo!"
+  ],
+  [
+   "beach2",
+   "C",
+   "Não é escorregador, marujo! É o arco-íris!",
+   "c"
+  ],
+  [
+   "beach2",
+   "K",
+   "E como é que ele aparece?",
+   "ped"
+  ],
+  [
+   "beach2",
+   "C",
+   "A luz do Sol passa nas gotinhas de chuva, e se abre em sete cores!",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "Vermelho, laranja, amarelo, e verde!",
+   "list Vermelho|Laranja|Amarelo|Verde"
+  ],
+  [
+   "beach2",
+   "C",
+   "E também azul, anil, e violeta!",
+   "list Azul|Anil|Violeta"
+  ],
+  [
+   "beach2",
+   "K",
+   "Eu posso levar ele pra casa?",
+   "ped"
+  ],
+  [
+   "beach2",
+   "C",
+   "Não dá! Ele é feito de luz! Mas dá pra guardar num desenho!",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "O meu desenho ficou lindo! Mas o arco não coube na folha!",
+   "e laugh"
+  ],
+  [
+   "beach2",
+   "*",
+   "As cores do arco-íris",
+   "card 8"
+  ],
+  [
+   "coveD",
+   "E",
+   "Já sei! Vou devolver a Lua de foguete! Três, dois, um!",
+   "item foguete Partiu!"
+  ],
+  [
+   "coveD",
+   "C",
+   "Calma, astronauta! Você sabe como é lá em cima?",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "Sei! Tem uma padaria, e uma pracinha!",
+   "e proud"
+  ],
+  [
+   "coveD",
+   "C",
+   "Não tem padaria, Edu! E também não tem ar pra respirar!",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "E como é que o astronauta faz?",
+   "e wow"
+  ],
+  [
+   "coveD",
+   "C",
+   "Ele usa uma roupa especial, com ar lá dentro, e um capacete!",
+   "c"
+  ],
+  [
+   "coveD",
+   "C",
+   "E na Lua, a gente fica bem levinho! Um pulinho vira um pulão!",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "Então pula comigo, igual a um astronauta!",
+   "jump"
+  ],
+  [
+   "coveD",
+   "C",
+   "Já teve gente que andou na Lua! Mas estudou e treinou muito antes!",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "Andar, eu já sei! Só falta estudar e treinar!",
+   "e proud"
+  ],
+  [
+   "coveD",
+   "*",
+   "Ser astronauta",
+   "card 9"
+  ],
+  [
+   "beachnoite3",
+   "E",
+   "Anoiteceu! Agora sim, vou devolver a Lua pro céu!",
+   "item luabalde Vamos lá!"
+  ],
+  [
+   "beachnoite3",
+   "K",
+   "Edu, olha pra cima! A Lua está lá no céu!",
+   "ped"
+  ],
+  [
+   "beachnoite3",
+   "E",
+   "Ué! São duas? Uma no céu, e outra no balde?",
+   "item lua Duas Luas?"
+  ],
+  [
+   "beachnoite3",
+   "C",
+   "Mexe na água, Edu! E vê o que acontece!",
+   "c"
+  ],
+  [
+   "beachnoite3",
+   "E",
+   "Ela ficou toda tremida! Virou uma Lua de gelatina!",
+   "e laugh"
+  ],
+  [
+   "beachnoite3",
+   "C",
+   "Isso é um reflexo! A água virou um espelho, e mostrou a Lua!",
+   "c"
+  ],
+  [
+   "beachnoite3",
+   "K",
+   "Igual quando eu vejo o meu rosto na poça!",
+   "ped happy"
+  ],
+  [
+   "beachnoite3",
+   "E",
+   "Então ela nunca caiu? Ela só veio me visitar?",
+   "e happy"
+  ],
+  [
+   "beachnoite3",
+   "C",
+   "E você aí de casa? Onde é que dá pra ver um reflexo?",
+   "c listen"
+  ],
+  [
+   "beachnoite3",
+   "E",
+   "Eu sei! No espelho, na janela, e na minha careca!",
+   "list Espelho|Janela|Careca do Edu"
+  ],
+  [
+   "beachnoite3",
+   "*",
+   "O reflexo na água",
+   "card 10"
+  ],
+  [
+   "beachnoite3",
+   "E",
+   "Cação, será que a Lua fica sozinha lá em cima?",
+   "two"
+  ],
+  [
+   "beachnoite3",
+   "C",
+   "Que nada! Olha quantas estrelas! Tem tanta, que ninguém consegue contar!",
+   "item estrela Pisca, pisca!"
+  ],
+  [
+   "beachnoite3",
+   "K",
+   "Vamos cantar uma música pra Lua?",
+   "ped happy"
+  ],
+  [
+   "beachnoite3",
+   "C",
+   "Vamos! Todo mundo de pé, olhando pro céu!",
+   "two happy"
+  ],
+  [
+   "m2",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "beachnoite3",
+   "K",
+   "Boa noite, Lua!",
+   "ped happy"
+  ],
+  [
+   "beachnoite3",
+   "E",
+   "E você aí de casa? O que é que tem no seu céu hoje?",
+   "e point"
+  ],
+  [
+   "beachnoite3",
+   "C",
+   "Chama um adulto, e olha pela janela junto com ele!",
+   "c listen"
+  ],
+  [
+   "beachnoite3",
+   "E",
+   "Eu vi a Lua, vi uma nuvem, e vi a minha meia no varal!",
+   "e laugh"
+  ],
+  [
+   "beachnoite3",
+   "C",
+   "Essa meia aí está pedindo socorro, rapaz!",
+   "c"
+  ],
+  [
+   "beachnoite3",
+   "E",
+   "Cação! Corre! Agora caiu uma estrela no meu balde!",
+   "item estrela Caiu de novo!"
+  ],
+  [
+   "beachnoite3",
+   "C",
+   "Edu! Essa aí é uma estrela-do-mar!",
+   "two happy"
+  ],
+  [
+   "beachnoite3",
+   "E",
+   "Então, boa noite, estrelinha! E tchau, galerinha!",
+   "e happy"
+  ]
+ ],
+ "reels": [
+  [
+   "beachnoite",
+   "E",
+   "Socorro! A Lua caiu do céu!",
+   "e wow"
+  ],
+  [
+   "covenoite",
+   "C",
+   "Onde foi que ela caiu, Edu?",
+   "c"
+  ],
+  [
+   "beachnoite",
+   "E",
+   "No meu balde! Ela está toda molhada!",
+   "e sad"
+  ],
+  [
+   "covenoite",
+   "C",
+   "Olha bem pra esse balde, marujo!",
+   "item luabalde Caiu?!"
+  ],
+  [
+   "beachnoite",
+   "E",
+   "Vou devolver ela de foguete!",
+   "e"
+  ],
+  [
+   "covenoite",
+   "C",
+   "Criançada, será que a Lua caiu mesmo?",
+   "c"
+  ],
+  [
+   "palco",
+   "C",
+   "Tem música pra cantar, e dez segredos do céu!",
+   "dance"
+  ],
+  [
+   "beach",
+   "E",
+   "A Lua no Balde! Episódio novo de As Aventuras de Edu e Cação, no YouTube!",
+   "end"
+  ],
+  [
+   "beach",
+   "C",
+   "Vem descobrir o céu com a gente!",
+   "end2"
+  ]
+ ],
+ "musicas": {
+  "A": {
+   "nome": "Dança, sombra!",
+   "enfeites": [
+    "sol",
+    "estrela",
+    "borboleta"
+   ],
+   "bpm": 125,
+   "ch": [
+    "Am",
+    "F",
+    "G",
+    "C",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "r": [
+    "F",
+    "G",
+    "C",
+    "Am"
+   ],
+   "p": [
+    "F",
+    "G",
+    "Am",
+    "G"
+   ],
+   "H": [
+    [
+     "Som-bra, som-bra, dan-ça!",
+     [
+      76,
+      79,
+      76,
+      79,
+      77,
+      74
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1,
+      1
+     ],
+     "Dança!"
+    ],
+    [
+     "Co-pi-a_o meu pé!",
+     [
+      72,
+      76,
+      77,
+      79,
+      76
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1.5
+     ],
+     "Meu pé!"
+    ],
+    [
+     "Se_eu le-van-to_a mão, e-la le-van-ta tam-bém!",
+     [
+      74,
+      74,
+      77,
+      76,
+      74,
+      72,
+      72,
+      76,
+      79,
+      77,
+      76,
+      74
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     0
+    ],
+    [
+     "Que_en-gra-ça-da! Lá, lá, lá!",
+     [
+      74,
+      76,
+      79,
+      77,
+      79,
+      76,
+      72
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Ela veio atrás de mim até a padaria!"
+    ],
+    [
+     "E",
+     "Pedi um pão de queijo, e a sombra repetia!"
+    ],
+    [
+     "C",
+     "De manhã, compridinha, igual a um bambu!"
+    ],
+    [
+     "C",
+     "Na hora do almoço, do tamanho de um tatu!"
+    ]
+   ],
+   "P": [
+    [
+     "Abre os braços!",
+     "Abriu!"
+    ],
+    [
+     "Fecha os braços!",
+     "Fechou!"
+    ],
+    [
+     "Dá uma voltinha!",
+     "Rodou!"
+    ],
+    [
+     "Dança, sombra!",
+     0
+    ]
+   ],
+   "pw": "C"
+  },
+  "B": {
+   "nome": "Boa noite, Lua!",
+   "enfeites": [
+    "lua",
+    "estrela",
+    "foguete"
+   ],
+   "bpm": 121,
+   "ch": [
+    "F",
+    "G",
+    "Am",
+    "C",
+    "F",
+    "G",
+    "C",
+    "C"
+   ],
+   "r": [
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "p": [
+    "F",
+    "C",
+    "G",
+    "G"
+   ],
+   "H": [
+    [
+     "Bri-lha, bri-lha, lá no mar!",
+     [
+      79,
+      76,
+      79,
+      76,
+      77,
+      76,
+      74
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     "Brilha!"
+    ],
+    [
+     "Vem me_i-lu-mi-nar!",
+     [
+      72,
+      74,
+      77,
+      76,
+      79
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      1,
+      1.5
+     ],
+     "Vem, Lua!"
+    ],
+    [
+     "Tem es-tre-la pis-can-do no céu, e_eu a-qui_a dan-çar!",
+     [
+      72,
+      74,
+      76,
+      74,
+      77,
+      77,
+      76,
+      74,
+      76,
+      72,
+      74,
+      76,
+      77,
+      79
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     0
+    ],
+    [
+     "Bo-a noi-te! Lá, lá, lá!",
+     [
+      76,
+      77,
+      79,
+      76,
+      77,
+      74,
+      72
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Achei que a Lua tinha caído no mar!"
+    ],
+    [
+     "E",
+     "Era só a água querendo brincar!"
+    ],
+    [
+     "C",
+     "Um dia ela é fininha, no outro é um bolão!"
+    ],
+    [
+     "C",
+     "E enche a noite inteira com o seu clarão!"
+    ]
+   ],
+   "P": [
+    [
+     "Quem brilha de dia?",
+     "O Sol!"
+    ],
+    [
+     "Quem brilha de noite?",
+     "A Lua!"
+    ],
+    [
+     "E a careca do Edu?",
+     "Também!"
+    ],
+    [
+     "Boa noite, céu!",
+     0
+    ]
+   ],
+   "pw": "E"
+  }
+ },
+ "thumb": {
+  "cenario": "beachnoite",
+  "linha1": "CAIU",
+  "linha2": "DO CÉU?!",
+  "objetos": [
+   "luabalde"
+  ],
+  "layout": "closeedu",
+  "paleta": 1
+ }
+}

@@ -1,5 +1,5 @@
 {
- "ultimo": 10,
+ "ultimo": 11,
  "horario": "19:00 America/Sao_Paulo",
  "episodios": [
   {
@@ -197,9 +197,32 @@
     "Crec, crec, nasceu!"
    ],
    "piada": "Edu acha um ovo, chama de Omelete e jura que é uma girafa dobradinha; nascem cem tartaruguinhas"
+  },
+  {
+   "n": 11,
+   "titulo": "A Lua no Balde",
+   "temas": [
+    "a Lua é de pedra e não tem luz própria",
+    "o Sol é uma estrela (não olhar direto)",
+    "sombra",
+    "a Terra gira",
+    "fases da Lua",
+    "de onde vem a chuva",
+    "trovão: ir pra dentro",
+    "cores do arco-íris",
+    "astronauta",
+    "reflexo na água"
+   ],
+   "musicas": [
+    "Dança, sombra!",
+    "Boa noite, Lua!"
+   ],
+   "piada": "Edu vê o reflexo da Lua no balde e acha que ela caiu do céu; no fim acha uma estrela-do-mar"
   }
  ],
- "fila_para_agendar": [],
+ "fila_para_agendar": [
+  11
+ ],
  "agendados": [
   {
    "n": 2,
