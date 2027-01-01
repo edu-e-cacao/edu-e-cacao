@@ -93,11 +93,27 @@ def shadow(F,M,x,y0=0,w=1.,al=.42):draw(F,SHD,M@T(wx(x),wy(-.10+y0))@Sc(205*w/12
 TG=['openR','both','openL','up1','both']
 def EDU(F,M,t,x=-1.5,**p):X2.EDU(F,M,t,x,wx=wx,wy=wy,**p)
 def CAC(F,M,t,x=1.6,**p):X2.CAC(F,M,t,x,wx=wx,wy=wy,**p)
-IN=('sala','banho','quarto','cozinha','boca','palco')
+IN=('sala','banho','quarto','quartonoite','cozinha','boca','palco')
 base=lambda sc:sc.rstrip('0123456789')
 def bcam(cx,cy,z,shk=0,t=0):return s.cam(cx,cy,z,shk,t)
 def isb(r):return r.startswith('beach') or r.startswith('cove')
 ROOM=['sala']
+# praia a noite: cenarios beachnoite e covenoite (some numero no fim pra licao nova)
+NOITE=[0];_sbg=s.bg;_luz=None
+def _nbg(F,M,t,blur=0):
+  _sbg(F,M,t,blur)
+  if not NOITE[0]:return
+  h_,w_=F.shape[:2];hy=(M@np.array([1400,1075,1]))[1];yy_=np.arange(h_,dtype=np.float32)[:,None,None];q=np.clip((hy-yy_)/max(1,900*M[0,0]),0,1)
+  G=F.astype(np.float32);l_=G.mean(2,keepdims=True);N=(G*.45+l_*.55)*np.array([.74,.43,.33],np.float32)
+  sky=np.array([96,40,22],np.float32)*(.55+.45*(1-q))+np.array([60,30,20],np.float32)*(1-q);m_=np.clip((hy-yy_)/30,0,1)*np.clip((G[...,:1]-G[...,1:2]*.50)/60,0,1)*.62
+  F[:]=np.clip(N*(1-m_)+(sky+N*.25)*m_,0,255).astype(np.uint8)
+  g_=np.random.RandomState(5)
+  for i in range(70):
+    x,y,r=g_.uniform(-200,3000),g_.uniform(-250,930),g_.uniform(.10,.26);X,Y=(M@np.array([x,y,1]))[:2]
+    if -20<X<w_+20 and -20<Y<min(h_,hy-25):draw(F,GLOW,T(X,Y)@Sc(r*M[0,0]*(1+.35*sin(t*2+i*1.7))*1.5)@T(-64,-64),.9,add=True)
+  X,Y=(M@np.array([1455,965,1]))[:2]
+  if Y>-250:draw(F,GLOW,T(X,Y)@Sc(3.6*M[0,0])@T(-64,-64),.55,add=True);put(F,I3,'luacheia',X,Y,118*M[0,0],0,1,.5)
+s.bg=_nbg;ep.bg=_nbg
 _obg=s.bg
 def nbg(F,M,t,blur=0):
   if isb(ROOM[0]):_obg(F,M,t,blur)
@@ -155,7 +171,7 @@ def ce(p,i=0,x=-1.75,z=1.62):return cam(x+.25,2.98,z*(1+.05*p)+.06*(i%2))
 def cc(p,i=0,x=1.55,z=1.66):return cam(x-.2,2.30,z*(1+.05*p)+.06*(i%2))
 CHR=dict(ek=dict(g=('cheer',-9,1e9),open=.8,brow=1.),ck=dict(g=('cheer',-9,1e9),open=.9))
 def shot(F,e,t):
-  a=e['act'];k=a.split();n=k[0];u=t-e['s'];du=e['e']-e['s'];p=u/du;i=e['i'];w=e['w'];va,vb=e['a'] or e['s'],e['b'] or e['e'];v=t-va;af=t-vb;room=base(e['sc']) if not isb(e['sc']) else e['sc'];ROOM[0]=room if room in IN or isb(room) else 'sala'
+  a=e['act'];k=a.split();n=k[0];u=t-e['s'];du=e['e']-e['s'];p=u/du;i=e['i'];w=e['w'];va,vb=e['a'] or e['s'],e['b'] or e['e'];v=t-va;af=t-vb;room=base(e['sc']) if not isb(e['sc']) else e['sc'];NOITE[0]='noite' in room;ROOM[0]=room if room in IN or isb(room) else 'sala'
   jmp=lambda t:.16*abs(sin(t*6));hopE=dict(add=dict(hip=lambda t:(0,0,.10*abs(sin(t*6)))))
   if new(F,e,t,n,k,u,du,p,i,w,va,vb,v,af,room):return
   if isb(room) and n in('two','e','c','ped','edped','puffer','under','five','vista'):return old(F,e,t)

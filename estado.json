@@ -199,9 +199,7 @@
    "piada": "Edu acha um ovo, chama de Omelete e jura que é uma girafa dobradinha; nascem cem tartaruguinhas"
   }
  ],
- "fila_para_agendar": [
-  10
- ],
+ "fila_para_agendar": [],
  "agendados": [
   {
    "n": 2,
@@ -243,7 +241,12 @@
    "data": "2027-01-01",
    "hora": "19:00",
    "obs": "falhou em 30/12 pelo limite mensal do Metricool; reagendado"
+  },
+  {
+   "n": 10,
+   "data": "2027-01-02",
+   "hora": "19:00"
   }
  ],
- "obs": "Agende primeiro os da fila (dados em prontos/post_N.json), um por dia, em ordem. So produza episodio novo quando a fila tiver menos de 2. Em 30/12/2026 acabou o limite de 20 posts por mes do plano gratis do Metricool (cada episodio gasta 3; volta no dia 1). O ep 9 ja esta agendado para 01/01/2027, entao o ep 10 vai para 02/01/2027. Todo dia, confira em getScheduledPosts se o episodio da vespera saiu como PUBLISHED; se deu ERROR, ele volta para a fila."
+ "obs": "Agende primeiro os da fila (dados em prontos/post_N.json), um por dia, em ordem. So produza episodio novo quando a fila tiver menos de 2. O plano gratis do Metricool deixa 20 posts por mes e cada episodio gasta 3 (o contador zerou em 01/01/2027): da uns 6 episodios por mes. Se o limite acabar, avise o dono. Todo dia, confira em getScheduledPosts se o episodio da vespera saiu como PUBLISHED; se deu ERROR, ele volta para a fila. O Short do ep 8 no YouTube falhou em 29/12 por cota do YouTube (o video, o Reels, o Story e o TikTok sairam)."
 }

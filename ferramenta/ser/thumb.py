@@ -18,6 +18,7 @@ def fundo(p,cx,cy,n=14,al=.22):
   a=np.arctan2(yy-cy,xx-cx);w=np.clip(np.sin(a*n)*14,-1,1)[...,None]*.5+.5
   return np.ascontiguousarray(np.clip(F+w*255*al*(.25+.75*(1-d)),0,255).astype(np.uint8))
 def cena(room,z=1.):
+  NOITE[0]='noite' in room
   F=np.zeros((1080,1920,3),np.uint8)
   if room=='boca':bg0(F,cam(0,2.2,.80),'boca',0)
   else:bg(F,cam(0,2.3,z),room,1.,0)

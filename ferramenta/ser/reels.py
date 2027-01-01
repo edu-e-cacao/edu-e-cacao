@@ -25,7 +25,7 @@ def raysv(F,cy,t):
 def germ(F,n,x,y,h_,r=0,fx=1):put(F,I3,n,x,y,h_,r,1,.5,fx)
 UPP=dict(hL=(-330,-1500),hR=(330,-1500),gL='o',gR='o');SC=dict(hL=(-300,-1330),hR=(310,-1330),gL='o',gR='o')
 def fr(t):
-  F=np.zeros((H,W,3),np.uint8);e=next((x for x in RE if x['s']<=t<x['e']),RE[-1]);k=e['act'].split();n=k[0];u=t-e['s'];p=u/(e['e']-e['s']);v=t-e['a'];va,vb=e['a'],e['b'];f_=v/(vb-va);room=e['sc'];w=e['w'];z=1+.05*p
+  F=np.zeros((H,W,3),np.uint8);e=next((x for x in RE if x['s']<=t<x['e']),RE[-1]);k=e['act'].split();n=k[0];u=t-e['s'];p=u/(e['e']-e['s']);v=t-e['a'];va,vb=e['a'],e['b'];f_=v/(vb-va);room=e['sc'];G.NOITE[0]='noite' in room;w=e['w'];z=1+.05*p
   if n=='e':
     bgv(F,room,t,-.6,1.05*z);kw=ep.ge(t,va,vb,e['i']);hd=0
     if 'wow' in k:kw=dict(SC,hL=(-300,-1330+16*sin(t*15)),hR=(310,-1330-16*sin(t*15)));hd=3
@@ -49,7 +49,7 @@ def fr(t):
     for q,(x,y) in enumerate(((290,820),(790,820),(290,1240),(790,1240))):germ(F,f'germ{(q+q//2)%2}',x,y-60*abs(sin(t*7+q)),430,9*sin(t*8+q))
     confetti(F,u,70,4);lab(F,540,300,'Festa da cárie!',140,v,'#dcff8a','#7c36d6',-3,14,'#45208a')
   elif n=='item':
-    bgv(F,room,t,.3,z);Cb(F,t,540,1330,.86,(14,2));draw(F,GLOW,T(540,560)@Sc(13)@T(-64,-64),.6,add=True);germ(F,k[1],540+70*sin(t*16),560,190,180+3*sin(t*16));lab(F,540,300,' '.join(k[2:]),190,v-.1,'#d9f6ff','#1479b8',-4,16,'#0c4f7d')
+    bgv(F,room,t,.3,z);g_=k[1]!='brush';Cb(F,t,540,1600 if g_ else 1330,.86,(14,2));draw(F,GLOW,T(540,660 if g_ else 560)@Sc(13)@T(-64,-64),.6,add=True);germ(F,k[1],540,690+14*sin(t*5),480*float(ob(u/.35))+1,5*sin(t*5)) if g_ else germ(F,k[1],540+70*sin(t*16),560,190,180+3*sin(t*16));lab(F,540,300,' '.join(k[2:]),190,v-.1,'#d9f6ff','#1479b8',-4,16,'#0c4f7d')
     for q in range(20):zz=(t*.9+q/20)%1;draw(F,BUB,T(540+440*sin(q*2.1),1000-620*zz)@Sc(.4+.5*(q%3)/2)@T(-64,-64),1-zz)
   elif n=='crab':
     bgv(F,room,t,.2,1.02,1 if EP==2 else 0);b=abs(sin(t*8));draw(F,GLOW,T(540,1000)@Sc(17)@T(-64,-64),.5,add=True);germ(F,'crab',540,1080-60*b,640,7*sin(t*8))
