@@ -1,0 +1,1175 @@
+{
+ "n": 12,
+ "titulo": [
+  "O Baú das",
+  "Profissões!"
+ ],
+ "gancho": "ABRIU!",
+ "dez": "profissões!",
+ "cenas": [
+  [
+   "beach",
+   "E",
+   "Cação! Olha só o que o mar trouxe! Um baú!",
+   "item chest De quem é?"
+  ],
+  [
+   "beach",
+   "C",
+   "Que baú bonito, marujo! O que será que tem lá dentro?",
+   "two"
+  ],
+  [
+   "beach",
+   "E",
+   "Tomara que seja um sanduíche! Um sanduíche de pirata!",
+   "e think"
+  ],
+  [
+   "beach",
+   "C",
+   "Abre bem devagar, Edu! Um, dois, e já!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Uau! Está cheio de chapéus!",
+   "item bauchapeus Abriu!"
+  ],
+  [
+   "beach",
+   "C",
+   "São chapéus de profissão! Cada um mostra um trabalho diferente!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Oba! Eu quero o trabalho de dormir até tarde! Tem esse chapéu?",
+   "e proud"
+  ],
+  [
+   "beach",
+   "C",
+   "Rá, rá, rá! Esse aí eu não vi, Edu! Vamos experimentar os outros?",
+   "c"
+  ],
+  [
+   "beach",
+   "C",
+   "E você aí de casa? Ajuda o Edu a achar uma profissão?",
+   "c listen"
+  ],
+  [
+   "beach",
+   "E",
+   "O Baú das Profissões vai começar! Escolhe um chapéu, e vem!",
+   "title"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Primeira profissão: o padeiro! É ele que faz o pão quentinho!",
+   "item pao Quentinho!"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Essa é pra mim! Eu sou ótimo em comer pão!",
+   "e happy"
+  ],
+  [
+   "cozinha",
+   "C",
+   "O padeiro faz o pão, Edu! E ele acorda de madrugada!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "De madrugada? Mas essa hora eu ainda estou no meio do sonho!",
+   "e wow"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Primeiro, ele lava as mãos! Depois, mistura, amassa, e espera crescer!",
+   "steps3 Misturar|Amassar|Esperar crescer"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Eu amassei, amassei, e agora a massa não solta da minha mão!",
+   "e wow"
+  ],
+  [
+   "cozinha",
+   "C",
+   "Calma, rapaz! E no forno quente, só o adulto mexe!",
+   "c"
+  ],
+  [
+   "cozinha",
+   "E",
+   "Ué! Quem é aquele ali, com chapéu de padeiro?",
+   "item crabchef Pão na mesa!"
+  ],
+  [
+   "cozinha",
+   "C",
+   "É o caranguejo! Ele já conseguiu o trabalho!",
+   "two happy"
+  ],
+  [
+   "cozinha",
+   "*",
+   "O padeiro faz o pão",
+   "card 1"
+  ],
+  [
+   "coveA",
+   "E",
+   "Agora eu peguei um chapéu vermelho! Uiuiui! Sai da frente!",
+   "item capbomb Uiuiui!"
+  ],
+  [
+   "coveA",
+   "C",
+   "É o capacete da bombeira! Ela apaga o fogo, e salva as pessoas!",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "E tira gatinho de cima da árvore?",
+   "e think"
+  ],
+  [
+   "coveA",
+   "C",
+   "Tira sim! E você sabe o que fazer, se aparecer fogo ou fumaça?",
+   "c"
+  ],
+  [
+   "coveA",
+   "E",
+   "Me esconder embaixo da cama?",
+   "e"
+  ],
+  [
+   "coveA",
+   "C",
+   "Não, Edu! A gente não se esconde! Sai de perto, e chama um adulto!",
+   "steps3 Sair de perto|Chamar um adulto|Ligar 193"
+  ],
+  [
+   "coveA",
+   "C",
+   "O telefone dos bombeiros é um, nove, três! Fala comigo!",
+   "c listen"
+  ],
+  [
+   "coveA",
+   "E",
+   "Um, nove, três! Esse número eu guardei na cabeça!",
+   "e point"
+  ],
+  [
+   "coveA",
+   "C",
+   "E fósforo não é brinquedo! Nunca!",
+   "c"
+  ],
+  [
+   "coveA",
+   "*",
+   "A bombeira salva vidas",
+   "card 2"
+  ],
+  [
+   "sala",
+   "E",
+   "Cação, no baú tinha um livro! Será que é um chapéu quadrado?",
+   "item livro Chapéu novo?"
+  ],
+  [
+   "sala",
+   "C",
+   "Rá, rá, rá! Livro não é chapéu! É da professora!",
+   "c"
+  ],
+  [
+   "sala",
+   "E",
+   "A professora! Ela sabe o nome de todo mundo!",
+   "e happy"
+  ],
+  [
+   "sala",
+   "C",
+   "Ela ensina a ler, a contar, a desenhar, e a fazer amigos!",
+   "list Ler|Contar|Desenhar"
+  ],
+  [
+   "sala",
+   "E",
+   "Hoje o professor sou eu! Turma, quanto é um mais um?",
+   "e proud"
+  ],
+  [
+   "sala",
+   "C",
+   "Responde bem alto, criançada!",
+   "c listen"
+  ],
+  [
+   "sala",
+   "E",
+   "Dois! Dois biscoitos! Um pra mim, e o outro pra mim também!",
+   "e laugh"
+  ],
+  [
+   "sala",
+   "C",
+   "Professor Edu! E o biscoito da turma?",
+   "c"
+  ],
+  [
+   "sala",
+   "E",
+   "Ops! Até o professor aprende na escola!",
+   "e think"
+  ],
+  [
+   "sala",
+   "*",
+   "A professora ensina",
+   "card 3"
+  ],
+  [
+   "quarto",
+   "E",
+   "Achei um colar engraçado! Ele tem dois fones de ouvido!",
+   "item esteto Que colar!"
+  ],
+  [
+   "quarto",
+   "C",
+   "É o estetoscópio da médica! Serve pra escutar o coração!",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "Deixa eu ver! Alô? Coração? Você está aí?",
+   "heart"
+  ],
+  [
+   "quarto",
+   "C",
+   "A médica olha a garganta, escuta o peito, e descobre o que a gente tem!",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "E se eu ficar com medo da consulta?",
+   "e sad"
+  ],
+  [
+   "quarto",
+   "C",
+   "Pode contar pra ela! E pode segurar a mão de quem cuida de você!",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "E a vacina? Ela dói?",
+   "e think"
+  ],
+  [
+   "quarto",
+   "C",
+   "É uma picadinha, e passa logo! A vacina protege a gente!",
+   "c"
+  ],
+  [
+   "quarto",
+   "E",
+   "Então, eu sou corajoso! Mas o meu ursinho vai primeiro!",
+   "e proud"
+  ],
+  [
+   "quarto",
+   "*",
+   "A médica cuida da gente",
+   "card 4"
+  ],
+  [
+   "quarto",
+   "C",
+   "Já foram quatro profissões! Levanta, que agora tem música!",
+   "two happy"
+  ],
+  [
+   "m1",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "coveB",
+   "E",
+   "Esse capacete amarelo é lindo! Combina com a minha careca!",
+   "item capobra Serviu!"
+  ],
+  [
+   "coveB",
+   "C",
+   "É do pedreiro! Ele constrói casa, escola, e até ponte!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Deixa comigo! Cadê a planta? Eu já trouxe o regador!",
+   "item plant Essa planta?"
+  ],
+  [
+   "coveB",
+   "C",
+   "Não é essa planta, Edu! Planta da casa é um desenho!",
+   "c"
+  ],
+  [
+   "coveB",
+   "E",
+   "Um desenho? Ih! E eu joguei água nele todinho!",
+   "item plantacasa Molhou!"
+  ],
+  [
+   "coveB",
+   "C",
+   "A planta mostra onde vai a porta, a janela, e a parede!",
+   "list Porta|Janela|Parede"
+  ],
+  [
+   "coveB",
+   "E",
+   "Eu construí uma casa sem porta! Agora, como é que eu entro?",
+   "e wow"
+  ],
+  [
+   "coveB",
+   "C",
+   "Pergunta pro novo pedreiro! Olha ele ali!",
+   "item crabobra Bom dia!"
+  ],
+  [
+   "coveB",
+   "E",
+   "O caranguejo, de novo? Ele não para de trabalhar!",
+   "e laugh"
+  ],
+  [
+   "coveB",
+   "C",
+   "E obra não é lugar de brincar! Criança só olha de longe!",
+   "c"
+  ],
+  [
+   "coveB",
+   "*",
+   "O pedreiro constrói",
+   "card 5"
+  ],
+  [
+   "beach2",
+   "E",
+   "Achei uma vassoura no baú! É pra voar?",
+   "item broom Vou voar!"
+  ],
+  [
+   "beach2",
+   "C",
+   "É pra varrer, marujo! É do gari, que deixa a cidade limpinha!",
+   "c"
+  ],
+  [
+   "beach2",
+   "K",
+   "Eu conheço o gari da minha rua! Eu sempre dou tchau pra ele!",
+   "ped happy"
+  ],
+  [
+   "beach2",
+   "E",
+   "E ele corre atrás do caminhão! Ele deve ter perna de foguete!",
+   "e wow"
+  ],
+  [
+   "beach2",
+   "C",
+   "Ele ajuda a gente, e a gente também pode ajudar! Sabe como?",
+   "c"
+  ],
+  [
+   "beach2",
+   "K",
+   "Lixo na lixeira! Nunca no chão!",
+   "ped"
+  ],
+  [
+   "beach2",
+   "C",
+   "Isso! E vidro quebrado, só o adulto pega, e embrulha bem!",
+   "c"
+  ],
+  [
+   "beach2",
+   "E",
+   "Eu varri a praia inteira! Mas a areia não acaba nunca!",
+   "e laugh"
+  ],
+  [
+   "beach2",
+   "K",
+   "Edu! A areia é da praia!",
+   "ped happy"
+  ],
+  [
+   "beach2",
+   "*",
+   "O gari limpa a cidade",
+   "card 6"
+  ],
+  [
+   "coveC",
+   "E",
+   "Cação, olha quem chegou! Um cachorrinho com a pata machucada!",
+   "item cachorro Ai, ai!"
+  ],
+  [
+   "coveC",
+   "C",
+   "Então vamos chamar a veterinária! Ela é a médica dos bichos!",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "E como é que o cachorro conta onde está doendo?",
+   "e think"
+  ],
+  [
+   "coveC",
+   "C",
+   "Ele não fala! Ela olha, escuta, e toca com muito cuidado!",
+   "steps3 Olhar|Escutar|Cuidar"
+  ],
+  [
+   "coveC",
+   "E",
+   "Já sei! Eu vou perguntar em cachorrês! Au, au, au?",
+   "e proud"
+  ],
+  [
+   "coveC",
+   "C",
+   "E o que foi que ele respondeu?",
+   "two"
+  ],
+  [
+   "coveC",
+   "E",
+   "Que a minha pronúncia é péssima!",
+   "e laugh"
+  ],
+  [
+   "coveC",
+   "C",
+   "E se você achar um bicho machucado, não pega nele! Chama um adulto!",
+   "c"
+  ],
+  [
+   "coveC",
+   "E",
+   "Olha! Ele já está abanando o rabinho!",
+   "e happy"
+  ],
+  [
+   "coveC",
+   "*",
+   "A veterinária e os bichos",
+   "card 7"
+  ],
+  [
+   "coveD",
+   "E",
+   "Chegou uma carta! Será que é do meu fã clube?",
+   "item carta Pra mim?"
+  ],
+  [
+   "coveD",
+   "C",
+   "Quem trouxe foi o carteiro! Ele leva cartas e pacotes pra todo lado!",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "E como é que ele sabe onde é a minha casa?",
+   "e think"
+  ],
+  [
+   "coveD",
+   "C",
+   "Ele lê o endereço! Tem a rua, o número, e a cidade!",
+   "list Rua|Número|Cidade"
+  ],
+  [
+   "coveD",
+   "E",
+   "Eu mandei uma carta pra vovó, e só escrevi: casa da vovó!",
+   "e proud"
+  ],
+  [
+   "coveD",
+   "C",
+   "Edu! Existem muitas vovós no mundo!",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "Então, hoje, um monte de vovó ganhou o meu beijo!",
+   "two hearts"
+  ],
+  [
+   "coveD",
+   "C",
+   "Que tal fazer um desenho, e dar pra alguém que você ama?",
+   "c"
+  ],
+  [
+   "coveD",
+   "E",
+   "Boa ideia! Eu vou desenhar você, Cação, de bailarina!",
+   "e laugh"
+  ],
+  [
+   "coveD",
+   "*",
+   "O carteiro leva a carta",
+   "card 8"
+  ],
+  [
+   "banho",
+   "C",
+   "Nona profissão: a cientista! Ela faz perguntas o dia inteiro!",
+   "c"
+  ],
+  [
+   "banho",
+   "E",
+   "Perguntas? Eu também! Que horas é o lanche?",
+   "e happy"
+  ],
+  [
+   "banho",
+   "C",
+   "Pergunta boa, a gente testa! O que será que boia na água?",
+   "steps3 Perguntar|Testar|Descobrir"
+  ],
+  [
+   "banho",
+   "E",
+   "Vou testar com a bola! Ela boiou! Olha ela ali!",
+   "item ball Boiou!"
+  ],
+  [
+   "banho",
+   "C",
+   "E a colher de metal? Boia, ou afunda?",
+   "c listen"
+  ],
+  [
+   "banho",
+   "E",
+   "Glub, glub! Afundou! Tchau, colher!",
+   "item spoon Afundou!"
+  ],
+  [
+   "banho",
+   "C",
+   "Viu só? Você perguntou, testou, e descobriu!",
+   "c"
+  ],
+  [
+   "banho",
+   "E",
+   "E se eu errar o meu palpite?",
+   "e think"
+  ],
+  [
+   "banho",
+   "C",
+   "Tudo bem! A cientista erra, e tenta de novo! E perto da água, sempre com um adulto!",
+   "c"
+  ],
+  [
+   "banho",
+   "E",
+   "Então, eu sou quase um gênio! Eu erro o tempo todo!",
+   "e proud"
+  ],
+  [
+   "banho",
+   "*",
+   "A cientista descobre",
+   "card 9"
+  ],
+  [
+   "beach3",
+   "E",
+   "Ai, ai! Experimentei todos os chapéus, e nenhum é o meu!",
+   "e sad"
+  ],
+  [
+   "beach3",
+   "K",
+   "Edu, qual é a profissão mais importante de todas?",
+   "ped"
+  ],
+  [
+   "beach3",
+   "C",
+   "Todas, Pedrinho! Sem o padeiro, não tem pão! Sem o gari, a rua fica suja!",
+   "c"
+  ],
+  [
+   "beach3",
+   "K",
+   "E a minha vizinha dirige um ônibus! E o meu tio é enfermeiro!",
+   "ped happy"
+  ],
+  [
+   "beach3",
+   "C",
+   "Isso! Menina e menino podem ser o que quiserem!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "E quem cuida da casa também trabalha! E como trabalha!",
+   "e point"
+  ],
+  [
+   "beach3",
+   "C",
+   "Um precisa do outro! Por isso, a gente respeita, e diz: obrigado!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "Obrigado, pessoal! Toca aqui, todo mundo!",
+   "five"
+  ],
+  [
+   "beach3",
+   "*",
+   "Todo trabalho importa",
+   "card 10"
+  ],
+  [
+   "beach3",
+   "K",
+   "Edu! Ainda tem uma coisa lá no fundo do baú!",
+   "ped happy"
+  ],
+  [
+   "beach3",
+   "E",
+   "É um espelho? Não! É uma medalha, com o meu nome!",
+   "item medalha Pro Edu!"
+  ],
+  [
+   "beach3",
+   "C",
+   "Está escrito: Edu, contador de histórias! Ele faz a criançada rir!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "Esse é o meu trabalho? Mas é tão gostoso!",
+   "e wow"
+  ],
+  [
+   "beach3",
+   "K",
+   "Vamos cantar, pra comemorar?",
+   "ped happy"
+  ],
+  [
+   "beach3",
+   "C",
+   "Vamos! Pensa aí: o que é que você quer ser?",
+   "two happy"
+  ],
+  [
+   "m2",
+   "M",
+   "",
+   "song"
+  ],
+  [
+   "beach3",
+   "C",
+   "E você aí de casa? O que você quer ser, quando crescer?",
+   "c listen"
+  ],
+  [
+   "beach3",
+   "K",
+   "Eu quero ser astronauta, e padeiro! Pão na Lua!",
+   "ped happy"
+  ],
+  [
+   "beach3",
+   "C",
+   "Não precisa escolher agora! Brinca bastante, que tem tempo!",
+   "c"
+  ],
+  [
+   "beach3",
+   "E",
+   "Mas, espera aí! De quem era esse baú, afinal?",
+   "e think"
+  ],
+  [
+   "beach3",
+   "C",
+   "Olha quem veio buscar, Edu!",
+   "item crabchef É meu!"
+  ],
+  [
+   "beach3",
+   "E",
+   "O caranguejo? Então ele tem todos os empregos do mundo!",
+   "e wow"
+  ],
+  [
+   "beach3",
+   "C",
+   "Por isso que ele anda de lado! Está sempre com pressa!",
+   "two happy"
+  ],
+  [
+   "beach3",
+   "E",
+   "Agora, eu vou testar o meu colchão! É trabalho, tá? Tchau, galerinha!",
+   "e laugh"
+  ]
+ ],
+ "reels": [
+  [
+   "beach",
+   "E",
+   "Achei um baú cheio de chapéus!",
+   "e wow"
+  ],
+  [
+   "cove",
+   "C",
+   "São chapéus de profissão, Edu!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "Eu quero o de dormir até tarde!",
+   "e"
+  ],
+  [
+   "cove",
+   "C",
+   "Esse aí não tem, marujo!",
+   "c"
+  ],
+  [
+   "beach",
+   "E",
+   "E quem pegou o de padeiro?",
+   "crab Fui eu!"
+  ],
+  [
+   "cove",
+   "C",
+   "Criançada, qual será o chapéu do Edu?",
+   "c"
+  ],
+  [
+   "palco",
+   "C",
+   "Tem música pra cantar, e dez profissões pra descobrir!",
+   "dance"
+  ],
+  [
+   "beach",
+   "E",
+   "O Baú das Profissões! Episódio novo de As Aventuras de Edu e Cação, no YouTube!",
+   "end"
+  ],
+  [
+   "beach",
+   "C",
+   "Vem experimentar um chapéu!",
+   "end2"
+  ]
+ ],
+ "musicas": {
+  "A": {
+   "nome": "Mão na massa!",
+   "enfeites": [
+    "pao",
+    "livro",
+    "capbomb"
+   ],
+   "bpm": 127,
+   "ch": [
+    "G",
+    "C",
+    "Am",
+    "F",
+    "G",
+    "C",
+    "F",
+    "G"
+   ],
+   "r": [
+    "Am",
+    "F",
+    "C",
+    "G"
+   ],
+   "p": [
+    "F",
+    "G",
+    "Am",
+    "E"
+   ],
+   "H": [
+    [
+     "Mão na mas-sa, vem!",
+     [
+      74,
+      76,
+      79,
+      77,
+      79
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1.5
+     ],
+     "Vem, vem!"
+    ],
+    [
+     "Ho-je_eu vou a-ju-dar!",
+     [
+      79,
+      77,
+      76,
+      74,
+      76,
+      77
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     "Ajudar!"
+    ],
+    [
+     "Tem al-guém que faz o pão, e_al-guém pra_en-si-nar!",
+     [
+      72,
+      74,
+      76,
+      74,
+      77,
+      76,
+      74,
+      74,
+      76,
+      77,
+      79,
+      77
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     0
+    ],
+    [
+     "To-do mun-do! Lá, lá, lá!",
+     [
+      76,
+      77,
+      79,
+      76,
+      74,
+      76,
+      72
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Botei a mão na massa, e sujei o meu nariz!"
+    ],
+    [
+     "E",
+     "Fiquei todo de farinha, um padeiro bem feliz!"
+    ],
+    [
+     "C",
+     "A médica escuta o tum-tum do coração!"
+    ],
+    [
+     "C",
+     "E a professora conta a história do dragão!"
+    ]
+   ],
+   "P": [
+    [
+     "Quem é que faz pão?",
+     "Padeiro!"
+    ],
+    [
+     "Quem apaga o fogo?",
+     "Bombeira!"
+    ],
+    [
+     "Quem ensina a gente?",
+     "Professora!"
+    ],
+    [
+     "Mão na massa, vai!",
+     0
+    ]
+   ],
+   "pw": "C"
+  },
+  "B": {
+   "nome": "O que eu vou ser?",
+   "enfeites": [
+    "carta",
+    "capobra",
+    "medalha"
+   ],
+   "bpm": 122,
+   "ch": [
+    "C",
+    "F",
+    "Am",
+    "G",
+    "F",
+    "C",
+    "G",
+    "C"
+   ],
+   "r": [
+    "F",
+    "C",
+    "G",
+    "Am"
+   ],
+   "p": [
+    "F",
+    "C",
+    "G",
+    "G"
+   ],
+   "H": [
+    [
+     "Eu vou ser, eu vou ser!",
+     [
+      74,
+      76,
+      79,
+      74,
+      76,
+      77
+     ],
+     [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      0.5,
+      1
+     ],
+     "Vou ser!"
+    ],
+    [
+     "Tu-do_o que_eu qui-ser!",
+     [
+      72,
+      76,
+      77,
+      76,
+      79
+     ],
+     [
+      0.5,
+      1,
+      0.5,
+      0.5,
+      1.5
+     ],
+     "Quiser!"
+    ],
+    [
+     "Vou can-tar e vou dan-çar, vou brin-car de tra-ba-lhar!",
+     [
+      76,
+      77,
+      79,
+      76,
+      74,
+      76,
+      77,
+      74,
+      72,
+      74,
+      76,
+      77,
+      76,
+      74
+     ],
+     [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.5
+     ],
+     0
+    ],
+    [
+     "Vou so-nhar! Lá, lá, lá!",
+     [
+      72,
+      74,
+      79,
+      77,
+      76,
+      72
+     ],
+     [
+      0.5,
+      0.5,
+      1.5,
+      1,
+      1,
+      2
+     ],
+     0
+    ]
+   ],
+   "R": [
+    [
+     "E",
+     "Quis ser um provador de colchão na beira-mar!"
+    ],
+    [
+     "E",
+     "Deitei só um pouquinho, e comecei a roncar!"
+    ],
+    [
+     "C",
+     "Menina ou menino, pode ser o que quiser!"
+    ],
+    [
+     "C",
+     "Tem tempo de sobra, devagar, pé ante pé!"
+    ]
+   ],
+   "P": [
+    [
+     "Vou cuidar dos bichos!",
+     "Au, au!"
+    ],
+    [
+     "Vou levar as cartas!",
+     "Toc, toc!"
+    ],
+    [
+     "Vou fazer um bolo!",
+     "Hum, hum!"
+    ],
+    [
+     "Vou ser o que eu quiser!",
+     0
+    ]
+   ],
+   "pw": "E"
+  }
+ },
+ "thumb": {
+  "cenario": "coveC",
+  "linha1": "DE QUEM",
+  "linha2": "É ISSO?!",
+  "objetos": [
+   "capbomb",
+   "capobra",
+   "chefchapeu"
+  ],
+  "layout": "chuva",
+  "paleta": 3
+ }
+}

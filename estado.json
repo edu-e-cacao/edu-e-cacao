@@ -1,5 +1,5 @@
 {
- "ultimo": 11,
+ "ultimo": 12,
  "horario": "19:00 America/Sao_Paulo, a cada 3 dias a partir de 02/01/2027",
  "episodios": [
   {
@@ -218,9 +218,32 @@
     "Boa noite, Lua!"
    ],
    "piada": "Edu vê o reflexo da Lua no balde e acha que ela caiu do céu; no fim acha uma estrela-do-mar"
+  },
+  {
+   "n": 12,
+   "titulo": "O Baú das Profissões",
+   "temas": [
+    "padeiro",
+    "bombeira (193)",
+    "professora",
+    "médica",
+    "pedreiro",
+    "gari",
+    "veterinária",
+    "carteiro",
+    "cientista (boia ou afunda)",
+    "todo trabalho importa"
+   ],
+   "musicas": [
+    "Mão na massa!",
+    "O que eu vou ser?"
+   ],
+   "piada": "Edu acha um baú cheio de chapéus e quer o trabalho de dormir até tarde; o caranguejo já tem todos os empregos e é o dono do baú; Edu vira contador de histórias"
   }
  ],
- "fila_para_agendar": [],
+ "fila_para_agendar": [
+  12
+ ],
  "agendados": [
   {
    "n": 2,
