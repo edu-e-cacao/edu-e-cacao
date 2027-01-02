@@ -241,9 +241,7 @@
    "piada": "Edu acha um baú cheio de chapéus e quer o trabalho de dormir até tarde; o caranguejo já tem todos os empregos e é o dono do baú; Edu vira contador de histórias"
   }
  ],
- "fila_para_agendar": [
-  12
- ],
+ "fila_para_agendar": [],
  "agendados": [
   {
    "n": 2,
@@ -295,6 +293,12 @@
    "n": 11,
    "data": "2027-01-05",
    "hora": "19:00"
+  },
+  {
+   "n": 12,
+   "data": "2027-01-02",
+   "hora": "09:38",
+   "obs": "so o video do YouTube, adiantado a pedido do dono em 02/01; o convite nao foi postado. NAO agendar de novo em 08/01"
   }
  ],
  "obs": "Calendario espacado, pedido do dono em 01/01/2027: veja o passo 2 do PRODUCAO.md. Um episodio a cada 3 dias (05/01, 08/01, 11/01...), video do YouTube sempre, convite so quando cabe no limite de 20 posts por mes do Metricool, sem Story. So produza episodio novo quando a fila tiver menos de 2. Todo dia, confira em getScheduledPosts se o ultimo episodio saiu como PUBLISHED. O Short do ep 8 no YouTube falhou em 29/12 por cota do YouTube (o resto saiu). Em 01/01/2027 o video do ep 9 falhou pelo mesmo erro 'Video Uploads per day'; foi reagendado para 02/01 as 09:00. O ep 10 sai em 02/01 as 19:00: confira os dois."
